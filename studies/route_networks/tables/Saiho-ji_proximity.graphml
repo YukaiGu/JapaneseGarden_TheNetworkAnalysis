@@ -1,0 +1,342 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd"><key id="d7" for="edge" attr.name="distance_m" attr.type="double"/>
+<key id="d6" for="node" attr.name="area_m2" attr.type="double"/>
+<key id="d5" for="node" attr.name="size_status" attr.type="string"/>
+<key id="d4" for="node" attr.name="category" attr.type="string"/>
+<key id="d3" for="node" attr.name="name" attr.type="string"/>
+<key id="d2" for="node" attr.name="y" attr.type="double"/>
+<key id="d1" for="node" attr.name="x" attr.type="double"/>
+<key id="d0" for="node" attr.name="bipartite" attr.type="long"/>
+<graph edgedefault="undirected"><node id="V001">
+  <data key="d0">0</data>
+  <data key="d1">44.14285714285714</data>
+  <data key="d2">-33.714285714285715</data>
+</node>
+<node id="V002">
+  <data key="d0">0</data>
+  <data key="d1">44.5029530542363</data>
+  <data key="d2">-23.72130236227274</data>
+</node>
+<node id="V003">
+  <data key="d0">0</data>
+  <data key="d1">45.220413957908114</data>
+  <data key="d2">-13.755073067602265</data>
+</node>
+<node id="V004">
+  <data key="d0">0</data>
+  <data key="d1">50.15880293035591</data>
+  <data key="d2">-8.624098275696564</data>
+</node>
+<node id="V005">
+  <data key="d0">0</data>
+  <data key="d1">59.77620829225379</data>
+  <data key="d2">-11.054967782182205</data>
+</node>
+<node id="V006">
+  <data key="d0">0</data>
+  <data key="d1">69.64661618256959</data>
+  <data key="d2">-9.658236581883534</data>
+</node>
+<node id="V007">
+  <data key="d0">0</data>
+  <data key="d1">78.58764312138655</data>
+  <data key="d2">-8.330786017676623</data>
+</node>
+<node id="V008">
+  <data key="d0">0</data>
+  <data key="d1">85.83435841960933</data>
+  <data key="d2">-15.122566732068766</data>
+</node>
+<node id="V009">
+  <data key="d0">0</data>
+  <data key="d1">89.85957254290942</data>
+  <data key="d2">-24.275645519172503</data>
+</node>
+<node id="V010">
+  <data key="d0">0</data>
+  <data key="d1">93.98744258326707</data>
+  <data key="d2">-33.356359671349054</data>
+</node>
+<node id="V011">
+  <data key="d0">0</data>
+  <data key="d1">100.56526363186842</data>
+  <data key="d2">-40.882838244062704</data>
+</node>
+<node id="V012">
+  <data key="d0">0</data>
+  <data key="d1">107.07631565671927</data>
+  <data key="d2">-48.28416815045133</data>
+</node>
+<node id="V013">
+  <data key="d0">0</data>
+  <data key="d1">108.36599814259014</data>
+  <data key="d2">-58.1635296368498</data>
+</node>
+<node id="V014">
+  <data key="d0">0</data>
+  <data key="d1">108.53989385000304</data>
+  <data key="d2">-68.14836358210783</data>
+</node>
+<node id="V015">
+  <data key="d0">0</data>
+  <data key="d1">109.11185235521509</data>
+  <data key="d2">-78.04375938225449</data>
+</node>
+<node id="V016">
+  <data key="d0">0</data>
+  <data key="d1">104.5980191942164</data>
+  <data key="d2">-86.64605443703091</data>
+</node>
+<node id="V017">
+  <data key="d0">0</data>
+  <data key="d1">100.19581628470362</data>
+  <data key="d2">-95.40876835004293</data>
+</node>
+<node id="V018">
+  <data key="d0">0</data>
+  <data key="d1">91.9806796454584</data>
+  <data key="d2">-100.8718749656885</data>
+</node>
+<node id="V019">
+  <data key="d0">0</data>
+  <data key="d1">83.627340044461</data>
+  <data key="d2">-106.22980281268185</data>
+</node>
+<node id="V020">
+  <data key="d0">0</data>
+  <data key="d1">74.97006528378296</data>
+  <data key="d2">-106.36966511297794</data>
+</node>
+<node id="V021">
+  <data key="d0">0</data>
+  <data key="d1">65.3163969625924</data>
+  <data key="d2">-104.3643975278154</data>
+</node>
+<node id="V022">
+  <data key="d0">0</data>
+  <data key="d1">55.41790699336951</data>
+  <data key="d2">-105.57142857142857</data>
+</node>
+<node id="V023">
+  <data key="d0">0</data>
+  <data key="d1">45.423753446091666</data>
+  <data key="d2">-105.78790521913017</data>
+</node>
+<node id="V024">
+  <data key="d0">0</data>
+  <data key="d1">36.49966943317315</data>
+  <data key="d2">-103.78533812346305</data>
+</node>
+<node id="V025">
+  <data key="d0">0</data>
+  <data key="d1">28.59877963863148</data>
+  <data key="d2">-97.89816945794722</data>
+</node>
+<node id="V026">
+  <data key="d0">0</data>
+  <data key="d1">25.333376577852476</data>
+  <data key="d2">-88.85908886050436</data>
+</node>
+<node id="V027">
+  <data key="d0">0</data>
+  <data key="d1">28.635357409442022</data>
+  <data key="d2">-79.82380290147317</data>
+</node>
+<node id="V028">
+  <data key="d0">0</data>
+  <data key="d1">37.38015910039166</data>
+  <data key="d2">-75.13408905019092</data>
+</node>
+<node id="V029">
+  <data key="d0">0</data>
+  <data key="d1">43.16020600802748</data>
+  <data key="d2">-67.33846572760493</data>
+</node>
+<node id="V030">
+  <data key="d0">0</data>
+  <data key="d1">47.711235000909824</data>
+  <data key="d2">-58.43467285532321</data>
+</node>
+<node id="V031">
+  <data key="d0">0</data>
+  <data key="d1">48.888810970180025</data>
+  <data key="d2">-49.74858114893632</data>
+</node>
+<node id="V032">
+  <data key="d0">0</data>
+  <data key="d1">42.25641256609091</data>
+  <data key="d2">-42.27295531229032</data>
+</node>
+<node id="H1">
+  <data key="d0">1</data>
+  <data key="d3">Kanno-do</data>
+  <data key="d4">structure</data>
+  <data key="d1">32.857142857142854</data>
+  <data key="d2">-32.857142857142854</data>
+  <data key="d5">Approximate named OSM outline; matched by name and relative location; not survey-validated</data>
+  <data key="d6">331.7902262205196</data>
+</node>
+<node id="H2">
+  <data key="d0">1</data>
+  <data key="d3">Shoan-do (tea house)</data>
+  <data key="d4">structure</data>
+  <data key="d1">28.285714285714285</data>
+  <data key="d2">-61.857142857142854</data>
+  <data key="d5">Approximate named OSM outline; matched by name and relative location; not survey-validated</data>
+  <data key="d6">14.796193857812918</data>
+</node>
+<node id="H3">
+  <data key="d0">1</data>
+  <data key="d3">Shonan-tei (tea house)</data>
+  <data key="d4">structure</data>
+  <data key="d1">46.0</data>
+  <data key="d2">-108.71428571428571</data>
+  <data key="d5">Approximate named OSM outline; matched by name and relative location; not survey-validated</data>
+  <data key="d6">62.19901795160473</data>
+</node>
+<node id="H4">
+  <data key="d0">1</data>
+  <data key="d3">Chinjyu-do</data>
+  <data key="d4">structure</data>
+  <data key="d1">77.57142857142857</data>
+  <data key="d2">-61.0</data>
+  <data key="d5">Approximate named OSM outline; matched by name and relative location; not survey-validated</data>
+  <data key="d6">6.044626805642198</data>
+</node>
+<node id="H5">
+  <data key="d0">1</data>
+  <data key="d3">Tanhoku-tei (tea house)</data>
+  <data key="d4">structure</data>
+  <data key="d1">112.42857142857142</data>
+  <data key="d2">-59.57142857142857</data>
+  <data key="d5">Metric size not established in sources checked</data>
+</node>
+<node id="H6">
+  <data key="d0">1</data>
+  <data key="d3">Kojyo-kan (side door)</data>
+  <data key="d4">structure</data>
+  <data key="d1">46.71428571428571</data>
+  <data key="d2">-4.285714285714286</data>
+  <data key="d5">Approximate named OSM outline; matched by name and relative location; not survey-validated</data>
+  <data key="d6">4.62252888536352</data>
+</node>
+<node id="H7">
+  <data key="d0">1</data>
+  <data key="d3">Side door</data>
+  <data key="d4">structure</data>
+  <data key="d1">23.71428571428571</data>
+  <data key="d2">-79.28571428571428</data>
+  <data key="d5">Metric size not established in sources checked</data>
+</node>
+<node id="B1">
+  <data key="d0">1</data>
+  <data key="d3">Bridge 1</data>
+  <data key="d4">bridge</data>
+  <data key="d1">69.42857142857143</data>
+  <data key="d2">-56.0</data>
+  <data key="d5">Metric size not established in sources checked</data>
+</node>
+<node id="B2">
+  <data key="d0">1</data>
+  <data key="d3">Bridge 2</data>
+  <data key="d4">bridge</data>
+  <data key="d1">68.14285714285714</data>
+  <data key="d2">-64.71428571428571</data>
+  <data key="d5">Metric size not established in sources checked</data>
+</node>
+<node id="B3">
+  <data key="d0">1</data>
+  <data key="d3">Bridge 3</data>
+  <data key="d4">bridge</data>
+  <data key="d1">82.85714285714285</data>
+  <data key="d2">-82.71428571428571</data>
+  <data key="d5">Metric size not established in sources checked</data>
+</node>
+<node id="B4">
+  <data key="d0">1</data>
+  <data key="d3">Bridge 4</data>
+  <data key="d4">bridge</data>
+  <data key="d1">98.85714285714285</data>
+  <data key="d2">-92.71428571428571</data>
+  <data key="d5">Metric size not established in sources checked</data>
+</node>
+<node id="B5">
+  <data key="d0">1</data>
+  <data key="d3">Bridge 5</data>
+  <data key="d4">bridge</data>
+  <data key="d1">97.28571428571428</data>
+  <data key="d2">-63.857142857142854</data>
+  <data key="d5">Metric size not established in sources checked</data>
+</node>
+<node id="B6">
+  <data key="d0">1</data>
+  <data key="d3">Bridge 6</data>
+  <data key="d4">bridge</data>
+  <data key="d1">84.14285714285714</data>
+  <data key="d2">-70.42857142857143</data>
+  <data key="d5">Metric size not established in sources checked</data>
+</node>
+<edge source="V001" target="H1">
+  <data key="d7">11.318217210158432</data>
+</edge>
+<edge source="V002" target="H1">
+  <data key="d7">14.801637635560272</data>
+</edge>
+<edge source="V003" target="H6">
+  <data key="d7">9.586470078429373</data>
+</edge>
+<edge source="V004" target="H6">
+  <data key="d7">5.539519338023704</data>
+</edge>
+<edge source="V005" target="H6">
+  <data key="d7">14.711784879214198</data>
+</edge>
+<edge source="V012" target="H5">
+  <data key="d7">12.491952996160524</data>
+</edge>
+<edge source="V013" target="H5">
+  <data key="d7">4.299614065699003</data>
+</edge>
+<edge source="V013" target="B5">
+  <data key="d7">12.45752470803248</data>
+</edge>
+<edge source="V014" target="H5">
+  <data key="d7">9.41730468273572</data>
+</edge>
+<edge source="V014" target="B5">
+  <data key="d7">12.044547852685204</data>
+</edge>
+<edge source="V016" target="B4">
+  <data key="d7">8.353507763318623</data>
+</edge>
+<edge source="V017" target="B4">
+  <data key="d7">3.0087012513798252</data>
+</edge>
+<edge source="V018" target="B4">
+  <data key="d7">10.669208438129424</data>
+</edge>
+<edge source="V022" target="H3">
+  <data key="d7">9.928470333146317</data>
+</edge>
+<edge source="V023" target="H3">
+  <data key="d7">2.9825765528009542</data>
+</edge>
+<edge source="V024" target="H3">
+  <data key="d7">10.702840988824462</data>
+</edge>
+<edge source="V026" target="H7">
+  <data key="d7">9.709323147043902</data>
+</edge>
+<edge source="V027" target="H7">
+  <data key="d7">4.950402608604469</data>
+</edge>
+<edge source="V028" target="H7">
+  <data key="d7">14.282579861541583</data>
+</edge>
+<edge source="V029" target="H2">
+  <data key="d7">15.852299656750573</data>
+</edge>
+<edge source="V032" target="H1">
+  <data key="d7">13.30427732919224</data>
+</edge>
+</graph></graphml>

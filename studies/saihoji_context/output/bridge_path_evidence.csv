@@ -1,0 +1,27 @@
+osm_way,bridge,access,source,url,node_ids
+385426434,False,private,GSImaps/std,https://www.openstreetmap.org/way/385426434,3904784198 3887725234 3887725232 3887725235 3887725233 3887725236 3887725241 3887725240 3887725239 3887725244 3887725248 12389960172
+385426440,False,private,GSImaps/std,https://www.openstreetmap.org/way/385426440,12389960153 3887726837 3887726871
+385521053,True,no,unspecified,https://www.openstreetmap.org/way/385521053,3888695569 3888695568
+385661425,True,unspecified,GSImaps/std,https://www.openstreetmap.org/way/385661425,3889966137 3887726926
+385661426,True,unspecified,GSImaps/std,https://www.openstreetmap.org/way/385661426,3887726970 3887726969
+385661429,False,private,unspecified,https://www.openstreetmap.org/way/385661429,3889966132 3889966133
+385661432,True,private,unspecified,https://www.openstreetmap.org/way/385661432,3889966129 3889966132
+385661436,True,private,unspecified,https://www.openstreetmap.org/way/385661436,3889966125 3889966128
+385661441,False,private,GSImaps/std,https://www.openstreetmap.org/way/385661441,3889966139 3887726896 3889966136
+385661446,False,private,unspecified,https://www.openstreetmap.org/way/385661446,3889966128 3889966130 3889966126 3889966129
+387159890,True,unspecified,GSImaps/std,https://www.openstreetmap.org/way/387159890,3904821722 3904821725
+387163986,True,private,unspecified,https://www.openstreetmap.org/way/387163986,3904885527 3904885528
+387163987,True,private,unspecified,https://www.openstreetmap.org/way/387163987,3904885521 3904885523
+387163989,False,private,unspecified,https://www.openstreetmap.org/way/387163989,3904885520 3904885521
+387163990,False,private,unspecified,https://www.openstreetmap.org/way/387163990,3904885523 3904885524 3904885522 3904885525 3904885526
+387167110,True,private,unspecified,https://www.openstreetmap.org/way/387167110,3904915780 3904915783
+387360988,True,private,unspecified,https://www.openstreetmap.org/way/387360988,3906583728 3906583731
+387360989,True,private,unspecified,https://www.openstreetmap.org/way/387360989,3906583727 3906583730
+387360990,True,private,unspecified,https://www.openstreetmap.org/way/387360990,3906583729 3906583732
+388843995,True,private,unspecified,https://www.openstreetmap.org/way/388843995,3920309291 3920309292
+1339443362,True,unspecified,GSImaps/std,https://www.openstreetmap.org/way/1339443362,12389960151 12389960152
+1339443364,True,private,GSImaps/std,https://www.openstreetmap.org/way/1339443364,12389960154 12389960153
+1339443365,False,private,GSImaps/std,https://www.openstreetmap.org/way/1339443365,3887725241 12389960154
+1339443366,True,unspecified,GSImaps/std,https://www.openstreetmap.org/way/1339443366,12389960156 12389960155
+1339443374,False,private,GSImaps/std,https://www.openstreetmap.org/way/1339443374,12389960173 3888695570 3888695569
+1339443375,False,private,GSImaps/std,https://www.openstreetmap.org/way/1339443375,12389960172 12389960173

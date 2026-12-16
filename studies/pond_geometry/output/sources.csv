@@ -1,0 +1,9 @@
+role,publisher,url,local_file,note
+Measured geometry,OpenStreetMap / Overpass API,https://overpass-api.de/api/interpreter,sources/*_osm.json; exact requests in *_query.txt,"Snapshot 2026-11-30 UTC / retrieved 2026-11-29 Chicago; contemporary data, not historical plans."
+British reference plan,National Trust: Stourhead,https://nt.global.ssl.fastly.net/binaries/content/assets/website/national/regions/wiltshire/places/stourhead/pdf/stourhead-map.pdf,sources/stourhead_visitor_map.pdf,Illustrated visitor plan; not used as a scale-accurate raster.
+British reference plan,National Trust: Stowe,https://nt.global.ssl.fastly.net/binaries/content/assets/website/national/regions/oxfordshire-buckinghamshire-berkshire/places/stowe-gardens/pdf/2022-bhh-map-updated-october.pdf,sources/stowe_visitor_map.pdf,"2022 named download; illustrated visitor plan, not used for measurement."
+Japanese reference map,Bowdoin College: Saihō-ji,https://learn.bowdoin.edu/japanese-gardens/GardensPage/saijo-ji/saijo-ji.html,sources/saihoji_bowdoin_map.png,Published digital map; no historic survey date established. Not used for measurement.
+Japanese reference map,Bowdoin College: Katsura,https://learn.bowdoin.edu/japanese-gardens/GardensPage/katsura/katsura.html,sources/katsura_bowdoin_map.png,Published digital map; no historic survey date established. Not used for measurement.
+Site identification,Imperial Household Agency: Katsura,https://kyoto-gosho.kunaicho.go.jp/en/katsura-rikyu/,sources/katsura_official.html,"Official site context, not measured geometry."
+Site identification,Saihō-ji official site,https://saihoji-kokedera.com/en/,,"Official site context, not measured geometry."
+Data licence,OpenStreetMap copyright / ODbL,https://www.openstreetmap.org/copyright,,Derived OSM databases distributed under ODbL; published reference maps retain their respective copyrights.

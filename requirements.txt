@@ -1,0 +1,13 @@
+numpy
+pandas
+scipy
+matplotlib
+networkx
+shapely>=2.0
+pyproj>=3.6
+fiona>=1.9
+nbformat
+nbclient
+ipykernel
+ipython
+jupyterlab

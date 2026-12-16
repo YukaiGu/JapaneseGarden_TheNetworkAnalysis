@@ -1,0 +1,113 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd"><key id="d6" for="edge" attr.name="cost" attr.type="double"/>
+<key id="d5" for="edge" attr.name="weight" attr.type="double"/>
+<key id="d4" for="node" attr.name="area_m2" attr.type="double"/>
+<key id="d3" for="node" attr.name="y" attr.type="double"/>
+<key id="d2" for="node" attr.name="x" attr.type="double"/>
+<key id="d1" for="node" attr.name="category" attr.type="string"/>
+<key id="d0" for="node" attr.name="name" attr.type="string"/>
+<graph edgedefault="undirected"><node id="T01">
+  <data key="d0">Pebble Alcove</data>
+  <data key="d1">structure</data>
+  <data key="d2">397.60753383965425</data>
+  <data key="d3">-172.68515000063076</data>
+  <data key="d4">23.376398887123077</data>
+</node>
+<node id="T02">
+  <data key="d0">Temple of Friendship</data>
+  <data key="d1">structure</data>
+  <data key="d2">549.003524223506</data>
+  <data key="d3">-206.30935600005586</data>
+  <data key="d4">182.33642979143573</data>
+</node>
+<node id="T05">
+  <data key="d0">Cascade and Artificial Ruins</data>
+  <data key="d1">structure</data>
+  <data key="d2">181.4498529821595</data>
+  <data key="d3">-236.92235600028113</data>
+  <data key="d4">25.655376479801017</data>
+</node>
+<node id="T06">
+  <data key="d0">Rotunda</data>
+  <data key="d1">structure</data>
+  <data key="d2">-82.27484604881838</data>
+  <data key="d3">-75.00741600053786</data>
+  <data key="d4">52.623640155307044</data>
+</node>
+<node id="T07">
+  <data key="d0">Temple of Venus</data>
+  <data key="d1">structure</data>
+  <data key="d2">-66.45341883775993</data>
+  <data key="d3">-516.886590000493</data>
+  <data key="d4">182.39750140668627</data>
+</node>
+<node id="T08">
+  <data key="d0">Hermitage</data>
+  <data key="d1">structure</data>
+  <data key="d2">73.12444485662846</data>
+  <data key="d3">-353.32968000054495</data>
+  <data key="d4">65.78838499064489</data>
+</node>
+<node id="T09">
+  <data key="d0">Western Lake Pavilion</data>
+  <data key="d1">structure</data>
+  <data key="d2">246.93412378947093</data>
+  <data key="d3">-311.401002000572</data>
+  <data key="d4">49.57112692121411</data>
+</node>
+<node id="T10">
+  <data key="d0">Eastern Lake Pavilion</data>
+  <data key="d1">structure</data>
+  <data key="d2">316.7709993554879</data>
+  <data key="d3">-277.41500600047846</data>
+  <data key="d4">49.26374837912306</data>
+</node>
+<edge source="T01" target="T02">
+  <data key="d5">0.4038831966172608</data>
+  <data key="d6">2.4759633685568954</data>
+</edge>
+<edge source="T01" target="T05">
+  <data key="d5">0.2098832038922323</data>
+  <data key="d6">4.764554673529117</data>
+</edge>
+<edge source="T01" target="T09">
+  <data key="d5">0.1771006878571257</data>
+  <data key="d6">5.646505454607497</data>
+</edge>
+<edge source="T01" target="T10">
+  <data key="d5">0.33391136576377944</data>
+  <data key="d6">2.9948067137895356</data>
+</edge>
+<edge source="T02" target="T10">
+  <data key="d5">0.18246403044436507</data>
+  <data key="d6">5.4805322318302565</data>
+</edge>
+<edge source="T05" target="T08">
+  <data key="d5">0.47151931772612654</data>
+  <data key="d6">2.1208038831207165</data>
+</edge>
+<edge source="T05" target="T09">
+  <data key="d5">0.8393745963760154</data>
+  <data key="d6">1.1913631938796836</data>
+</edge>
+<edge source="T05" target="T10">
+  <data key="d5">0.6127123462705599</data>
+  <data key="d6">1.632087236509549</data>
+</edge>
+<edge source="T07" target="T08">
+  <data key="d5">0.42574257425742573</data>
+  <data key="d6">2.3488372093023258</data>
+</edge>
+<edge source="T08" target="T09">
+  <data key="d5">0.44667120178193614</data>
+  <data key="d6">2.2387832392386864</data>
+</edge>
+<edge source="T08" target="T10">
+  <data key="d5">0.2766048108043275</data>
+  <data key="d6">3.6152661159151287</data>
+</edge>
+<edge source="T09" target="T10">
+  <data key="d5">0.6686503615642339</data>
+  <data key="d6">1.4955499278585749</data>
+</edge>
+</graph></graphml>

@@ -1,0 +1,119 @@
+/Users/guyuanoo/Documents/ChatGPT/Garden/garden_overlay/build_comparison.py:72: DeprecationWarning: The 'shapely.ops.transform()' function is deprecated. Use 'shapely.transform()' or 'shapely.transform_coordseq()' instead. See https://shapely.readthedocs.io/en/latest/manual.html#shapely.ops.transform for more details.
+  water=transform(project.transform,unary_union(waters))
+/Users/guyuanoo/Documents/ChatGPT/Garden/garden_overlay/build_comparison.py:79: DeprecationWarning: The 'shapely.ops.transform()' function is deprecated. Use 'shapely.transform()' or 'shapely.transform_coordseq()' instead. See https://shapely.readthedocs.io/en/latest/manual.html#shapely.ops.transform for more details.
+  geographic_crop=transform(inverse.transform,crop)
+/Users/guyuanoo/Documents/ChatGPT/Garden/garden_overlay/build_comparison.py:80: DeprecationWarning: The 'shapely.ops.transform()' function is deprecated. Use 'shapely.transform()' or 'shapely.transform_coordseq()' instead. See https://shapely.readthedocs.io/en/latest/manual.html#shapely.ops.transform for more details.
+  coverage=transform(project.transform,box(bb[1],bb[0],bb[3],bb[2]))
+/Users/guyuanoo/Documents/ChatGPT/Garden/garden_overlay/build_comparison.py:90: DeprecationWarning: The 'shapely.ops.transform()' function is deprecated. Use 'shapely.transform()' or 'shapely.transform_coordseq()' instead. See https://shapely.readthedocs.io/en/latest/manual.html#shapely.ops.transform for more details.
+  geom=transform(project.transform,shapely.make_valid(geom)).intersection(crop).intersection(coverage)
+/Users/guyuanoo/Documents/ChatGPT/Garden/garden_overlay/build_comparison.py:115: DeprecationWarning: The 'shapely.ops.transform()' function is deprecated. Use 'shapely.transform()' or 'shapely.transform_coordseq()' instead. See https://shapely.readthedocs.io/en/latest/manual.html#shapely.ops.transform for more details.
+  geom=transform(d['inverse'].transform,d['water']);features=[(t,transform(d['inverse'].transform,g),p) for t,g,p in d['features']];crs=CRS.from_epsg(4326).to_wkt()
+{
+  "measurements": [
+    {
+      "garden": "Stourhead",
+      "key": "stourhead",
+      "water_area_m2": 74606.05,
+      "water_span_m": 598.04,
+      "water_width_m": 598.04,
+      "water_height_m": 576.65,
+      "window_side_m": 1016.66,
+      "mapped_path_length_in_window_m": 7636.55,
+      "path_pieces": 66,
+      "water_centroid_lon": -2.3264158489803215,
+      "water_centroid_lat": 51.105064343285235,
+      "osm_snapshot": "2026-11-30T02:42:37Z",
+      "water_relations": "1431358"
+    },
+    {
+      "garden": "Stowe",
+      "key": "stowe",
+      "water_area_m2": 70909.42,
+      "water_span_m": 874.29,
+      "water_width_m": 874.29,
+      "water_height_m": 494.76,
+      "window_side_m": 1486.29,
+      "mapped_path_length_in_window_m": 13762.9,
+      "path_pieces": 180,
+      "water_centroid_lon": -1.0162878754590563,
+      "water_centroid_lat": 52.0268863583981,
+      "osm_snapshot": "2026-11-30T02:42:37Z",
+      "water_relations": "1852749;9285012"
+    },
+    {
+      "garden": "Saihō-ji",
+      "key": "saihoji",
+      "water_area_m2": 2404.17,
+      "water_span_m": 99.44,
+      "water_width_m": 74.59,
+      "water_height_m": 99.44,
+      "window_side_m": 169.04,
+      "mapped_path_length_in_window_m": 820.27,
+      "path_pieces": 64,
+      "water_centroid_lon": 135.68455133092607,
+      "water_centroid_lat": 34.99238129007408,
+      "osm_snapshot": "2026-11-30T02:42:37Z",
+      "water_relations": "5734670"
+    },
+    {
+      "garden": "Katsura",
+      "key": "katsura",
+      "water_area_m2": 6284.39,
+      "water_span_m": 222.47,
+      "water_width_m": 187.22,
+      "water_height_m": 222.47,
+      "window_side_m": 378.2,
+      "mapped_path_length_in_window_m": 3098.57,
+      "path_pieces": 70,
+      "water_centroid_lon": 135.71019941509155,
+      "water_centroid_lat": 34.98388480177544,
+      "osm_snapshot": "2026-11-30T02:42:37Z",
+      "water_relations": "7889727"
+    }
+  ],
+  "overlaps": [
+    {
+      "garden_a": "Stourhead",
+      "garden_b": "Stowe",
+      "north_up_centroid_iou": 0.16228619692885773,
+      "north_up_bbox_center_iou": 0.09228077952864422,
+      "second_garden_rotated_90deg_iou": 0.17544529320546381
+    },
+    {
+      "garden_a": "Stourhead",
+      "garden_b": "Saihō-ji",
+      "north_up_centroid_iou": 0.29263160649230896,
+      "north_up_bbox_center_iou": 0.27101244439216654,
+      "second_garden_rotated_90deg_iou": 0.2746715936062115
+    },
+    {
+      "garden_a": "Stourhead",
+      "garden_b": "Katsura",
+      "north_up_centroid_iou": 0.28594277339635743,
+      "north_up_bbox_center_iou": 0.32051686038239846,
+      "second_garden_rotated_90deg_iou": 0.26861925856695484
+    },
+    {
+      "garden_a": "Stowe",
+      "garden_b": "Saihō-ji",
+      "north_up_centroid_iou": 0.12977335387945507,
+      "north_up_bbox_center_iou": 0.0916785787481365,
+      "second_garden_rotated_90deg_iou": 0.1346235052863905
+    },
+    {
+      "garden_a": "Stowe",
+      "garden_b": "Katsura",
+      "north_up_centroid_iou": 0.1345584797494099,
+      "north_up_bbox_center_iou": 0.12193707233482892,
+      "second_garden_rotated_90deg_iou": 0.1853753019783678
+    },
+    {
+      "garden_a": "Saihō-ji",
+      "garden_b": "Katsura",
+      "north_up_centroid_iou": 0.22740818979206776,
+      "north_up_bbox_center_iou": 0.16790982384908362,
+      "second_garden_rotated_90deg_iou": 0.1877459882262436
+    }
+  ],
+  "validated_layers": 48
+}

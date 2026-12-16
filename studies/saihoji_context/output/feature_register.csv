@@ -1,0 +1,38 @@
+id,name,layer,source_x_px,source_y_px,easting,northing,longitude,latitude,status
+H1,Kanno-do,architecture_markers,230,230,-28848.280946164195,-111717.23063368346,135.68398415378468,34.99257022556739,Approximate source-plan annotation; visibility and visual salience unknown
+H2,Shoan-do (tea house),architecture_markers,198,433,-28844.216156525537,-111747.4196212345,135.6840297263976,34.992298199512966,Approximate source-plan annotation; visibility and visual salience unknown
+H3,Shonan-tei (tea house),architecture_markers,322,761,-28814.22912934143,-111790.28311434088,135.68435969438931,34.991912656266564,Approximate source-plan annotation; visibility and visual salience unknown
+H4,Chinjyu-do,architecture_markers,543,427,-28798.47801195288,-111734.9453729171,135.6845303208352,34.99241195292039,Approximate source-plan annotation; visibility and visual salience unknown
+H5,Tanhoku-tei (tea house),architecture_markers,787,417,-28766.366090951677,-111725.29747638525,135.68488174919108,34.99249983847445,"Approximate source-plan annotation; visibility and visual salience unknown; source calls it Tanhoku-tei, nearby OSM building is labelled Kyuhokutei; identity not resolved"
+H6,Kojyo-kan (side door),architecture_markers,327,30,-28843.558913862926,-111685.28376163251,135.68403477341747,34.9928583487744,Approximate source-plan annotation; visibility and visual salience unknown
+H7,Side door,architecture_markers,166,555,-28843.475161929822,-111765.99258419505,135.68403848682553,34.992130792615136,Approximate source-plan annotation; visibility and visual salience unknown
+B1,Bridge 1,bridge_markers,486,392,-28807.511634301787,-111731.84490511035,135.68443125709663,34.99243964525629,Approximate source-plan annotation; visibility and visual salience unknown
+B2,Bridge 2,bridge_markers,477,453,-28806.208121174106,-111740.89574423016,135.68444584923478,34.9923580925823,Approximate source-plan annotation; visibility and visual salience unknown
+B3,Bridge 3,bridge_markers,580,579,-28787.309111833503,-111755.49780679715,135.68465337824347,34.992226998580755,Approximate source-plan annotation; visibility and visual salience unknown
+B4,Bridge 4,bridge_markers,692,649,-28769.508443087063,-111761.76606879929,135.68484858719208,34.99217099895841,Approximate source-plan annotation; visibility and visual salience unknown
+B5,Bridge 5,bridge_markers,681,447,-28779.26358117367,-111733.16800631638,135.68474073888456,34.992428521924765,Approximate source-plan annotation; visibility and visual salience unknown
+B6,Bridge 6,bridge_markers,589,493,-28789.63848762876,-111742.8617749025,135.6846274248361,34.992340841209,Approximate source-plan annotation; visibility and visual salience unknown
+H8_01,Stone tablet,architecture_markers,290,327,-28836.303320472627,-111729.12138998875,135.68411577164005,34.992463376489546,Approximate source-plan annotation; visibility and visual salience unknown
+H8_02,Stone tablet,architecture_markers,355,779,-28809.092005023023,-111791.75356772514,135.68441601821652,34.991899546988435,Approximate source-plan annotation; visibility and visual salience unknown
+H9_01,Exterior house / gates,architecture_markers,125,779,-28839.748239431607,-111799.49610242611,135.68408047275668,34.99182887768354,Approximate source-plan annotation; visibility and visual salience unknown
+H9_02,Exterior house / gates,architecture_markers,668,788,-28767.003558071887,-111782.5076572919,135.68487674284665,34.99198409282598,Approximate source-plan annotation; visibility and visual salience unknown
+P1,Kongo Pond,water_labels,411,238,-28823.827546510773,-111712.28485719369,135.6842518514751,34.99261550676624,Approximate source-plan annotation; visibility and visual salience unknown
+P2,Golden Pond,water_labels,412,559,-28810.522181883396,-111758.2850692284,135.68439919372787,34.992201211753596,Approximate source-plan annotation; visibility and visual salience unknown
+P2I1,Asahi Island and Yuhi Island,water_labels,550,513,-28794.01602854659,-111747.0427937021,135.68457961683626,34.99230302637958,Approximate source-plan annotation; visibility and visual salience unknown
+P2I2,Kasumi Island,water_labels,623,626,-28779.64910706381,-111760.79045185672,135.68473747052778,34.99217950536407,Approximate source-plan annotation; visibility and visual salience unknown
+P1Q1,Yodomari stone,focal_objects,383,245,-28827.272368283157,-111714.2312806125,135.68421418337078,34.9925978623723,Approximate source-plan annotation; visibility and visual salience unknown
+P2Q2,Boat in the pond,focal_objects,532,283,-28805.85314865071,-111714.66495767182,135.68444883016943,34.99259456300588,Approximate source-plan annotation; visibility and visual salience unknown
+P2Q3,Stones in the pond,focal_objects,488,602,-28798.627811942762,-111761.89319803039,135.68452961197235,34.992169024507035,Approximate source-plan annotation; visibility and visual salience unknown
+O1_01,Water changes,visual_change_markers,495,307,-28809.799975590344,-111719.3522809267,135.68440575777743,34.99255219623493,"Schematic annotation anchor, not surveyed object or full inventory"
+O1_02,Water changes,visual_change_markers,607,386,-28791.62999628358,-111726.9112123278,135.68460505781778,34.99248457264667,"Schematic annotation anchor, not surveyed object or full inventory"
+O1_03,Water changes,visual_change_markers,364,654,-28813.0217265797,-111773.52463510174,135.68437234055807,34.992063761821036,"Schematic annotation anchor, not surveyed object or full inventory"
+O2,Tree changes,visual_change_markers,248,587,-28831.23244370879,-111767.82124900998,135.6841726593542,34.99211465685723,"Schematic annotation anchor, not surveyed object or full inventory"
+O3,Wall changes,visual_change_markers,832,570,-28754.08985252008,-111745.72401242149,135.68501693163245,34.99231605016901,"Schematic annotation anchor, not surveyed object or full inventory"
+G_01,Plant element,plant_examples,338,298,-28831.09549833392,-111723.34673304102,135.68417261944276,34.99251558118655,"Schematic annotation anchor, not surveyed object or full inventory"
+G_02,Plant element,plant_examples,484,365,-28808.886141934152,-111728.04022330223,135.6844160687597,34.99247390384267,"Schematic annotation anchor, not surveyed object or full inventory"
+G_03,Plant element,plant_examples,285,567,-28827.121478742338,-111763.70755659908,135.6842175492602,34.992151857330086,"Schematic annotation anchor, not surveyed object or full inventory"
+G_04,Plant element,plant_examples,374,637,-28812.38643343676,-111770.75007207133,135.68437920366938,34.99208879151848,"Schematic annotation anchor, not surveyed object or full inventory"
+R_01,Path element,path_annotations,430,75,-28827.983699565273,-111688.26979960898,135.68420549235978,34.99283187472207,"Schematic annotation anchor, not surveyed object or full inventory"
+R_02,Path element,path_annotations,613,129,-28801.376136652132,-111689.85345143623,135.68449701425126,34.99281835651367,"Schematic annotation anchor, not surveyed object or full inventory"
+R_03,Path element,path_annotations,756,484,-28767.748706248945,-111735.94935204675,135.68486697171414,34.99240377665089,"Schematic annotation anchor, not surveyed object or full inventory"
+R_04,Path element,path_annotations,354,366,-28826.17254426708,-111732.55984627898,135.68422686570278,34.99243266883751,"Schematic annotation anchor, not surveyed object or full inventory"

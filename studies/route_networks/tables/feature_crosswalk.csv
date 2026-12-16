@@ -1,0 +1,47 @@
+garden,id,name,category,included
+Saiho-ji,H1,Kanno-do,structure,True
+Saiho-ji,H2,Shoan-do (tea house),structure,True
+Saiho-ji,H3,Shonan-tei (tea house),structure,True
+Saiho-ji,H4,Chinjyu-do,structure,True
+Saiho-ji,H5,Tanhoku-tei (tea house),structure,True
+Saiho-ji,H6,Kojyo-kan (side door),structure,True
+Saiho-ji,H7,Side door,structure,True
+Saiho-ji,B1,Bridge 1,bridge,True
+Saiho-ji,B2,Bridge 2,bridge,True
+Saiho-ji,B3,Bridge 3,bridge,True
+Saiho-ji,B4,Bridge 4,bridge,True
+Saiho-ji,B5,Bridge 5,bridge,True
+Saiho-ji,B6,Bridge 6,bridge,True
+Saiho-ji,H8_01,Stone tablet,structure,False
+Saiho-ji,H8_02,Stone tablet,structure,False
+Saiho-ji,H9_01,Exterior house / gates,structure,False
+Saiho-ji,H9_02,Exterior house / gates,structure,False
+Saiho-ji,P1,Kongo Pond,pond,False
+Saiho-ji,P2,Golden Pond,pond,False
+Saiho-ji,P2I1,Asahi Island and Yuhi Island,island,False
+Saiho-ji,P2I2,Kasumi Island,island,False
+Saiho-ji,P1Q1,Yodomari stone,pond object,False
+Saiho-ji,P2Q2,Boat in the pond,pond object,False
+Saiho-ji,P2Q3,Stones in the pond,pond object,False
+Saiho-ji,O1_01,Water changes,variation,False
+Saiho-ji,O1_02,Water changes,variation,False
+Saiho-ji,O1_03,Water changes,variation,False
+Saiho-ji,O2,Tree changes,variation,False
+Saiho-ji,O3,Wall changes,variation,False
+Saiho-ji,G_01,Plant element,plant,False
+Saiho-ji,G_02,Plant element,plant,False
+Saiho-ji,G_03,Plant element,plant,False
+Saiho-ji,G_04,Plant element,plant,False
+Saiho-ji,R_01,Path element,path annotation,False
+Saiho-ji,R_02,Path element,path annotation,False
+Saiho-ji,R_03,Path element,path annotation,False
+Saiho-ji,R_04,Path element,path annotation,False
+Stourhead,F01,Temple of Flora,structure,True
+Stourhead,F02,Boat House,structure,True
+Stourhead,F03,The Grotto,structure,True
+Stourhead,F04,Gothic Cottage,structure,True
+Stourhead,F05,Pantheon,structure,True
+Stourhead,F06,Iron Bridge,bridge,True
+Stourhead,F07,Temple of Apollo,structure,True
+Stourhead,F08,Palladian Bridge,bridge,True
+Stourhead,F09,Bristol Cross,monument,False

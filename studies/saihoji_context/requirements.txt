@@ -1,0 +1,11 @@
+numpy
+scipy
+matplotlib
+networkx
+shapely
+pyproj
+fiona
+nbformat
+nbclient
+ipykernel
+ipython

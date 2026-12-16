@@ -1,0 +1,883 @@
+{
+  "source": "garden_network.json",
+  "features": [
+    "H1",
+    "H2",
+    "H3",
+    "H4",
+    "H5",
+    "H6",
+    "H7",
+    "B1",
+    "B2",
+    "B3",
+    "B4",
+    "B5",
+    "B6",
+    "P1Q1",
+    "P2Q2",
+    "P2Q3"
+  ],
+  "weighting": "equal_category",
+  "feature_weights": {
+    "H1": 0.047619047619047616,
+    "H2": 0.047619047619047616,
+    "H3": 0.047619047619047616,
+    "H4": 0.047619047619047616,
+    "H5": 0.047619047619047616,
+    "H6": 0.047619047619047616,
+    "H7": 0.047619047619047616,
+    "B1": 0.05555555555555555,
+    "B2": 0.05555555555555555,
+    "B3": 0.05555555555555555,
+    "B4": 0.05555555555555555,
+    "B5": 0.05555555555555555,
+    "B6": 0.05555555555555555,
+    "P1Q1": 0.1111111111111111,
+    "P2Q2": 0.1111111111111111,
+    "P2Q3": 0.1111111111111111
+  },
+  "parameters": {
+    "k": 3,
+    "max_profile_difference_m": 15.0,
+    "min_route_separation_m": 50.0
+  },
+  "nodes": [
+    "V01",
+    "V02",
+    "V03",
+    "V04",
+    "V05",
+    "V06",
+    "V07",
+    "V08",
+    "V09",
+    "V10",
+    "V11",
+    "V12",
+    "V13",
+    "V14",
+    "V15",
+    "V16",
+    "V17",
+    "V18",
+    "V19",
+    "V20",
+    "V21",
+    "V22",
+    "V23",
+    "V24",
+    "V25",
+    "V26",
+    "V27",
+    "V28",
+    "V29",
+    "V30",
+    "V31",
+    "V32",
+    "V33",
+    "V34",
+    "V35",
+    "V36",
+    "V37",
+    "V38",
+    "V39",
+    "V40",
+    "V41",
+    "V42",
+    "V43",
+    "V44",
+    "V45",
+    "V46",
+    "V47",
+    "V48",
+    "V49",
+    "V50"
+  ],
+  "edges": [
+    {
+      "source": "V01",
+      "target": "V02",
+      "profile_difference_m": 4.5387469426620175,
+      "weight": 0.18054625176996852,
+      "physical_distance_m": 6.577636818983621,
+      "route_separation_m": 6.58,
+      "nonlocal_route": false
+    },
+    {
+      "source": "V01",
+      "target": "V50",
+      "profile_difference_m": 4.956081321315467,
+      "weight": 0.1678956256727433,
+      "physical_distance_m": 8.558323314714377,
+      "route_separation_m": 310.37,
+      "nonlocal_route": true
+    },
+    {
+      "source": "V01",
+      "target": "V49",
+      "profile_difference_m": 9.242844078889714,
+      "weight": 0.09762913428126656,
+      "physical_distance_m": 13.199412479194608,
+      "route_separation_m": 303.91,
+      "nonlocal_route": true
+    },
+    {
+      "source": "V02",
+      "target": "V03",
+      "profile_difference_m": 5.0851209191035736,
+      "weight": 0.16433527177095347,
+      "physical_distance_m": 6.572981183044194,
+      "route_separation_m": 6.57,
+      "nonlocal_route": false
+    },
+    {
+      "source": "V02",
+      "target": "V50",
+      "profile_difference_m": 9.11581388019812,
+      "weight": 0.09885512049183875,
+      "physical_distance_m": 15.054323400977689,
+      "route_separation_m": 303.79,
+      "nonlocal_route": true
+    },
+    {
+      "source": "V03",
+      "target": "V04",
+      "profile_difference_m": 5.183839127059991,
+      "weight": 0.1617118394338687,
+      "physical_distance_m": 6.453918284615153,
+      "route_separation_m": 6.450000000000001,
+      "nonlocal_route": false
+    },
+    {
+      "source": "V03",
+      "target": "V07",
+      "profile_difference_m": 7.172596882004871,
+      "weight": 0.12236012792970204,
+      "physical_distance_m": 16.760619539472245,
+      "route_separation_m": 25.5,
+      "nonlocal_route": false
+    },
+    {
+      "source": "V04",
+      "target": "V06",
+      "profile_difference_m": 3.5997017072185833,
+      "weight": 0.21740540227437813,
+      "physical_distance_m": 8.718968296952644,
+      "route_separation_m": 12.589999999999996,
+      "nonlocal_route": false
+    },
+    {
+      "source": "V04",
+      "target": "V07",
+      "profile_difference_m": 5.2261196111910975,
+      "weight": 0.16061368275073878,
+      "physical_distance_m": 13.620213070346317,
+      "route_separation_m": 19.049999999999997,
+      "nonlocal_route": false
+    },
+    {
+      "source": "V04",
+      "target": "V05",
+      "profile_difference_m": 5.24862272183765,
+      "weight": 0.16003526609235116,
+      "physical_distance_m": 6.555882231762151,
+      "route_separation_m": 6.559999999999999,
+      "nonlocal_route": false
+    },
+    {
+      "source": "V05",
+      "target": "V06",
+      "profile_difference_m": 3.5797227657131594,
+      "weight": 0.21835382863929298,
+      "physical_distance_m": 6.028842241716911,
+      "route_separation_m": 6.029999999999998,
+      "nonlocal_route": false
+    },
+    {
+      "source": "V05",
+      "target": "V07",
+      "profile_difference_m": 7.494583864470879,
+      "weight": 0.11772207043391045,
+      "physical_distance_m": 12.480188381623744,
+      "route_separation_m": 12.489999999999998,
+      "nonlocal_route": false
+    },
+    {
+      "source": "V06",
+      "target": "V07",
+      "profile_difference_m": 3.932841070891231,
+      "weight": 0.20272293099021882,
+      "physical_distance_m": 6.460239459768578,
+      "route_separation_m": 6.460000000000001,
+      "nonlocal_route": false
+    },
+    {
+      "source": "V06",
+      "target": "V08",
+      "profile_difference_m": 6.272109085543108,
+      "weight": 0.1375116885949898,
+      "physical_distance_m": 12.81102841225449,
+      "route_separation_m": 13.04,
+      "nonlocal_route": false
+    },
+    {
+      "source": "V07",
+      "target": "V08",
+      "profile_difference_m": 2.8377781662129484,
+      "weight": 0.26056743164672863,
+      "physical_distance_m": 6.585388898066348,
+      "route_separation_m": 6.579999999999998,
+      "nonlocal_route": false
+    },
+    {
+      "source": "V08",
+      "target": "V09",
+      "profile_difference_m": 2.9785469718458466,
+      "weight": 0.2513480441670015,
+      "physical_distance_m": 6.446008098673415,
+      "route_separation_m": 6.450000000000003,
+      "nonlocal_route": false
+    },
+    {
+      "source": "V08",
+      "target": "V10",
+      "profile_difference_m": 6.5078825220370184,
+      "weight": 0.1331933467345574,
+      "physical_distance_m": 12.971711765316439,
+      "route_separation_m": 13.010000000000005,
+      "nonlocal_route": false
+    },
+    {
+      "source": "V09",
+      "target": "V10",
+      "profile_difference_m": 3.6450846442150078,
+      "weight": 0.21528132996357793,
+      "physical_distance_m": 6.554325569688263,
+      "route_separation_m": 6.560000000000002,
+      "nonlocal_route": false
+    },
+    {
+      "source": "V09",
+      "target": "V11",
+      "profile_difference_m": 4.556423252633896,
+      "weight": 0.1799718910048785,
+      "physical_distance_m": 10.227015045197394,
+      "route_separation_m": 12.43,
+      "nonlocal_route": false
+    },
+    {
+      "source": "V10",
+      "target": "V11",
+      "profile_difference_m": 3.8021967334686924,
+      "weight": 0.20823803261339657,
+      "physical_distance_m": 5.872801368884133,
+      "route_separation_m": 5.869999999999997,
+      "nonlocal_route": false
+    },
+    {
+      "source": "V10",
+      "target": "V12",
+      "profile_difference_m": 6.660599262805301,
+      "weight": 0.13053809051927895,
+      "physical_distance_m": 11.418745776224322,
+      "route_separation_m": 11.469999999999992,
+      "nonlocal_route": false
+    },
+    {
+      "source": "V11",
+      "target": "V12",
+      "profile_difference_m": 2.9648814853585996,
+      "weight": 0.2522143483210712,
+      "physical_distance_m": 5.6006559382607595,
+      "route_separation_m": 5.599999999999994,
+      "nonlocal_route": false
+    },
+    {
+      "source": "V11",
+      "target": "V13",
+      "profile_difference_m": 7.388758729012304,
+      "weight": 0.11920714760117322,
+      "physical_distance_m": 11.828709453991115,
+      "route_separation_m": 12.180000000000007,
+      "nonlocal_route": false
+    },
+    {
+      "source": "V12",
+      "target": "V13",
+      "profile_difference_m": 4.5787344893332165,
+      "weight": 0.1792521228447139,
+      "physical_distance_m": 6.585388898066348,
+      "route_separation_m": 6.5800000000000125,
+      "nonlocal_route": false
+    },
+    {
+      "source": "V13",
+      "target": "V14",
+      "profile_difference_m": 4.440260431372544,
+      "weight": 0.18381472957310357,
+      "physical_distance_m": 6.659349726175237,
+      "route_separation_m": 6.659999999999997,
+      "nonlocal_route": false
+    },
+    {
+      "source": "V14",
+      "target": "V15",
+      "profile_difference_m": 3.9910976331656345,
+      "weight": 0.20035672982132066,
+      "physical_distance_m": 6.396746622068031,
+      "route_separation_m": 6.3999999999999915,
+      "nonlocal_route": false
+    },
+    {
+      "source": "V14",
+      "target": "V16",
+      "profile_difference_m": 7.398255317710505,
+      "weight": 0.11907235040725288,
+      "physical_distance_m": 12.962268634898185,
+      "route_separation_m": 13.090000000000003,
+      "nonlocal_route": false
+    },
+    {
+      "source": "V15",
+      "target": "V16",
+      "profile_difference_m": 3.7512310148781993,
+      "weight": 0.21047176970948353,
+      "physical_distance_m": 6.694499722205703,
+      "route_separation_m": 6.690000000000012,
+      "nonlocal_route": false
+    },
+    {
+      "source": "V15",
+      "target": "V17",
+      "profile_difference_m": 7.357255839785885,
+      "weight": 0.11965650198709486,
+      "physical_distance_m": 13.156824875946572,
+      "route_separation_m": 13.16000000000001,
+      "nonlocal_route": false
+    },
+    {
+      "source": "V16",
+      "target": "V17",
+      "profile_difference_m": 3.6917191762362536,
+      "weight": 0.21314148661433965,
+      "physical_distance_m": 6.468132241526726,
+      "route_separation_m": 6.469999999999999,
+      "nonlocal_route": false
+    },
+    {
+      "source": "V17",
+      "target": "V18",
+      "profile_difference_m": 3.802827895132778,
+      "weight": 0.2082106670974839,
+      "physical_distance_m": 6.464976285134149,
+      "route_separation_m": 6.469999999999999,
+      "nonlocal_route": false
+    },
+    {
+      "source": "V17",
+      "target": "V19",
+      "profile_difference_m": 6.610035359989947,
+      "weight": 0.1314054341005481,
+      "physical_distance_m": 11.960820393676844,
+      "route_separation_m": 12.459999999999994,
+      "nonlocal_route": false
+    },
+    {
+      "source": "V18",
+      "target": "V19",
+      "profile_difference_m": 3.1914532441387595,
+      "weight": 0.23858073602476157,
+      "physical_distance_m": 5.996597674804387,
+      "route_separation_m": 5.989999999999995,
+      "nonlocal_route": false
+    },
+    {
+      "source": "V18",
+      "target": "V20",
+      "profile_difference_m": 6.379054266373137,
+      "weight": 0.13551872149213884,
+      "physical_distance_m": 12.385804909867833,
+      "route_separation_m": 12.429999999999993,
+      "nonlocal_route": false
+    },
+    {
+      "source": "V19",
+      "target": "V20",
+      "profile_difference_m": 3.217730024090974,
+      "weight": 0.2370943598305643,
+      "physical_distance_m": 6.434917502602976,
+      "route_separation_m": 6.439999999999998,
+      "nonlocal_route": false
+    },
+    {
+      "source": "V19",
+      "target": "V21",
+      "profile_difference_m": 6.074798579194028,
+      "weight": 0.14134678023779462,
+      "physical_distance_m": 13.012552809201003,
+      "route_separation_m": 13.019999999999996,
+      "nonlocal_route": false
+    },
+    {
+      "source": "V20",
+      "target": "V21",
+      "profile_difference_m": 3.143059499257536,
+      "weight": 0.2413675208331444,
+      "physical_distance_m": 6.577636818983621,
+      "route_separation_m": 6.579999999999998,
+      "nonlocal_route": false
+    },
+    {
+      "source": "V21",
+      "target": "V22",
+      "profile_difference_m": 3.3426929311179685,
+      "weight": 0.23027186491460344,
+      "physical_distance_m": 6.596226503208683,
+      "route_separation_m": 6.590000000000018,
+      "nonlocal_route": false
+    },
+    {
+      "source": "V22",
+      "target": "V23",
+      "profile_difference_m": 3.889684261067169,
+      "weight": 0.20451218250680075,
+      "physical_distance_m": 6.388765649999399,
+      "route_separation_m": 6.389999999999986,
+      "nonlocal_route": false
+    },
+    {
+      "source": "V22",
+      "target": "V24",
+      "profile_difference_m": 6.38120634711372,
+      "weight": 0.13547920935593827,
+      "physical_distance_m": 11.980426212990002,
+      "route_separation_m": 12.649999999999977,
+      "nonlocal_route": false
+    },
+    {
+      "source": "V23",
+      "target": "V24",
+      "profile_difference_m": 3.045786316489435,
+      "weight": 0.24717074056143154,
+      "physical_distance_m": 6.261316285946036,
+      "route_separation_m": 6.259999999999991,
+      "nonlocal_route": false
+    },
+    {
+      "source": "V23",
+      "target": "V25",
+      "profile_difference_m": 6.207098343128601,
+      "weight": 0.13875209583527065,
+      "physical_distance_m": 12.640233787556369,
+      "route_separation_m": 12.740000000000009,
+      "nonlocal_route": false
+    },
+    {
+      "source": "V24",
+      "target": "V25",
+      "profile_difference_m": 3.2046389985630364,
+      "weight": 0.237832546466357,
+      "physical_distance_m": 6.477590885002648,
+      "route_separation_m": 6.480000000000018,
+      "nonlocal_route": false
+    },
+    {
+      "source": "V24",
+      "target": "V26",
+      "profile_difference_m": 5.857984240767411,
+      "weight": 0.14581544151931436,
+      "physical_distance_m": 12.66926217589772,
+      "route_separation_m": 12.939999999999998,
+      "nonlocal_route": false
+    },
+    {
+      "source": "V25",
+      "target": "V26",
+      "profile_difference_m": 3.471396955894964,
+      "weight": 0.22364375381202248,
+      "physical_distance_m": 6.460239459768578,
+      "route_separation_m": 6.4599999999999795,
+      "nonlocal_route": false
+    },
+    {
+      "source": "V25",
+      "target": "V27",
+      "profile_difference_m": 5.507558947079507,
+      "weight": 0.15366745167153417,
+      "physical_distance_m": 12.04498371327505,
+      "route_separation_m": 12.549999999999983,
+      "nonlocal_route": false
+    },
+    {
+      "source": "V26",
+      "target": "V27",
+      "profile_difference_m": 2.6767302666938484,
+      "weight": 0.2719807893058225,
+      "physical_distance_m": 6.091144458665097,
+      "route_separation_m": 6.090000000000003,
+      "nonlocal_route": false
+    },
+    {
+      "source": "V26",
+      "target": "V28",
+      "profile_difference_m": 5.718154186587427,
+      "weight": 0.14885040923836892,
+      "physical_distance_m": 12.617609981000882,
+      "route_separation_m": 12.75,
+      "nonlocal_route": false
+    },
+    {
+      "source": "V27",
+      "target": "V28",
+      "profile_difference_m": 3.122742867396067,
+      "weight": 0.2425569656328342,
+      "physical_distance_m": 6.659349726175237,
+      "route_separation_m": 6.659999999999997,
+      "nonlocal_route": false
+    },
+    {
+      "source": "V28",
+      "target": "V29",
+      "profile_difference_m": 2.960326290467277,
+      "weight": 0.2525044470217151,
+      "physical_distance_m": 5.94532915619566,
+      "route_separation_m": 5.950000000000017,
+      "nonlocal_route": false
+    },
+    {
+      "source": "V28",
+      "target": "V30",
+      "profile_difference_m": 5.504337611346394,
+      "weight": 0.1537435569542954,
+      "physical_distance_m": 10.352954818281964,
+      "route_separation_m": 10.390000000000015,
+      "nonlocal_route": false
+    },
+    {
+      "source": "V29",
+      "target": "V30",
+      "profile_difference_m": 2.6509796033057014,
+      "weight": 0.27389909247769323,
+      "physical_distance_m": 4.444671196029727,
+      "route_separation_m": 4.439999999999998,
+      "nonlocal_route": false
+    },
+    {
+      "source": "V29",
+      "target": "V31",
+      "profile_difference_m": 4.373984870892175,
+      "weight": 0.1860816552380771,
+      "physical_distance_m": 9.33940521638923,
+      "route_separation_m": 10.949999999999989,
+      "nonlocal_route": false
+    },
+    {
+      "source": "V30",
+      "target": "V31",
+      "profile_difference_m": 3.7620654576889656,
+      "weight": 0.2099929135550566,
+      "physical_distance_m": 6.505884306706115,
+      "route_separation_m": 6.509999999999991,
+      "nonlocal_route": false
+    },
+    {
+      "source": "V31",
+      "target": "V32",
+      "profile_difference_m": 3.5183472626103125,
+      "weight": 0.22131986363135045,
+      "physical_distance_m": 6.640936742382547,
+      "route_separation_m": 6.640000000000015,
+      "nonlocal_route": false
+    },
+    {
+      "source": "V31",
+      "target": "V33",
+      "profile_difference_m": 6.169485070226367,
+      "weight": 0.13948003102103207,
+      "physical_distance_m": 12.870627848884832,
+      "route_separation_m": 13.069999999999993,
+      "nonlocal_route": false
+    },
+    {
+      "source": "V32",
+      "target": "V33",
+      "profile_difference_m": 3.2745288041012683,
+      "weight": 0.23394391424863795,
+      "physical_distance_m": 6.430158534243942,
+      "route_separation_m": 6.429999999999978,
+      "nonlocal_route": false
+    },
+    {
+      "source": "V32",
+      "target": "V34",
+      "profile_difference_m": 7.089646318444588,
+      "weight": 0.12361479855058384,
+      "physical_distance_m": 12.921268655726857,
+      "route_separation_m": 12.95999999999998,
+      "nonlocal_route": false
+    },
+    {
+      "source": "V33",
+      "target": "V34",
+      "profile_difference_m": 3.9546809716210465,
+      "weight": 0.2018293419349713,
+      "physical_distance_m": 6.529368504015108,
+      "route_separation_m": 6.530000000000001,
+      "nonlocal_route": false
+    },
+    {
+      "source": "V34",
+      "target": "V35",
+      "profile_difference_m": 3.792431163117417,
+      "weight": 0.2086623607024357,
+      "physical_distance_m": 6.571428571428571,
+      "route_separation_m": 6.570000000000022,
+      "nonlocal_route": false
+    },
+    {
+      "source": "V34",
+      "target": "V36",
+      "profile_difference_m": 6.905478099145473,
+      "weight": 0.1264945633216153,
+      "physical_distance_m": 11.860584698393037,
+      "route_separation_m": 11.860000000000014,
+      "nonlocal_route": false
+    },
+    {
+      "source": "V35",
+      "target": "V36",
+      "profile_difference_m": 3.1958624044123844,
+      "weight": 0.238330026968567,
+      "physical_distance_m": 5.293430661042544,
+      "route_separation_m": 5.289999999999992,
+      "nonlocal_route": false
+    },
+    {
+      "source": "V35",
+      "target": "V37",
+      "profile_difference_m": 6.716304905772339,
+      "weight": 0.12959570833598472,
+      "physical_distance_m": 10.872170051680255,
+      "route_separation_m": 10.870000000000005,
+      "nonlocal_route": false
+    },
+    {
+      "source": "V36",
+      "target": "V37",
+      "profile_difference_m": 3.633807199330306,
+      "weight": 0.21580526702632846,
+      "physical_distance_m": 5.5787497685047525,
+      "route_separation_m": 5.5800000000000125,
+      "nonlocal_route": false
+    },
+    {
+      "source": "V36",
+      "target": "V38",
+      "profile_difference_m": 5.508901094577872,
+      "weight": 0.15363576515750604,
+      "physical_distance_m": 10.676122509447644,
+      "route_separation_m": 11.859999999999985,
+      "nonlocal_route": false
+    },
+    {
+      "source": "V37",
+      "target": "V38",
+      "profile_difference_m": 3.1373315423061703,
+      "weight": 0.24170168374821485,
+      "physical_distance_m": 6.275966467568227,
+      "route_separation_m": 6.279999999999973,
+      "nonlocal_route": false
+    },
+    {
+      "source": "V37",
+      "target": "V39",
+      "profile_difference_m": 6.073312751520192,
+      "weight": 0.1413764716942681,
+      "physical_distance_m": 12.494080230906414,
+      "route_separation_m": 12.669999999999987,
+      "nonlocal_route": false
+    },
+    {
+      "source": "V38",
+      "target": "V39",
+      "profile_difference_m": 3.377602347679136,
+      "weight": 0.22843555000608215,
+      "physical_distance_m": 6.396746622068031,
+      "route_separation_m": 6.390000000000015,
+      "nonlocal_route": false
+    },
+    {
+      "source": "V38",
+      "target": "V40",
+      "profile_difference_m": 6.110487601669669,
+      "weight": 0.14063733122397715,
+      "physical_distance_m": 12.233276798327168,
+      "route_separation_m": 12.580000000000013,
+      "nonlocal_route": false
+    },
+    {
+      "source": "V39",
+      "target": "V40",
+      "profile_difference_m": 3.062284524327633,
+      "weight": 0.24616690288711732,
+      "physical_distance_m": 6.180945043652553,
+      "route_separation_m": 6.189999999999998,
+      "nonlocal_route": false
+    },
+    {
+      "source": "V39",
+      "target": "V41",
+      "profile_difference_m": 6.758182812016477,
+      "weight": 0.12889616347414787,
+      "physical_distance_m": 12.11003968715585,
+      "route_separation_m": 12.620000000000005,
+      "nonlocal_route": false
+    },
+    {
+      "source": "V40",
+      "target": "V41",
+      "profile_difference_m": 4.077017564620273,
+      "weight": 0.1969660311929201,
+      "physical_distance_m": 6.430158534243942,
+      "route_separation_m": 6.430000000000007,
+      "nonlocal_route": false
+    },
+    {
+      "source": "V40",
+      "target": "V42",
+      "profile_difference_m": 8.678415936943974,
+      "weight": 0.10332269314680402,
+      "physical_distance_m": 12.752750803698177,
+      "route_separation_m": 12.97999999999999,
+      "nonlocal_route": false
+    },
+    {
+      "source": "V41",
+      "target": "V42",
+      "profile_difference_m": 4.70559924831198,
+      "weight": 0.17526642802609266,
+      "physical_distance_m": 6.554325569688263,
+      "route_separation_m": 6.549999999999983,
+      "nonlocal_route": false
+    },
+    {
+      "source": "V42",
+      "target": "V43",
+      "profile_difference_m": 5.354827817248745,
+      "weight": 0.15736067581339117,
+      "physical_distance_m": 6.460239459768578,
+      "route_separation_m": 6.460000000000036,
+      "nonlocal_route": false
+    },
+    {
+      "source": "V43",
+      "target": "V44",
+      "profile_difference_m": 5.278170753957897,
+      "weight": 0.1592820646634337,
+      "physical_distance_m": 6.420630015498351,
+      "route_separation_m": 6.419999999999959,
+      "nonlocal_route": false
+    },
+    {
+      "source": "V43",
+      "target": "V45",
+      "profile_difference_m": 9.54497890108837,
+      "weight": 0.0948318635229121,
+      "physical_distance_m": 12.273249490710457,
+      "route_separation_m": 12.95999999999998,
+      "nonlocal_route": false
+    },
+    {
+      "source": "V44",
+      "target": "V45",
+      "profile_difference_m": 4.61588054163051,
+      "weight": 0.17806646572821525,
+      "physical_distance_m": 6.541858938203035,
+      "route_separation_m": 6.5400000000000205,
+      "nonlocal_route": false
+    },
+    {
+      "source": "V44",
+      "target": "V46",
+      "profile_difference_m": 8.636169234540223,
+      "weight": 0.10377567845275745,
+      "physical_distance_m": 12.66926217589772,
+      "route_separation_m": 12.680000000000007,
+      "nonlocal_route": false
+    },
+    {
+      "source": "V45",
+      "target": "V46",
+      "profile_difference_m": 4.072616159295199,
+      "weight": 0.1971369345909552,
+      "physical_distance_m": 6.134545872452539,
+      "route_separation_m": 6.139999999999986,
+      "nonlocal_route": false
+    },
+    {
+      "source": "V45",
+      "target": "V47",
+      "profile_difference_m": 8.505781787085994,
+      "weight": 0.10519913273819753,
+      "physical_distance_m": 13.161477492892594,
+      "route_separation_m": 13.159999999999968,
+      "nonlocal_route": false
+    },
+    {
+      "source": "V46",
+      "target": "V47",
+      "profile_difference_m": 4.4865917527178185,
+      "weight": 0.18226251288054074,
+      "physical_distance_m": 7.027642214999339,
+      "route_separation_m": 7.019999999999982,
+      "nonlocal_route": false
+    },
+    {
+      "source": "V46",
+      "target": "V48",
+      "profile_difference_m": 8.043879562294453,
+      "weight": 0.11057201647942973,
+      "physical_distance_m": 12.842849197518596,
+      "route_separation_m": 12.840000000000032,
+      "nonlocal_route": false
+    },
+    {
+      "source": "V47",
+      "target": "V48",
+      "profile_difference_m": 3.6193399161409854,
+      "weight": 0.2164811462576679,
+      "physical_distance_m": 5.816935163286381,
+      "route_separation_m": 5.82000000000005,
+      "nonlocal_route": false
+    },
+    {
+      "source": "V47",
+      "target": "V49",
+      "profile_difference_m": 7.2863109855246915,
+      "weight": 0.12068096427311191,
+      "physical_distance_m": 10.733316432149621,
+      "route_separation_m": 12.630000000000052,
+      "nonlocal_route": false
+    },
+    {
+      "source": "V48",
+      "target": "V49",
+      "profile_difference_m": 5.277981817275619,
+      "weight": 0.15928685827796138,
+      "physical_distance_m": 6.804860207894031,
+      "route_separation_m": 6.810000000000002,
+      "nonlocal_route": false
+    },
+    {
+      "source": "V49",
+      "target": "V50",
+      "profile_difference_m": 5.133846062829056,
+      "weight": 0.16302984942187795,
+      "physical_distance_m": 6.468132241526726,
+      "route_separation_m": 6.4599999999999795,
+      "nonlocal_route": false
+    }
+  ],
+  "interpretation": "Proximity-profile similarity, not visibility or historical intent."
+}

@@ -1,0 +1,406 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd"><key id="d3" for="edge" attr.name="status" attr.type="string"/>
+<key id="d2" for="edge" attr.name="length_m" attr.type="double"/>
+<key id="d1" for="node" attr.name="y" attr.type="double"/>
+<key id="d0" for="node" attr.name="x" attr.type="double"/>
+<graph edgedefault="undirected"><node id="V01">
+  <data key="d0">44.14285714285714</data>
+  <data key="d1">-33.714285714285715</data>
+</node>
+<node id="V02">
+  <data key="d0">44.42857142857142</data>
+  <data key="d1">-27.142857142857142</data>
+</node>
+<node id="V03">
+  <data key="d0">44.57142857142857</data>
+  <data key="d1">-20.57142857142857</data>
+</node>
+<node id="V04">
+  <data key="d0">45.14285714285714</data>
+  <data key="d1">-14.142857142857142</data>
+</node>
+<node id="V05">
+  <data key="d0">46.42857142857142</data>
+  <data key="d1">-7.7142857142857135</data>
+</node>
+<node id="V06">
+  <data key="d0">52.285714285714285</data>
+  <data key="d1">-9.142857142857142</data>
+</node>
+<node id="V07">
+  <data key="d0">58.42857142857142</data>
+  <data key="d1">-11.142857142857142</data>
+</node>
+<node id="V08">
+  <data key="d0">65.0</data>
+  <data key="d1">-10.714285714285714</data>
+</node>
+<node id="V09">
+  <data key="d0">71.28571428571428</data>
+  <data key="d1">-9.285714285714285</data>
+</node>
+<node id="V10">
+  <data key="d0">77.42857142857143</data>
+  <data key="d1">-7.0</data>
+</node>
+<node id="V11">
+  <data key="d0">81.28571428571428</data>
+  <data key="d1">-11.428571428571427</data>
+</node>
+<node id="V12">
+  <data key="d0">85.71428571428571</data>
+  <data key="d1">-14.857142857142856</data>
+</node>
+<node id="V13">
+  <data key="d0">88.42857142857143</data>
+  <data key="d1">-20.857142857142858</data>
+</node>
+<node id="V14">
+  <data key="d0">91.0</data>
+  <data key="d1">-27.0</data>
+</node>
+<node id="V15">
+  <data key="d0">93.57142857142857</data>
+  <data key="d1">-32.857142857142854</data>
+</node>
+<node id="V16">
+  <data key="d0">97.85714285714285</data>
+  <data key="d1">-38.0</data>
+</node>
+<node id="V17">
+  <data key="d0">102.28571428571428</data>
+  <data key="d1">-42.714285714285715</data>
+</node>
+<node id="V18">
+  <data key="d0">106.85714285714285</data>
+  <data key="d1">-47.285714285714285</data>
+</node>
+<node id="V19">
+  <data key="d0">108.14285714285714</data>
+  <data key="d1">-53.14285714285714</data>
+</node>
+<node id="V20">
+  <data key="d0">108.42857142857142</data>
+  <data key="d1">-59.57142857142857</data>
+</node>
+<node id="V21">
+  <data key="d0">108.71428571428571</data>
+  <data key="d1">-66.14285714285714</data>
+</node>
+<node id="V22">
+  <data key="d0">108.14285714285714</data>
+  <data key="d1">-72.71428571428571</data>
+</node>
+<node id="V23">
+  <data key="d0">109.28571428571428</data>
+  <data key="d1">-79.0</data>
+</node>
+<node id="V24">
+  <data key="d0">106.42857142857142</data>
+  <data key="d1">-84.57142857142857</data>
+</node>
+<node id="V25">
+  <data key="d0">102.14285714285714</data>
+  <data key="d1">-89.42857142857143</data>
+</node>
+<node id="V26">
+  <data key="d0">100.14285714285714</data>
+  <data key="d1">-95.57142857142857</data>
+</node>
+<node id="V27">
+  <data key="d0">95.42857142857142</data>
+  <data key="d1">-99.42857142857142</data>
+</node>
+<node id="V28">
+  <data key="d0">89.28571428571428</data>
+  <data key="d1">-102.0</data>
+</node>
+<node id="V29">
+  <data key="d0">84.42857142857143</data>
+  <data key="d1">-105.42857142857142</data>
+</node>
+<node id="V30">
+  <data key="d0">81.28571428571428</data>
+  <data key="d1">-108.57142857142857</data>
+</node>
+<node id="V31">
+  <data key="d0">75.14285714285714</data>
+  <data key="d1">-106.42857142857142</data>
+</node>
+<node id="V32">
+  <data key="d0">68.85714285714285</data>
+  <data key="d1">-104.28571428571428</data>
+</node>
+<node id="V33">
+  <data key="d0">62.42857142857142</data>
+  <data key="d1">-104.42857142857142</data>
+</node>
+<node id="V34">
+  <data key="d0">56.0</data>
+  <data key="d1">-105.57142857142857</data>
+</node>
+<node id="V35">
+  <data key="d0">49.42857142857142</data>
+  <data key="d1">-105.57142857142857</data>
+</node>
+<node id="V36">
+  <data key="d0">44.14285714285714</data>
+  <data key="d1">-105.85714285714285</data>
+</node>
+<node id="V37">
+  <data key="d0">38.57142857142857</data>
+  <data key="d1">-106.14285714285714</data>
+</node>
+<node id="V38">
+  <data key="d0">34.42857142857142</data>
+  <data key="d1">-101.42857142857142</data>
+</node>
+<node id="V39">
+  <data key="d0">28.857142857142854</data>
+  <data key="d1">-98.28571428571428</data>
+</node>
+<node id="V40">
+  <data key="d0">25.428571428571427</data>
+  <data key="d1">-93.14285714285714</data>
+</node>
+<node id="V41">
+  <data key="d0">25.285714285714285</data>
+  <data key="d1">-86.71428571428571</data>
+</node>
+<node id="V42">
+  <data key="d0">27.57142857142857</data>
+  <data key="d1">-80.57142857142857</data>
+</node>
+<node id="V43">
+  <data key="d0">32.857142857142854</data>
+  <data key="d1">-76.85714285714285</data>
+</node>
+<node id="V44">
+  <data key="d0">38.857142857142854</data>
+  <data key="d1">-74.57142857142857</data>
+</node>
+<node id="V45">
+  <data key="d0">42.285714285714285</data>
+  <data key="d1">-69.0</data>
+</node>
+<node id="V46">
+  <data key="d0">45.14285714285714</data>
+  <data key="d1">-63.57142857142857</data>
+</node>
+<node id="V47">
+  <data key="d0">48.285714285714285</data>
+  <data key="d1">-57.285714285714285</data>
+</node>
+<node id="V48">
+  <data key="d0">50.71428571428571</data>
+  <data key="d1">-52.0</data>
+</node>
+<node id="V49">
+  <data key="d0">46.42857142857142</data>
+  <data key="d1">-46.71428571428571</data>
+</node>
+<node id="V50">
+  <data key="d0">42.0</data>
+  <data key="d1">-42.0</data>
+</node>
+<edge source="V01" target="V02">
+  <data key="d2">6.577636818983624</data>
+  <data key="d3">source diagram chord</data>
+</edge>
+<edge source="V01" target="V50">
+  <data key="d2">8.558323314714373</data>
+  <data key="d3">user-requested closure chord</data>
+</edge>
+<edge source="V02" target="V03">
+  <data key="d2">6.572981183044196</data>
+  <data key="d3">source diagram chord</data>
+</edge>
+<edge source="V03" target="V04">
+  <data key="d2">6.453918284615151</data>
+  <data key="d3">source diagram chord</data>
+</edge>
+<edge source="V04" target="V05">
+  <data key="d2">6.555882231762152</data>
+  <data key="d3">source diagram chord</data>
+</edge>
+<edge source="V05" target="V06">
+  <data key="d2">6.028842241716916</data>
+  <data key="d3">source diagram chord</data>
+</edge>
+<edge source="V06" target="V07">
+  <data key="d2">6.460239459768575</data>
+  <data key="d3">source diagram chord</data>
+</edge>
+<edge source="V07" target="V08">
+  <data key="d2">6.585388898066353</data>
+  <data key="d3">source diagram chord</data>
+</edge>
+<edge source="V08" target="V09">
+  <data key="d2">6.446008098673408</data>
+  <data key="d3">source diagram chord</data>
+</edge>
+<edge source="V09" target="V10">
+  <data key="d2">6.554325569688274</data>
+  <data key="d3">source diagram chord</data>
+</edge>
+<edge source="V10" target="V11">
+  <data key="d2">5.872801368884125</data>
+  <data key="d3">source diagram chord</data>
+</edge>
+<edge source="V11" target="V12">
+  <data key="d2">5.600655938260761</data>
+  <data key="d3">source diagram chord</data>
+</edge>
+<edge source="V12" target="V13">
+  <data key="d2">6.585388898066353</data>
+  <data key="d3">source diagram chord</data>
+</edge>
+<edge source="V13" target="V14">
+  <data key="d2">6.659349726175236</data>
+  <data key="d3">source diagram chord</data>
+</edge>
+<edge source="V14" target="V15">
+  <data key="d2">6.3967466220680285</data>
+  <data key="d3">source diagram chord</data>
+</edge>
+<edge source="V15" target="V16">
+  <data key="d2">6.694499722205701</data>
+  <data key="d3">source diagram chord</data>
+</edge>
+<edge source="V16" target="V17">
+  <data key="d2">6.468132241526728</data>
+  <data key="d3">source diagram chord</data>
+</edge>
+<edge source="V17" target="V18">
+  <data key="d2">6.464976285134146</data>
+  <data key="d3">source diagram chord</data>
+</edge>
+<edge source="V18" target="V19">
+  <data key="d2">5.996597674804386</data>
+  <data key="d3">source diagram chord</data>
+</edge>
+<edge source="V19" target="V20">
+  <data key="d2">6.4349175026029775</data>
+  <data key="d3">source diagram chord</data>
+</edge>
+<edge source="V20" target="V21">
+  <data key="d2">6.57763681898362</data>
+  <data key="d3">source diagram chord</data>
+</edge>
+<edge source="V21" target="V22">
+  <data key="d2">6.596226503208681</data>
+  <data key="d3">source diagram chord</data>
+</edge>
+<edge source="V22" target="V23">
+  <data key="d2">6.388765649999405</data>
+  <data key="d3">source diagram chord</data>
+</edge>
+<edge source="V23" target="V24">
+  <data key="d2">6.261316285946036</data>
+  <data key="d3">source diagram chord</data>
+</edge>
+<edge source="V24" target="V25">
+  <data key="d2">6.477590885002646</data>
+  <data key="d3">source diagram chord</data>
+</edge>
+<edge source="V25" target="V26">
+  <data key="d2">6.460239459768575</data>
+  <data key="d3">source diagram chord</data>
+</edge>
+<edge source="V26" target="V27">
+  <data key="d2">6.091144458665098</data>
+  <data key="d3">source diagram chord</data>
+</edge>
+<edge source="V27" target="V28">
+  <data key="d2">6.659349726175238</data>
+  <data key="d3">source diagram chord</data>
+</edge>
+<edge source="V28" target="V29">
+  <data key="d2">5.945329156195646</data>
+  <data key="d3">source diagram chord</data>
+</edge>
+<edge source="V29" target="V30">
+  <data key="d2">4.444671196029741</data>
+  <data key="d3">source diagram chord</data>
+</edge>
+<edge source="V30" target="V31">
+  <data key="d2">6.505884306706114</data>
+  <data key="d3">source diagram chord</data>
+</edge>
+<edge source="V31" target="V32">
+  <data key="d2">6.640936742382553</data>
+  <data key="d3">source diagram chord</data>
+</edge>
+<edge source="V32" target="V33">
+  <data key="d2">6.430158534243937</data>
+  <data key="d3">source diagram chord</data>
+</edge>
+<edge source="V33" target="V34">
+  <data key="d2">6.529368504015105</data>
+  <data key="d3">source diagram chord</data>
+</edge>
+<edge source="V34" target="V35">
+  <data key="d2">6.5714285714285765</data>
+  <data key="d3">source diagram chord</data>
+</edge>
+<edge source="V35" target="V36">
+  <data key="d2">5.293430661042542</data>
+  <data key="d3">source diagram chord</data>
+</edge>
+<edge source="V36" target="V37">
+  <data key="d2">5.578749768504752</data>
+  <data key="d3">source diagram chord</data>
+</edge>
+<edge source="V37" target="V38">
+  <data key="d2">6.275966467568236</data>
+  <data key="d3">source diagram chord</data>
+</edge>
+<edge source="V38" target="V39">
+  <data key="d2">6.396746622068028</data>
+  <data key="d3">source diagram chord</data>
+</edge>
+<edge source="V39" target="V40">
+  <data key="d2">6.180945043652549</data>
+  <data key="d3">source diagram chord</data>
+</edge>
+<edge source="V40" target="V41">
+  <data key="d2">6.430158534243945</data>
+  <data key="d3">source diagram chord</data>
+</edge>
+<edge source="V41" target="V42">
+  <data key="d2">6.55432556968826</data>
+  <data key="d3">source diagram chord</data>
+</edge>
+<edge source="V42" target="V43">
+  <data key="d2">6.460239459768583</data>
+  <data key="d3">source diagram chord</data>
+</edge>
+<edge source="V43" target="V44">
+  <data key="d2">6.420630015498349</data>
+  <data key="d3">source diagram chord</data>
+</edge>
+<edge source="V44" target="V45">
+  <data key="d2">6.541858938203034</data>
+  <data key="d3">source diagram chord</data>
+</edge>
+<edge source="V45" target="V46">
+  <data key="d2">6.13454587245254</data>
+  <data key="d3">source diagram chord</data>
+</edge>
+<edge source="V46" target="V47">
+  <data key="d2">7.02764221499934</data>
+  <data key="d3">source diagram chord</data>
+</edge>
+<edge source="V47" target="V48">
+  <data key="d2">5.816935163286377</data>
+  <data key="d3">source diagram chord</data>
+</edge>
+<edge source="V48" target="V49">
+  <data key="d2">6.804860207894035</data>
+  <data key="d3">source diagram chord</data>
+</edge>
+<edge source="V49" target="V50">
+  <data key="d2">6.468132241526718</data>
+  <data key="d3">source diagram chord</data>
+</edge>
+</graph></graphml>

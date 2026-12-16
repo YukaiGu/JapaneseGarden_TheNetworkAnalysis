@@ -1,0 +1,75 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd"><key id="d6" for="edge" attr.name="cost" attr.type="double"/>
+<key id="d5" for="edge" attr.name="weight" attr.type="double"/>
+<key id="d4" for="node" attr.name="area_m2" attr.type="double"/>
+<key id="d3" for="node" attr.name="y" attr.type="double"/>
+<key id="d2" for="node" attr.name="x" attr.type="double"/>
+<key id="d1" for="node" attr.name="category" attr.type="string"/>
+<key id="d0" for="node" attr.name="name" attr.type="string"/>
+<graph edgedefault="undirected"><node id="K01">
+  <data key="d0">Sotokoshikake</data>
+  <data key="d1">structure</data>
+  <data key="d2">126.02365898270156</data>
+  <data key="d3">52.24247599987706</data>
+  <data key="d4">34.03819631952307</data>
+</node>
+<node id="K02">
+  <data key="d0">Shokintei</data>
+  <data key="d1">structure</data>
+  <data key="d2">148.2778820990324</data>
+  <data key="d3">-1.135464000218036</data>
+  <data key="d4">165.5525683811479</data>
+</node>
+<node id="K03">
+  <data key="d0">Shokatei</data>
+  <data key="d1">structure</data>
+  <data key="d2">111.29391704100432</data>
+  <data key="d3">-51.396444000272936</data>
+  <data key="d4">27.379024867928464</data>
+</node>
+<node id="K04">
+  <data key="d0">Onrindo</data>
+  <data key="d1">structure</data>
+  <data key="d2">89.5823686279114</data>
+  <data key="d3">-57.76394800033245</data>
+  <data key="d4">88.67486654331725</data>
+</node>
+<node id="K05">
+  <data key="d0">Shoiken</data>
+  <data key="d1">structure</data>
+  <data key="d2">52.0967714926977</data>
+  <data key="d3">-79.33219800005972</data>
+  <data key="d4">189.20065809796606</data>
+</node>
+<node id="K06">
+  <data key="d0">Gepparo</data>
+  <data key="d1">structure</data>
+  <data key="d2">80.18816788637812</data>
+  <data key="d3">16.12470199978702</data>
+  <data key="d4">64.81021262747896</data>
+</node>
+<edge source="K01" target="K02">
+  <data key="d5">0.21739130434782608</data>
+  <data key="d6">4.6000000000000005</data>
+</edge>
+<edge source="K01" target="K06">
+  <data key="d5">0.13810665821812998</data>
+  <data key="d6">7.240780516320717</data>
+</edge>
+<edge source="K02" target="K03">
+  <data key="d5">0.15384615384615385</data>
+  <data key="d6">6.5</data>
+</edge>
+<edge source="K03" target="K04">
+  <data key="d5">0.75</data>
+  <data key="d6">1.3333333333333333</data>
+</edge>
+<edge source="K03" target="K05">
+  <data key="d5">0.42857142857142855</data>
+  <data key="d6">2.3333333333333335</data>
+</edge>
+<edge source="K04" target="K05">
+  <data key="d5">0.42857142857142855</data>
+  <data key="d6">2.3333333333333335</data>
+</edge>
+</graph></graphml>

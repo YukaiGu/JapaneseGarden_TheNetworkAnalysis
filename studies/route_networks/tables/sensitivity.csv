@@ -1,0 +1,1555 @@
+garden,step_m,inventory,units,threshold,id,name,category,coverage,strength
+Saiho-ji,10,all,metres,25.0,H1,Kanno-do,structure,0.15342674608253926,0.16536612263557435
+Saiho-ji,10,all,metres,25.0,H2,Shoan-do (tea house),structure,0.18645435040094044,0.16983087374944306
+Saiho-ji,10,all,metres,25.0,H3,Shonan-tei (tea house),structure,0.15677282479952975,0.1802368463881368
+Saiho-ji,10,all,metres,25.0,H4,Chinjyu-do,structure,0.0,0.1829897634186846
+Saiho-ji,10,all,metres,25.0,H5,Tanhoku-tei (tea house),structure,0.15677282479952975,0.17231648010679812
+Saiho-ji,10,all,metres,25.0,H6,Kojyo-kan (side door),structure,0.15677282479952975,0.1561044259873906
+Saiho-ji,10,all,metres,25.0,H7,Side door,structure,0.15677282479952975,0.1732741562261101
+Saiho-ji,10,all,metres,25.0,B1,Bridge 1,bridge,0.06270912991981191,0.18943628865210743
+Saiho-ji,10,all,metres,25.0,B2,Bridge 2,bridge,0.06270912991981191,0.18802409124520075
+Saiho-ji,10,all,metres,25.0,B3,Bridge 3,bridge,0.15677282479952975,0.18506607207029033
+Saiho-ji,10,all,metres,25.0,B4,Bridge 4,bridge,0.15677282479952975,0.18570811436667306
+Saiho-ji,10,all,metres,25.0,B5,Bridge 5,bridge,0.18812738975943571,0.1878066123097276
+Saiho-ji,10,all,metres,25.0,B6,Bridge 6,bridge,0.031354564959905955,0.18187309463723877
+Saiho-ji,10,all,metres,50.0,H1,Kanno-do,structure,0.372908700801881,0.3597545135117927
+Saiho-ji,10,all,metres,50.0,H2,Shoan-do (tea house),structure,0.372908700801881,0.37207795772846364
+Saiho-ji,10,all,metres,50.0,H3,Shonan-tei (tea house),structure,0.3762547795188715,0.35799265624988375
+Saiho-ji,10,all,metres,50.0,H4,Chinjyu-do,structure,0.6864543504009406,0.4199805610115611
+Saiho-ji,10,all,metres,50.0,H5,Tanhoku-tei (tea house),structure,0.31354564959905956,0.3598652413965717
+Saiho-ji,10,all,metres,50.0,H6,Kojyo-kan (side door),structure,0.341554135841975,0.3246840882426954
+Saiho-ji,10,all,metres,50.0,H7,Side door,structure,0.40426326576178695,0.3585652979950648
+Saiho-ji,10,all,metres,50.0,B1,Bridge 1,bridge,0.7178089153608465,0.4265472285807008
+Saiho-ji,10,all,metres,50.0,B2,Bridge 2,bridge,0.7491634803207525,0.425973796987711
+Saiho-ji,10,all,metres,50.0,B3,Bridge 3,bridge,0.5330276043184012,0.40567171215102915
+Saiho-ji,10,all,metres,50.0,B4,Bridge 4,bridge,0.3449002145589655,0.37204922823934783
+Saiho-ji,10,all,metres,50.0,B5,Bridge 5,bridge,0.40760934447877745,0.3994371402836984
+Saiho-ji,10,all,metres,50.0,B6,Bridge 6,bridge,0.5643821692783072,0.4117289768171477
+Saiho-ji,10,all,metres,100.0,H1,Kanno-do,structure,1.0000000000000002,0.580587128763072
+Saiho-ji,10,all,metres,100.0,H2,Shoan-do (tea house),structure,1.0000000000000002,0.5940188428761666
+Saiho-ji,10,all,metres,100.0,H3,Shonan-tei (tea house),structure,0.8745817401603764,0.5701360262487788
+Saiho-ji,10,all,metres,100.0,H4,Chinjyu-do,structure,1.0000000000000002,0.6450013523808475
+Saiho-ji,10,all,metres,100.0,H5,Tanhoku-tei (tea house),structure,1.0000000000000002,0.5790407581043929
+Saiho-ji,10,all,metres,100.0,H6,Kojyo-kan (side door),structure,0.7178089153608465,0.5390445465196386
+Saiho-ji,10,all,metres,100.0,H7,Side door,structure,1.0000000000000002,0.5758063635846541
+Saiho-ji,10,all,metres,100.0,B1,Bridge 1,bridge,1.0000000000000002,0.6499696939049386
+Saiho-ji,10,all,metres,100.0,B2,Bridge 2,bridge,1.0000000000000002,0.649911181250528
+Saiho-ji,10,all,metres,100.0,B3,Bridge 3,bridge,1.0000000000000002,0.6268969082782353
+Saiho-ji,10,all,metres,100.0,B4,Bridge 4,bridge,1.0000000000000002,0.5871647647168017
+Saiho-ji,10,all,metres,100.0,B5,Bridge 5,bridge,1.0000000000000002,0.6194062062740067
+Saiho-ji,10,all,metres,100.0,B6,Bridge 6,bridge,1.0000000000000002,0.63576581855868
+Saiho-ji,10,all,metres,200.0,H1,Kanno-do,structure,1.0000000000000002,0.7558122842265518
+Saiho-ji,10,all,metres,200.0,H2,Shoan-do (tea house),structure,1.0000000000000002,0.7657080894676467
+Saiho-ji,10,all,metres,200.0,H3,Shonan-tei (tea house),structure,1.0000000000000002,0.7458599782062036
+Saiho-ji,10,all,metres,200.0,H4,Chinjyu-do,structure,1.0000000000000002,0.8021617631276543
+Saiho-ji,10,all,metres,200.0,H5,Tanhoku-tei (tea house),structure,1.0000000000000002,0.7545544640940138
+Saiho-ji,10,all,metres,200.0,H6,Kojyo-kan (side door),structure,1.0000000000000002,0.7240241231558249
+Saiho-ji,10,all,metres,200.0,H7,Side door,structure,1.0000000000000002,0.7515821113134789
+Saiho-ji,10,all,metres,200.0,B1,Bridge 1,bridge,1.0000000000000002,0.805263174306281
+Saiho-ji,10,all,metres,200.0,B2,Bridge 2,bridge,1.0000000000000002,0.80534017844257
+Saiho-ji,10,all,metres,200.0,B3,Bridge 3,bridge,1.0000000000000002,0.7885504372617338
+Saiho-ji,10,all,metres,200.0,B4,Bridge 4,bridge,1.0000000000000002,0.7591588072918778
+Saiho-ji,10,all,metres,200.0,B5,Bridge 5,bridge,1.0000000000000002,0.783183809720877
+Saiho-ji,10,all,metres,200.0,B6,Bridge 6,bridge,1.0000000000000002,0.7954839098735618
+Saiho-ji,10,all,fraction,0.025,H1,Kanno-do,structure,0.0,0.023978261418645064
+Saiho-ji,10,all,fraction,0.025,H2,Shoan-do (tea house),structure,0.0,0.01993193337932189
+Saiho-ji,10,all,fraction,0.025,H3,Shonan-tei (tea house),structure,0.031354564959905955,0.04702623633772289
+Saiho-ji,10,all,fraction,0.025,H4,Chinjyu-do,structure,0.0,0.0073292502090515
+Saiho-ji,10,all,fraction,0.025,H5,Tanhoku-tei (tea house),structure,0.031354564959905955,0.04157060452316996
+Saiho-ji,10,all,fraction,0.025,H6,Kojyo-kan (side door),structure,0.031354564959905955,0.036366675736163645
+Saiho-ji,10,all,fraction,0.025,H7,Side door,structure,0.031354564959905955,0.03872883387365215
+Saiho-ji,10,all,fraction,0.025,B1,Bridge 1,bridge,0.0,0.00963893661726664
+Saiho-ji,10,all,fraction,0.025,B2,Bridge 2,bridge,0.0,0.009015996781838804
+Saiho-ji,10,all,fraction,0.025,B3,Bridge 3,bridge,0.0,0.014238276028418985
+Saiho-ji,10,all,fraction,0.025,B4,Bridge 4,bridge,0.031354564959905955,0.04972996959801561
+Saiho-ji,10,all,fraction,0.025,B5,Bridge 5,bridge,0.0,0.02531920548950615
+Saiho-ji,10,all,fraction,0.025,B6,Bridge 6,bridge,0.0,0.009606271005544818
+Saiho-ji,10,all,fraction,0.05,H1,Kanno-do,structure,0.09071761616272733,0.08521742453879266
+Saiho-ji,10,all,fraction,0.05,H2,Shoan-do (tea house),structure,0.031354564959905955,0.0843879823658931
+Saiho-ji,10,all,fraction,0.05,H3,Shonan-tei (tea house),structure,0.09406369487971786,0.10742280557069742
+Saiho-ji,10,all,fraction,0.05,H4,Chinjyu-do,structure,0.0,0.07420904094499299
+Saiho-ji,10,all,fraction,0.05,H5,Tanhoku-tei (tea house),structure,0.09406369487971786,0.0986177067435447
+Saiho-ji,10,all,fraction,0.05,H6,Kojyo-kan (side door),structure,0.09406369487971786,0.09059536595207865
+Saiho-ji,10,all,fraction,0.05,H7,Side door,structure,0.09406369487971786,0.09851491992052132
+Saiho-ji,10,all,fraction,0.05,B1,Bridge 1,bridge,0.0,0.07943952881787524
+Saiho-ji,10,all,fraction,0.05,B2,Bridge 2,bridge,0.0,0.07788063980291318
+Saiho-ji,10,all,fraction,0.05,B3,Bridge 3,bridge,0.0,0.08493922366773016
+Saiho-ji,10,all,fraction,0.05,B4,Bridge 4,bridge,0.09406369487971786,0.11021556609558056
+Saiho-ji,10,all,fraction,0.05,B5,Bridge 5,bridge,0.06270912991981191,0.09505041266046935
+Saiho-ji,10,all,fraction,0.05,B6,Bridge 6,bridge,0.0,0.07736656173354726
+Saiho-ji,10,all,fraction,0.1,H1,Kanno-do,structure,0.21613587600235115,0.22524646604751408
+Saiho-ji,10,all,fraction,0.1,H2,Shoan-do (tea house),structure,0.2178089153608464,0.23293473035821488
+Saiho-ji,10,all,fraction,0.1,H3,Shonan-tei (tea house),structure,0.21948195471934168,0.23427342861070893
+Saiho-ji,10,all,fraction,0.1,H4,Chinjyu-do,structure,0.15677282479952975,0.2609170966041139
+Saiho-ji,10,all,fraction,0.1,H5,Tanhoku-tei (tea house),structure,0.18812738975943571,0.22909691443176405
+Saiho-ji,10,all,fraction,0.1,H6,Kojyo-kan (side door),structure,0.18645435040094047,0.20602806284317182
+Saiho-ji,10,all,fraction,0.1,H7,Side door,structure,0.21948195471934168,0.2296225215813135
+Saiho-ji,10,all,fraction,0.1,B1,Bridge 1,bridge,0.12374522048112856,0.26766677632659996
+Saiho-ji,10,all,fraction,0.1,B2,Bridge 2,bridge,0.09406369487971786,0.2665341511370308
+Saiho-ji,10,all,fraction,0.1,B3,Bridge 3,bridge,0.25083651967924764,0.25645900806224875
+Saiho-ji,10,all,fraction,0.1,B4,Bridge 4,bridge,0.21948195471934168,0.24264088973463419
+Saiho-ji,10,all,fraction,0.1,B5,Bridge 5,bridge,0.25083651967924764,0.25518131312144626
+Saiho-ji,10,all,fraction,0.1,B6,Bridge 6,bridge,0.21948195471934168,0.2568279552605654
+Saiho-ji,10,structures,metres,25.0,H1,Kanno-do,structure,0.15342674608253926,0.16536612263557435
+Saiho-ji,10,structures,metres,25.0,H2,Shoan-do (tea house),structure,0.18645435040094044,0.16983087374944306
+Saiho-ji,10,structures,metres,25.0,H3,Shonan-tei (tea house),structure,0.15677282479952975,0.1802368463881368
+Saiho-ji,10,structures,metres,25.0,H4,Chinjyu-do,structure,0.0,0.1829897634186846
+Saiho-ji,10,structures,metres,25.0,H5,Tanhoku-tei (tea house),structure,0.15677282479952975,0.17231648010679812
+Saiho-ji,10,structures,metres,25.0,H6,Kojyo-kan (side door),structure,0.15677282479952975,0.1561044259873906
+Saiho-ji,10,structures,metres,25.0,H7,Side door,structure,0.15677282479952975,0.1732741562261101
+Saiho-ji,10,structures,metres,50.0,H1,Kanno-do,structure,0.372908700801881,0.3597545135117927
+Saiho-ji,10,structures,metres,50.0,H2,Shoan-do (tea house),structure,0.372908700801881,0.37207795772846364
+Saiho-ji,10,structures,metres,50.0,H3,Shonan-tei (tea house),structure,0.3762547795188715,0.35799265624988375
+Saiho-ji,10,structures,metres,50.0,H4,Chinjyu-do,structure,0.6864543504009406,0.4199805610115611
+Saiho-ji,10,structures,metres,50.0,H5,Tanhoku-tei (tea house),structure,0.31354564959905956,0.3598652413965717
+Saiho-ji,10,structures,metres,50.0,H6,Kojyo-kan (side door),structure,0.341554135841975,0.3246840882426954
+Saiho-ji,10,structures,metres,50.0,H7,Side door,structure,0.40426326576178695,0.3585652979950648
+Saiho-ji,10,structures,metres,100.0,H1,Kanno-do,structure,1.0000000000000002,0.580587128763072
+Saiho-ji,10,structures,metres,100.0,H2,Shoan-do (tea house),structure,1.0000000000000002,0.5940188428761666
+Saiho-ji,10,structures,metres,100.0,H3,Shonan-tei (tea house),structure,0.8745817401603764,0.5701360262487788
+Saiho-ji,10,structures,metres,100.0,H4,Chinjyu-do,structure,1.0000000000000002,0.6450013523808475
+Saiho-ji,10,structures,metres,100.0,H5,Tanhoku-tei (tea house),structure,1.0000000000000002,0.5790407581043929
+Saiho-ji,10,structures,metres,100.0,H6,Kojyo-kan (side door),structure,0.7178089153608465,0.5390445465196386
+Saiho-ji,10,structures,metres,100.0,H7,Side door,structure,1.0000000000000002,0.5758063635846541
+Saiho-ji,10,structures,metres,200.0,H1,Kanno-do,structure,1.0000000000000002,0.7558122842265518
+Saiho-ji,10,structures,metres,200.0,H2,Shoan-do (tea house),structure,1.0000000000000002,0.7657080894676467
+Saiho-ji,10,structures,metres,200.0,H3,Shonan-tei (tea house),structure,1.0000000000000002,0.7458599782062036
+Saiho-ji,10,structures,metres,200.0,H4,Chinjyu-do,structure,1.0000000000000002,0.8021617631276543
+Saiho-ji,10,structures,metres,200.0,H5,Tanhoku-tei (tea house),structure,1.0000000000000002,0.7545544640940138
+Saiho-ji,10,structures,metres,200.0,H6,Kojyo-kan (side door),structure,1.0000000000000002,0.7240241231558249
+Saiho-ji,10,structures,metres,200.0,H7,Side door,structure,1.0000000000000002,0.7515821113134789
+Saiho-ji,10,structures,fraction,0.025,H1,Kanno-do,structure,0.0,0.023978261418645064
+Saiho-ji,10,structures,fraction,0.025,H2,Shoan-do (tea house),structure,0.0,0.01993193337932189
+Saiho-ji,10,structures,fraction,0.025,H3,Shonan-tei (tea house),structure,0.031354564959905955,0.04702623633772289
+Saiho-ji,10,structures,fraction,0.025,H4,Chinjyu-do,structure,0.0,0.0073292502090515
+Saiho-ji,10,structures,fraction,0.025,H5,Tanhoku-tei (tea house),structure,0.031354564959905955,0.04157060452316996
+Saiho-ji,10,structures,fraction,0.025,H6,Kojyo-kan (side door),structure,0.031354564959905955,0.036366675736163645
+Saiho-ji,10,structures,fraction,0.025,H7,Side door,structure,0.031354564959905955,0.03872883387365215
+Saiho-ji,10,structures,fraction,0.05,H1,Kanno-do,structure,0.09071761616272733,0.08521742453879266
+Saiho-ji,10,structures,fraction,0.05,H2,Shoan-do (tea house),structure,0.031354564959905955,0.0843879823658931
+Saiho-ji,10,structures,fraction,0.05,H3,Shonan-tei (tea house),structure,0.09406369487971786,0.10742280557069742
+Saiho-ji,10,structures,fraction,0.05,H4,Chinjyu-do,structure,0.0,0.07420904094499299
+Saiho-ji,10,structures,fraction,0.05,H5,Tanhoku-tei (tea house),structure,0.09406369487971786,0.0986177067435447
+Saiho-ji,10,structures,fraction,0.05,H6,Kojyo-kan (side door),structure,0.09406369487971786,0.09059536595207865
+Saiho-ji,10,structures,fraction,0.05,H7,Side door,structure,0.09406369487971786,0.09851491992052132
+Saiho-ji,10,structures,fraction,0.1,H1,Kanno-do,structure,0.21613587600235115,0.22524646604751408
+Saiho-ji,10,structures,fraction,0.1,H2,Shoan-do (tea house),structure,0.2178089153608464,0.23293473035821488
+Saiho-ji,10,structures,fraction,0.1,H3,Shonan-tei (tea house),structure,0.21948195471934168,0.23427342861070893
+Saiho-ji,10,structures,fraction,0.1,H4,Chinjyu-do,structure,0.15677282479952975,0.2609170966041139
+Saiho-ji,10,structures,fraction,0.1,H5,Tanhoku-tei (tea house),structure,0.18812738975943571,0.22909691443176405
+Saiho-ji,10,structures,fraction,0.1,H6,Kojyo-kan (side door),structure,0.18645435040094047,0.20602806284317182
+Saiho-ji,10,structures,fraction,0.1,H7,Side door,structure,0.21948195471934168,0.2296225215813135
+Saiho-ji,20,all,metres,25.0,H1,Kanno-do,structure,0.1847813110424452,0.1647192767445344
+Saiho-ji,20,all,metres,25.0,H2,Shoan-do (tea house),structure,0.18645435040094044,0.16993681235580282
+Saiho-ji,20,all,metres,25.0,H3,Shonan-tei (tea house),structure,0.18812738975943571,0.18248265220932947
+Saiho-ji,20,all,metres,25.0,H4,Chinjyu-do,structure,0.0,0.1831024332260479
+Saiho-ji,20,all,metres,25.0,H5,Tanhoku-tei (tea house),structure,0.18812738975943571,0.1746187691857623
+Saiho-ji,20,all,metres,25.0,H6,Kojyo-kan (side door),structure,0.12541825983962382,0.1542788931605183
+Saiho-ji,20,all,metres,25.0,H7,Side door,structure,0.18812738975943571,0.17562263886286278
+Saiho-ji,20,all,metres,25.0,B1,Bridge 1,bridge,0.06103609056131664,0.19018659292109547
+Saiho-ji,20,all,metres,25.0,B2,Bridge 2,bridge,0.06103609056131664,0.18805209585126212
+Saiho-ji,20,all,metres,25.0,B3,Bridge 3,bridge,0.12541825983962382,0.18367556691734555
+Saiho-ji,20,all,metres,25.0,B4,Bridge 4,bridge,0.18812738975943571,0.18750752475382415
+Saiho-ji,20,all,metres,25.0,B5,Bridge 5,bridge,0.18812738975943571,0.18735407196570292
+Saiho-ji,20,all,metres,25.0,B6,Bridge 6,bridge,0.0,0.1811244337720068
+Saiho-ji,20,all,metres,50.0,H1,Kanno-do,structure,0.3729087008018809,0.3593788494534209
+Saiho-ji,20,all,metres,50.0,H2,Shoan-do (tea house),structure,0.3729087008018809,0.37194810753705504
+Saiho-ji,20,all,metres,50.0,H3,Shonan-tei (tea house),structure,0.37625477951887143,0.3586688434111669
+Saiho-ji,20,all,metres,50.0,H4,Chinjyu-do,structure,0.6237452204811286,0.4200803410338869
+Saiho-ji,20,all,metres,50.0,H5,Tanhoku-tei (tea house),structure,0.3135456495990595,0.3611526574279938
+Saiho-ji,20,all,metres,50.0,H6,Kojyo-kan (side door),structure,0.3729087008018809,0.32388168829431907
+Saiho-ji,20,all,metres,50.0,H7,Side door,structure,0.4356178307216928,0.35949768454728837
+Saiho-ji,20,all,metres,50.0,B1,Bridge 1,bridge,0.8118726102405643,0.4270699270673449
+Saiho-ji,20,all,metres,50.0,B2,Bridge 2,bridge,0.7491634803207524,0.4259643498454879
+Saiho-ji,20,all,metres,50.0,B3,Bridge 3,bridge,0.5627091299198119,0.4047148145558785
+Saiho-ji,20,all,metres,50.0,B4,Bridge 4,bridge,0.3135456495990595,0.3728870937831612
+Saiho-ji,20,all,metres,50.0,B5,Bridge 5,bridge,0.37625477951887143,0.3992277170428197
+Saiho-ji,20,all,metres,50.0,B6,Bridge 6,bridge,0.5627091299198119,0.41124147028825775
+Saiho-ji,20,all,metres,100.0,H1,Kanno-do,structure,1.0,0.58033740274461
+Saiho-ji,20,all,metres,100.0,H2,Shoan-do (tea house),structure,1.0,0.5938151118655846
+Saiho-ji,20,all,metres,100.0,H3,Shonan-tei (tea house),structure,0.9372908700801881,0.570269091328873
+Saiho-ji,20,all,metres,100.0,H4,Chinjyu-do,structure,1.0,0.6450683394843167
+Saiho-ji,20,all,metres,100.0,H5,Tanhoku-tei (tea house),structure,1.0,0.5797978904713026
+Saiho-ji,20,all,metres,100.0,H6,Kojyo-kan (side door),structure,0.7491634803207524,0.5386698149875807
+Saiho-ji,20,all,metres,100.0,H7,Side door,structure,1.0,0.576090303367375
+Saiho-ji,20,all,metres,100.0,B1,Bridge 1,bridge,1.0,0.6502521624531377
+Saiho-ji,20,all,metres,100.0,B2,Bridge 2,bridge,1.0,0.6498821099378428
+Saiho-ji,20,all,metres,100.0,B3,Bridge 3,bridge,1.0,0.6263703089977819
+Saiho-ji,20,all,metres,100.0,B4,Bridge 4,bridge,1.0,0.5876054475800219
+Saiho-ji,20,all,metres,100.0,B5,Bridge 5,bridge,1.0,0.6193598940681073
+Saiho-ji,20,all,metres,100.0,B6,Bridge 6,bridge,1.0,0.6355176025631453
+Saiho-ji,20,all,metres,200.0,H1,Kanno-do,structure,1.0,0.755648340026662
+Saiho-ji,20,all,metres,200.0,H2,Shoan-do (tea house),structure,1.0,0.7655432532612061
+Saiho-ji,20,all,metres,200.0,H3,Shonan-tei (tea house),structure,1.0,0.7458583942074521
+Saiho-ji,20,all,metres,200.0,H4,Chinjyu-do,structure,1.0,0.8022009341424581
+Saiho-ji,20,all,metres,200.0,H5,Tanhoku-tei (tea house),structure,1.0,0.7549854836586187
+Saiho-ji,20,all,metres,200.0,H6,Kojyo-kan (side door),structure,1.0,0.7238302740720991
+Saiho-ji,20,all,metres,200.0,H7,Side door,structure,1.0,0.7516462279669933
+Saiho-ji,20,all,metres,200.0,B1,Bridge 1,bridge,1.0,0.8054039521393244
+Saiho-ji,20,all,metres,200.0,B2,Bridge 2,bridge,1.0,0.805315155529766
+Saiho-ji,20,all,metres,200.0,B3,Bridge 3,bridge,1.0,0.7882834585594756
+Saiho-ji,20,all,metres,200.0,B4,Bridge 4,bridge,1.0,0.7593989841768569
+Saiho-ji,20,all,metres,200.0,B5,Bridge 5,bridge,1.0,0.7831906687545581
+Saiho-ji,20,all,metres,200.0,B6,Bridge 6,bridge,1.0,0.7953665965112724
+Saiho-ji,20,all,fraction,0.025,H1,Kanno-do,structure,0.0,0.023517315818601406
+Saiho-ji,20,all,fraction,0.025,H2,Shoan-do (tea house),structure,0.0,0.020361207275637158
+Saiho-ji,20,all,fraction,0.025,H3,Shonan-tei (tea house),structure,0.06270912991981191,0.055102591931057036
+Saiho-ji,20,all,fraction,0.025,H4,Chinjyu-do,structure,0.0,0.007349883827496154
+Saiho-ji,20,all,fraction,0.025,H5,Tanhoku-tei (tea house),structure,0.06270912991981191,0.04746547118638484
+Saiho-ji,20,all,fraction,0.025,H6,Kojyo-kan (side door),structure,0.0,0.031780397490946966
+Saiho-ji,20,all,fraction,0.025,H7,Side door,structure,0.06270912991981191,0.04452261664452572
+Saiho-ji,20,all,fraction,0.025,B1,Bridge 1,bridge,0.0,0.00990648087034713
+Saiho-ji,20,all,fraction,0.025,B2,Bridge 2,bridge,0.0,0.008926607919492121
+Saiho-ji,20,all,fraction,0.025,B3,Bridge 3,bridge,0.0,0.013494594970015643
+Saiho-ji,20,all,fraction,0.025,B4,Bridge 4,bridge,0.06270912991981191,0.05618506703125564
+Saiho-ji,20,all,fraction,0.025,B5,Bridge 5,bridge,0.0,0.024960023118387083
+Saiho-ji,20,all,fraction,0.025,B6,Bridge 6,bridge,0.0,0.009258586687379035
+Saiho-ji,20,all,fraction,0.05,H1,Kanno-do,structure,0.06103609056131664,0.08439768898052476
+Saiho-ji,20,all,fraction,0.05,H2,Shoan-do (tea house),structure,0.06270912991981191,0.08468464212467555
+Saiho-ji,20,all,fraction,0.05,H3,Shonan-tei (tea house),structure,0.06270912991981191,0.11153611083772325
+Saiho-ji,20,all,fraction,0.05,H4,Chinjyu-do,structure,0.0,0.07429821581500118
+Saiho-ji,20,all,fraction,0.05,H5,Tanhoku-tei (tea house),structure,0.06270912991981191,0.1020889000207013
+Saiho-ji,20,all,fraction,0.05,H6,Kojyo-kan (side door),structure,0.12541825983962382,0.08770769632050682
+Saiho-ji,20,all,fraction,0.05,H7,Side door,structure,0.06270912991981191,0.10220819072639965
+Saiho-ji,20,all,fraction,0.05,B1,Bridge 1,bridge,0.0,0.0801455789442736
+Saiho-ji,20,all,fraction,0.05,B2,Bridge 2,bridge,0.0,0.07789112423928445
+Saiho-ji,20,all,fraction,0.05,B3,Bridge 3,bridge,0.0,0.08353783408572452
+Saiho-ji,20,all,fraction,0.05,B4,Bridge 4,bridge,0.06270912991981191,0.11330146603155439
+Saiho-ji,20,all,fraction,0.05,B5,Bridge 5,bridge,0.06270912991981191,0.09453493276597597
+Saiho-ji,20,all,fraction,0.05,B6,Bridge 6,bridge,0.0,0.07661371547889766
+Saiho-ji,20,all,fraction,0.1,H1,Kanno-do,structure,0.1847813110424452,0.22471450558533043
+Saiho-ji,20,all,fraction,0.1,H2,Shoan-do (tea house),structure,0.18645435040094044,0.2329434662134898
+Saiho-ji,20,all,fraction,0.1,H3,Shonan-tei (tea house),structure,0.18812738975943571,0.23580386123792924
+Saiho-ji,20,all,fraction,0.1,H4,Chinjyu-do,structure,0.18645435040094044,0.2610302877126225
+Saiho-ji,20,all,fraction,0.1,H5,Tanhoku-tei (tea house),structure,0.18812738975943571,0.23095409032782488
+Saiho-ji,20,all,fraction,0.1,H6,Kojyo-kan (side door),structure,0.18645435040094044,0.20465175061605112
+Saiho-ji,20,all,fraction,0.1,H7,Side door,structure,0.18812738975943571,0.2313733937045268
+Saiho-ji,20,all,fraction,0.1,B1,Bridge 1,bridge,0.12374522048112854,0.2683590571783323
+Saiho-ji,20,all,fraction,0.1,B2,Bridge 2,bridge,0.12374522048112854,0.2665516983588656
+Saiho-ji,20,all,fraction,0.1,B3,Bridge 3,bridge,0.25083651967924764,0.25519143308939984
+Saiho-ji,20,all,fraction,0.1,B4,Bridge 4,bridge,0.18812738975943571,0.24399623164346268
+Saiho-ji,20,all,fraction,0.1,B5,Bridge 5,bridge,0.25083651967924764,0.25480920409390145
+Saiho-ji,20,all,fraction,0.1,B6,Bridge 6,bridge,0.18812738975943571,0.2561549927031005
+Saiho-ji,20,structures,metres,25.0,H1,Kanno-do,structure,0.1847813110424452,0.1647192767445344
+Saiho-ji,20,structures,metres,25.0,H2,Shoan-do (tea house),structure,0.18645435040094044,0.16993681235580282
+Saiho-ji,20,structures,metres,25.0,H3,Shonan-tei (tea house),structure,0.18812738975943571,0.18248265220932947
+Saiho-ji,20,structures,metres,25.0,H4,Chinjyu-do,structure,0.0,0.1831024332260479
+Saiho-ji,20,structures,metres,25.0,H5,Tanhoku-tei (tea house),structure,0.18812738975943571,0.1746187691857623
+Saiho-ji,20,structures,metres,25.0,H6,Kojyo-kan (side door),structure,0.12541825983962382,0.1542788931605183
+Saiho-ji,20,structures,metres,25.0,H7,Side door,structure,0.18812738975943571,0.17562263886286278
+Saiho-ji,20,structures,metres,50.0,H1,Kanno-do,structure,0.3729087008018809,0.3593788494534209
+Saiho-ji,20,structures,metres,50.0,H2,Shoan-do (tea house),structure,0.3729087008018809,0.37194810753705504
+Saiho-ji,20,structures,metres,50.0,H3,Shonan-tei (tea house),structure,0.37625477951887143,0.3586688434111669
+Saiho-ji,20,structures,metres,50.0,H4,Chinjyu-do,structure,0.6237452204811286,0.4200803410338869
+Saiho-ji,20,structures,metres,50.0,H5,Tanhoku-tei (tea house),structure,0.3135456495990595,0.3611526574279938
+Saiho-ji,20,structures,metres,50.0,H6,Kojyo-kan (side door),structure,0.3729087008018809,0.32388168829431907
+Saiho-ji,20,structures,metres,50.0,H7,Side door,structure,0.4356178307216928,0.35949768454728837
+Saiho-ji,20,structures,metres,100.0,H1,Kanno-do,structure,1.0,0.58033740274461
+Saiho-ji,20,structures,metres,100.0,H2,Shoan-do (tea house),structure,1.0,0.5938151118655846
+Saiho-ji,20,structures,metres,100.0,H3,Shonan-tei (tea house),structure,0.9372908700801881,0.570269091328873
+Saiho-ji,20,structures,metres,100.0,H4,Chinjyu-do,structure,1.0,0.6450683394843167
+Saiho-ji,20,structures,metres,100.0,H5,Tanhoku-tei (tea house),structure,1.0,0.5797978904713026
+Saiho-ji,20,structures,metres,100.0,H6,Kojyo-kan (side door),structure,0.7491634803207524,0.5386698149875807
+Saiho-ji,20,structures,metres,100.0,H7,Side door,structure,1.0,0.576090303367375
+Saiho-ji,20,structures,metres,200.0,H1,Kanno-do,structure,1.0,0.755648340026662
+Saiho-ji,20,structures,metres,200.0,H2,Shoan-do (tea house),structure,1.0,0.7655432532612061
+Saiho-ji,20,structures,metres,200.0,H3,Shonan-tei (tea house),structure,1.0,0.7458583942074521
+Saiho-ji,20,structures,metres,200.0,H4,Chinjyu-do,structure,1.0,0.8022009341424581
+Saiho-ji,20,structures,metres,200.0,H5,Tanhoku-tei (tea house),structure,1.0,0.7549854836586187
+Saiho-ji,20,structures,metres,200.0,H6,Kojyo-kan (side door),structure,1.0,0.7238302740720991
+Saiho-ji,20,structures,metres,200.0,H7,Side door,structure,1.0,0.7516462279669933
+Saiho-ji,20,structures,fraction,0.025,H1,Kanno-do,structure,0.0,0.023517315818601406
+Saiho-ji,20,structures,fraction,0.025,H2,Shoan-do (tea house),structure,0.0,0.020361207275637158
+Saiho-ji,20,structures,fraction,0.025,H3,Shonan-tei (tea house),structure,0.06270912991981191,0.055102591931057036
+Saiho-ji,20,structures,fraction,0.025,H4,Chinjyu-do,structure,0.0,0.007349883827496154
+Saiho-ji,20,structures,fraction,0.025,H5,Tanhoku-tei (tea house),structure,0.06270912991981191,0.04746547118638484
+Saiho-ji,20,structures,fraction,0.025,H6,Kojyo-kan (side door),structure,0.0,0.031780397490946966
+Saiho-ji,20,structures,fraction,0.025,H7,Side door,structure,0.06270912991981191,0.04452261664452572
+Saiho-ji,20,structures,fraction,0.05,H1,Kanno-do,structure,0.06103609056131664,0.08439768898052476
+Saiho-ji,20,structures,fraction,0.05,H2,Shoan-do (tea house),structure,0.06270912991981191,0.08468464212467555
+Saiho-ji,20,structures,fraction,0.05,H3,Shonan-tei (tea house),structure,0.06270912991981191,0.11153611083772325
+Saiho-ji,20,structures,fraction,0.05,H4,Chinjyu-do,structure,0.0,0.07429821581500118
+Saiho-ji,20,structures,fraction,0.05,H5,Tanhoku-tei (tea house),structure,0.06270912991981191,0.1020889000207013
+Saiho-ji,20,structures,fraction,0.05,H6,Kojyo-kan (side door),structure,0.12541825983962382,0.08770769632050682
+Saiho-ji,20,structures,fraction,0.05,H7,Side door,structure,0.06270912991981191,0.10220819072639965
+Saiho-ji,20,structures,fraction,0.1,H1,Kanno-do,structure,0.1847813110424452,0.22471450558533043
+Saiho-ji,20,structures,fraction,0.1,H2,Shoan-do (tea house),structure,0.18645435040094044,0.2329434662134898
+Saiho-ji,20,structures,fraction,0.1,H3,Shonan-tei (tea house),structure,0.18812738975943571,0.23580386123792924
+Saiho-ji,20,structures,fraction,0.1,H4,Chinjyu-do,structure,0.18645435040094044,0.2610302877126225
+Saiho-ji,20,structures,fraction,0.1,H5,Tanhoku-tei (tea house),structure,0.18812738975943571,0.23095409032782488
+Saiho-ji,20,structures,fraction,0.1,H6,Kojyo-kan (side door),structure,0.18645435040094044,0.20465175061605112
+Saiho-ji,20,structures,fraction,0.1,H7,Side door,structure,0.18812738975943571,0.2313733937045268
+Saiho-ji,40,all,metres,25.0,H1,Kanno-do,structure,0.12374522048112856,0.17493134652793796
+Saiho-ji,40,all,metres,25.0,H2,Shoan-do (tea house),structure,0.12374522048112856,0.1712556350440504
+Saiho-ji,40,all,metres,25.0,H3,Shonan-tei (tea house),structure,0.25083651967924764,0.16550608780232196
+Saiho-ji,40,all,metres,25.0,H4,Chinjyu-do,structure,0.0,0.18627036251856594
+Saiho-ji,40,all,metres,25.0,H5,Tanhoku-tei (tea house),structure,0.12541825983962382,0.19054379660687162
+Saiho-ji,40,all,metres,25.0,H6,Kojyo-kan (side door),structure,0.12541825983962382,0.14768706013458738
+Saiho-ji,40,all,metres,25.0,H7,Side door,structure,0.24916348032075236,0.16157630346691984
+Saiho-ji,40,all,metres,25.0,B1,Bridge 1,bridge,0.0,0.19261336638611284
+Saiho-ji,40,all,metres,25.0,B2,Bridge 2,bridge,0.0,0.19268580338478886
+Saiho-ji,40,all,metres,25.0,B3,Bridge 3,bridge,0.12541825983962382,0.18864669421348593
+Saiho-ji,40,all,metres,25.0,B4,Bridge 4,bridge,0.12541825983962382,0.20584007932479353
+Saiho-ji,40,all,metres,25.0,B5,Bridge 5,bridge,0.12541825983962382,0.19260364753742498
+Saiho-ji,40,all,metres,25.0,B6,Bridge 6,bridge,0.0,0.18480980480026676
+Saiho-ji,40,all,metres,50.0,H1,Kanno-do,structure,0.37290870080188093,0.3668491935979442
+Saiho-ji,40,all,metres,50.0,H2,Shoan-do (tea house),structure,0.37290870080188093,0.3750634170820986
+Saiho-ji,40,all,metres,50.0,H3,Shonan-tei (tea house),structure,0.37458174016037615,0.3516561821591294
+Saiho-ji,40,all,metres,50.0,H4,Chinjyu-do,structure,0.7491634803207523,0.42524080937179193
+Saiho-ji,40,all,metres,50.0,H5,Tanhoku-tei (tea house),structure,0.37625477951887143,0.37155726767853847
+Saiho-ji,40,all,metres,50.0,H6,Kojyo-kan (side door),structure,0.37458174016037615,0.319987253191653
+Saiho-ji,40,all,metres,50.0,H7,Side door,structure,0.4983269606415047,0.35420985494762475
+Saiho-ji,40,all,metres,50.0,B1,Bridge 1,bridge,0.8745817401603762,0.43193485020560085
+Saiho-ji,40,all,metres,50.0,B2,Bridge 2,bridge,0.7491634803207523,0.43222072836552083
+Saiho-ji,40,all,metres,50.0,B3,Bridge 3,bridge,0.5,0.4106409395296827
+Saiho-ji,40,all,metres,50.0,B4,Bridge 4,bridge,0.37625477951887143,0.3848315189997199
+Saiho-ji,40,all,metres,50.0,B5,Bridge 5,bridge,0.37625477951887143,0.4047364302206231
+Saiho-ji,40,all,metres,50.0,B6,Bridge 6,bridge,0.6254182598396238,0.41654782766524096
+Saiho-ji,40,all,metres,100.0,H1,Kanno-do,structure,1.0,0.5851494539618822
+Saiho-ji,40,all,metres,100.0,H2,Shoan-do (tea house),structure,1.0,0.5969611468965763
+Saiho-ji,40,all,metres,100.0,H3,Shonan-tei (tea house),structure,1.0,0.5684326832461564
+Saiho-ji,40,all,metres,100.0,H4,Chinjyu-do,structure,1.0,0.6495327184259334
+Saiho-ji,40,all,metres,100.0,H5,Tanhoku-tei (tea house),structure,1.0,0.5864289561533841
+Saiho-ji,40,all,metres,100.0,H6,Kojyo-kan (side door),structure,0.7491634803207523,0.5366770439036243
+Saiho-ji,40,all,metres,100.0,H7,Side door,structure,1.0,0.5750573914273706
+Saiho-ji,40,all,metres,100.0,B1,Bridge 1,bridge,1.0,0.6545380692168115
+Saiho-ji,40,all,metres,100.0,B2,Bridge 2,bridge,1.0,0.6550175685128122
+Saiho-ji,40,all,metres,100.0,B3,Bridge 3,bridge,1.0,0.6313148286565609
+Saiho-ji,40,all,metres,100.0,B4,Bridge 4,bridge,1.0,0.5953374313269166
+Saiho-ji,40,all,metres,100.0,B5,Bridge 5,bridge,1.0,0.6237971545477005
+Saiho-ji,40,all,metres,100.0,B6,Bridge 6,bridge,1.0,0.6400951249042608
+Saiho-ji,40,all,metres,200.0,H1,Kanno-do,structure,1.0,0.7584503454431595
+Saiho-ji,40,all,metres,200.0,H2,Shoan-do (tea house),structure,1.0,0.7677566366544185
+Saiho-ji,40,all,metres,200.0,H3,Shonan-tei (tea house),structure,1.0,0.7457779292487354
+Saiho-ji,40,all,metres,200.0,H4,Chinjyu-do,structure,1.0,0.8051155843743818
+Saiho-ji,40,all,metres,200.0,H5,Tanhoku-tei (tea house),structure,1.0,0.7588761909703602
+Saiho-ji,40,all,metres,200.0,H6,Kojyo-kan (side door),structure,1.0,0.7228793758704604
+Saiho-ji,40,all,metres,200.0,H7,Side door,structure,1.0,0.751853213818378
+Saiho-ji,40,all,metres,200.0,B1,Bridge 1,bridge,1.0,0.8082019802424989
+Saiho-ji,40,all,metres,200.0,B2,Bridge 2,bridge,1.0,0.808605850032595
+Saiho-ji,40,all,metres,200.0,B3,Bridge 3,bridge,1.0,0.7915446520752205
+Saiho-ji,40,all,metres,200.0,B4,Bridge 4,bridge,1.0,0.7640379205346883
+Saiho-ji,40,all,metres,200.0,B5,Bridge 5,bridge,1.0,0.7860606481803852
+Saiho-ji,40,all,metres,200.0,B6,Bridge 6,bridge,1.0,0.7983845520935844
+Saiho-ji,40,all,fraction,0.025,H1,Kanno-do,structure,0.0,0.033049229362947796
+Saiho-ji,40,all,fraction,0.025,H2,Shoan-do (tea house),structure,0.0,0.020666947367516925
+Saiho-ji,40,all,fraction,0.025,H3,Shonan-tei (tea house),structure,0.0,0.02088342068770863
+Saiho-ji,40,all,fraction,0.025,H4,Chinjyu-do,structure,0.0,0.007034883790420712
+Saiho-ji,40,all,fraction,0.025,H5,Tanhoku-tei (tea house),structure,0.12541825983962382,0.07496914048762136
+Saiho-ji,40,all,fraction,0.025,H6,Kojyo-kan (side door),structure,0.0,0.023234111653751666
+Saiho-ji,40,all,fraction,0.025,H7,Side door,structure,0.0,0.018834880262794885
+Saiho-ji,40,all,fraction,0.025,B1,Bridge 1,bridge,0.0,0.008269904808286082
+Saiho-ji,40,all,fraction,0.025,B2,Bridge 2,bridge,0.0,0.009027403712675953
+Saiho-ji,40,all,fraction,0.025,B3,Bridge 3,bridge,0.0,0.014594704838520435
+Saiho-ji,40,all,fraction,0.025,B4,Bridge 4,bridge,0.12541825983962382,0.08896183283905114
+Saiho-ji,40,all,fraction,0.025,B5,Bridge 5,bridge,0.0,0.02988776484078118
+Saiho-ji,40,all,fraction,0.025,B6,Bridge 6,bridge,0.0,0.009466883574480247
+Saiho-ji,40,all,fraction,0.05,H1,Kanno-do,structure,0.12374522048112856,0.09573220000219101
+Saiho-ji,40,all,fraction,0.05,H2,Shoan-do (tea house),structure,0.12374522048112856,0.0848608783566968
+Saiho-ji,40,all,fraction,0.05,H3,Shonan-tei (tea house),structure,0.0,0.08642711043564033
+Saiho-ji,40,all,fraction,0.05,H4,Chinjyu-do,structure,0.0,0.0752598145650535
+Saiho-ji,40,all,fraction,0.05,H5,Tanhoku-tei (tea house),structure,0.12541825983962382,0.12327019493447301
+Saiho-ji,40,all,fraction,0.05,H6,Kojyo-kan (side door),structure,0.12541825983962382,0.0794139435565211
+Saiho-ji,40,all,fraction,0.05,H7,Side door,structure,0.0,0.08148547701330539
+Saiho-ji,40,all,fraction,0.05,B1,Bridge 1,bridge,0.0,0.07981424666969328
+Saiho-ji,40,all,fraction,0.05,B2,Bridge 2,bridge,0.0,0.08020288205452142
+Saiho-ji,40,all,fraction,0.05,B3,Bridge 3,bridge,0.0,0.08701309942082697
+Saiho-ji,40,all,fraction,0.05,B4,Bridge 4,bridge,0.12541825983962382,0.13769852960891402
+Saiho-ji,40,all,fraction,0.05,B5,Bridge 5,bridge,0.12541825983962382,0.09958016041455454
+Saiho-ji,40,all,fraction,0.05,B6,Bridge 6,bridge,0.0,0.07845478007826462
+Saiho-ji,40,all,fraction,0.1,H1,Kanno-do,structure,0.12374522048112856,0.23401779572734527
+Saiho-ji,40,all,fraction,0.1,H2,Shoan-do (tea house),structure,0.12374522048112856,0.2350346132565166
+Saiho-ji,40,all,fraction,0.1,H3,Shonan-tei (tea house),structure,0.25083651967924764,0.22283286540283848
+Saiho-ji,40,all,fraction,0.1,H4,Chinjyu-do,structure,0.12541825983962382,0.2652404824918765
+Saiho-ji,40,all,fraction,0.1,H5,Tanhoku-tei (tea house),structure,0.12541825983962382,0.24461924955802936
+Saiho-ji,40,all,fraction,0.1,H6,Kojyo-kan (side door),structure,0.24916348032075236,0.1990605674711161
+Saiho-ji,40,all,fraction,0.1,H7,Side door,structure,0.24916348032075236,0.22085064700298948
+Saiho-ji,40,all,fraction,0.1,B1,Bridge 1,bridge,0.12374522048112856,0.2720501444998391
+Saiho-ji,40,all,fraction,0.1,B2,Bridge 2,bridge,0.12374522048112856,0.2721363206260159
+Saiho-ji,40,all,fraction,0.1,B3,Bridge 3,bridge,0.25083651967924764,0.26073547056265467
+Saiho-ji,40,all,fraction,0.1,B4,Bridge 4,bridge,0.12541825983962382,0.2596984908308308
+Saiho-ji,40,all,fraction,0.1,B5,Bridge 5,bridge,0.25083651967924764,0.2602626849895329
+Saiho-ji,40,all,fraction,0.1,B6,Bridge 6,bridge,0.25083651967924764,0.2606927928632983
+Saiho-ji,40,structures,metres,25.0,H1,Kanno-do,structure,0.12374522048112856,0.17493134652793796
+Saiho-ji,40,structures,metres,25.0,H2,Shoan-do (tea house),structure,0.12374522048112856,0.1712556350440504
+Saiho-ji,40,structures,metres,25.0,H3,Shonan-tei (tea house),structure,0.25083651967924764,0.16550608780232196
+Saiho-ji,40,structures,metres,25.0,H4,Chinjyu-do,structure,0.0,0.18627036251856594
+Saiho-ji,40,structures,metres,25.0,H5,Tanhoku-tei (tea house),structure,0.12541825983962382,0.19054379660687162
+Saiho-ji,40,structures,metres,25.0,H6,Kojyo-kan (side door),structure,0.12541825983962382,0.14768706013458738
+Saiho-ji,40,structures,metres,25.0,H7,Side door,structure,0.24916348032075236,0.16157630346691984
+Saiho-ji,40,structures,metres,50.0,H1,Kanno-do,structure,0.37290870080188093,0.3668491935979442
+Saiho-ji,40,structures,metres,50.0,H2,Shoan-do (tea house),structure,0.37290870080188093,0.3750634170820986
+Saiho-ji,40,structures,metres,50.0,H3,Shonan-tei (tea house),structure,0.37458174016037615,0.3516561821591294
+Saiho-ji,40,structures,metres,50.0,H4,Chinjyu-do,structure,0.7491634803207523,0.42524080937179193
+Saiho-ji,40,structures,metres,50.0,H5,Tanhoku-tei (tea house),structure,0.37625477951887143,0.37155726767853847
+Saiho-ji,40,structures,metres,50.0,H6,Kojyo-kan (side door),structure,0.37458174016037615,0.319987253191653
+Saiho-ji,40,structures,metres,50.0,H7,Side door,structure,0.4983269606415047,0.35420985494762475
+Saiho-ji,40,structures,metres,100.0,H1,Kanno-do,structure,1.0,0.5851494539618822
+Saiho-ji,40,structures,metres,100.0,H2,Shoan-do (tea house),structure,1.0,0.5969611468965763
+Saiho-ji,40,structures,metres,100.0,H3,Shonan-tei (tea house),structure,1.0,0.5684326832461564
+Saiho-ji,40,structures,metres,100.0,H4,Chinjyu-do,structure,1.0,0.6495327184259334
+Saiho-ji,40,structures,metres,100.0,H5,Tanhoku-tei (tea house),structure,1.0,0.5864289561533841
+Saiho-ji,40,structures,metres,100.0,H6,Kojyo-kan (side door),structure,0.7491634803207523,0.5366770439036243
+Saiho-ji,40,structures,metres,100.0,H7,Side door,structure,1.0,0.5750573914273706
+Saiho-ji,40,structures,metres,200.0,H1,Kanno-do,structure,1.0,0.7584503454431595
+Saiho-ji,40,structures,metres,200.0,H2,Shoan-do (tea house),structure,1.0,0.7677566366544185
+Saiho-ji,40,structures,metres,200.0,H3,Shonan-tei (tea house),structure,1.0,0.7457779292487354
+Saiho-ji,40,structures,metres,200.0,H4,Chinjyu-do,structure,1.0,0.8051155843743818
+Saiho-ji,40,structures,metres,200.0,H5,Tanhoku-tei (tea house),structure,1.0,0.7588761909703602
+Saiho-ji,40,structures,metres,200.0,H6,Kojyo-kan (side door),structure,1.0,0.7228793758704604
+Saiho-ji,40,structures,metres,200.0,H7,Side door,structure,1.0,0.751853213818378
+Saiho-ji,40,structures,fraction,0.025,H1,Kanno-do,structure,0.0,0.033049229362947796
+Saiho-ji,40,structures,fraction,0.025,H2,Shoan-do (tea house),structure,0.0,0.020666947367516925
+Saiho-ji,40,structures,fraction,0.025,H3,Shonan-tei (tea house),structure,0.0,0.02088342068770863
+Saiho-ji,40,structures,fraction,0.025,H4,Chinjyu-do,structure,0.0,0.007034883790420712
+Saiho-ji,40,structures,fraction,0.025,H5,Tanhoku-tei (tea house),structure,0.12541825983962382,0.07496914048762136
+Saiho-ji,40,structures,fraction,0.025,H6,Kojyo-kan (side door),structure,0.0,0.023234111653751666
+Saiho-ji,40,structures,fraction,0.025,H7,Side door,structure,0.0,0.018834880262794885
+Saiho-ji,40,structures,fraction,0.05,H1,Kanno-do,structure,0.12374522048112856,0.09573220000219101
+Saiho-ji,40,structures,fraction,0.05,H2,Shoan-do (tea house),structure,0.12374522048112856,0.0848608783566968
+Saiho-ji,40,structures,fraction,0.05,H3,Shonan-tei (tea house),structure,0.0,0.08642711043564033
+Saiho-ji,40,structures,fraction,0.05,H4,Chinjyu-do,structure,0.0,0.0752598145650535
+Saiho-ji,40,structures,fraction,0.05,H5,Tanhoku-tei (tea house),structure,0.12541825983962382,0.12327019493447301
+Saiho-ji,40,structures,fraction,0.05,H6,Kojyo-kan (side door),structure,0.12541825983962382,0.0794139435565211
+Saiho-ji,40,structures,fraction,0.05,H7,Side door,structure,0.0,0.08148547701330539
+Saiho-ji,40,structures,fraction,0.1,H1,Kanno-do,structure,0.12374522048112856,0.23401779572734527
+Saiho-ji,40,structures,fraction,0.1,H2,Shoan-do (tea house),structure,0.12374522048112856,0.2350346132565166
+Saiho-ji,40,structures,fraction,0.1,H3,Shonan-tei (tea house),structure,0.25083651967924764,0.22283286540283848
+Saiho-ji,40,structures,fraction,0.1,H4,Chinjyu-do,structure,0.12541825983962382,0.2652404824918765
+Saiho-ji,40,structures,fraction,0.1,H5,Tanhoku-tei (tea house),structure,0.12541825983962382,0.24461924955802936
+Saiho-ji,40,structures,fraction,0.1,H6,Kojyo-kan (side door),structure,0.24916348032075236,0.1990605674711161
+Saiho-ji,40,structures,fraction,0.1,H7,Side door,structure,0.24916348032075236,0.22085064700298948
+Katsura,10,all,metres,25.0,K01,Sotokoshikake,structure,0.14020682152043712,0.13888010596764316
+Katsura,10,all,metres,25.0,K02,Shokintei,structure,0.08011818372596406,0.12696667031369524
+Katsura,10,all,metres,25.0,K03,Shokatei,structure,0.12017727558894609,0.123569326611289
+Katsura,10,all,metres,25.0,K04,Onrindo,structure,0.12017727558894609,0.12444769770319912
+Katsura,10,all,metres,25.0,K05,Shoiken,structure,0.0,0.04646078542772174
+Katsura,10,all,metres,25.0,K06,Gepparo,structure,0.10014772965745508,0.17139564647973476
+Katsura,10,all,metres,25.0,KB01,Mapped bridge 552033322,bridge,0.0,0.051868480957504015
+Katsura,10,all,metres,25.0,KB02,Mapped bridge 552033327,bridge,0.12017727558894609,0.12215819829016172
+Katsura,10,all,metres,25.0,KB03,Mapped bridge 552033331,bridge,0.08011818372596406,0.09325350131294037
+Katsura,10,all,metres,25.0,KB04,Mapped bridge 552033335,bridge,0.12017727558894609,0.13988115344251173
+Katsura,10,all,metres,25.0,KB05,Mapped bridge 552033337,bridge,0.14020682152043712,0.12825838484299587
+Katsura,10,all,metres,25.0,KB06,Mapped bridge 552033339,bridge,0.10014772965745508,0.12873648276981037
+Katsura,10,all,metres,25.0,KB07,Mapped bridge 552033345,bridge,0.0,0.12061086661492734
+Katsura,10,all,metres,25.0,KB08,Mapped bridge 552033346,bridge,0.10014772965745508,0.150980924861044
+Katsura,10,all,metres,25.0,KB09,Mapped bridge 552033350,bridge,0.12017727558894609,0.1383781432734933
+Katsura,10,all,metres,25.0,KB10,Mapped bridge 552033355,bridge,0.14020682152043712,0.13666714439816363
+Katsura,10,all,metres,50.0,K01,Sotokoshikake,structure,0.2403545511778922,0.30750189423954355
+Katsura,10,all,metres,50.0,K02,Shokintei,structure,0.32047273490385625,0.3035740591568419
+Katsura,10,all,metres,50.0,K03,Shokatei,structure,0.28041364304087424,0.28638548732591806
+Katsura,10,all,metres,50.0,K04,Onrindo,structure,0.28041364304087424,0.2753645486559967
+Katsura,10,all,metres,50.0,K05,Shoiken,structure,0.12017727558894609,0.16040486846659402
+Katsura,10,all,metres,50.0,K06,Gepparo,structure,0.4198818162740359,0.3698493080736126
+Katsura,10,all,metres,50.0,KB01,Mapped bridge 552033322,bridge,0.14020682152043712,0.18624822303641214
+Katsura,10,all,metres,50.0,KB02,Mapped bridge 552033327,bridge,0.2403545511778922,0.2655492551395485
+Katsura,10,all,metres,50.0,KB03,Mapped bridge 552033331,bridge,0.20029545931491016,0.22532480866181182
+Katsura,10,all,metres,50.0,KB04,Mapped bridge 552033335,bridge,0.2603840971093832,0.3053678639714834
+Katsura,10,all,metres,50.0,KB05,Mapped bridge 552033337,bridge,0.2603840971093832,0.31021815106992995
+Katsura,10,all,metres,50.0,KB06,Mapped bridge 552033339,bridge,0.2603840971093832,0.28806707075812926
+Katsura,10,all,metres,50.0,KB07,Mapped bridge 552033345,bridge,0.2603840971093832,0.33496706394453424
+Katsura,10,all,metres,50.0,KB08,Mapped bridge 552033346,bridge,0.28041364304087424,0.3569061490129955
+Katsura,10,all,metres,50.0,KB09,Mapped bridge 552033350,bridge,0.3405022808353473,0.32826498909678636
+Katsura,10,all,metres,50.0,KB10,Mapped bridge 552033355,bridge,0.2403545511778922,0.27960402463626977
+Katsura,10,all,metres,100.0,K01,Sotokoshikake,structure,0.8597931784795632,0.5265171973257821
+Katsura,10,all,metres,100.0,K02,Shokintei,structure,0.8412409291226228,0.5281265468466307
+Katsura,10,all,metres,100.0,K03,Shokatei,structure,0.6810045616706946,0.5048504730079157
+Katsura,10,all,metres,100.0,K04,Onrindo,structure,0.5808568320132395,0.48881519042870514
+Katsura,10,all,metres,100.0,K05,Shoiken,structure,0.36053182676683826,0.3687002346698188
+Katsura,10,all,metres,100.0,K06,Gepparo,structure,1.0000000000000002,0.5907482112713949
+Katsura,10,all,metres,100.0,KB01,Mapped bridge 552033322,bridge,0.5593499895071976,0.4073688353840299
+Katsura,10,all,metres,100.0,KB02,Mapped bridge 552033327,bridge,0.6609750157392036,0.47677551787873873
+Katsura,10,all,metres,100.0,KB03,Mapped bridge 552033331,bridge,0.5007386482872753,0.43523483493667425
+Katsura,10,all,metres,100.0,KB04,Mapped bridge 552033335,bridge,0.8597931784795632,0.5244761246791094
+Katsura,10,all,metres,100.0,KB05,Mapped bridge 552033337,bridge,0.9399113622055273,0.5367167949197335
+Katsura,10,all,metres,100.0,KB06,Mapped bridge 552033339,bridge,0.7611227453966587,0.5066827894619319
+Katsura,10,all,metres,100.0,KB07,Mapped bridge 552033345,bridge,1.0000000000000002,0.5734230725785184
+Katsura,10,all,metres,100.0,KB08,Mapped bridge 552033346,bridge,1.0000000000000002,0.5862064443060926
+Katsura,10,all,metres,100.0,KB09,Mapped bridge 552033350,bridge,0.9807091023557846,0.5539712394792438
+Katsura,10,all,metres,100.0,KB10,Mapped bridge 552033355,bridge,0.6209159238762214,0.4888368056919044
+Katsura,10,all,metres,200.0,K01,Sotokoshikake,structure,1.0000000000000002,0.7163222957258311
+Katsura,10,all,metres,200.0,K02,Shokintei,structure,1.0000000000000002,0.7191379018173407
+Katsura,10,all,metres,200.0,K03,Shokatei,structure,1.0000000000000002,0.7001009279204673
+Katsura,10,all,metres,200.0,K04,Onrindo,structure,1.0000000000000002,0.6869703530839726
+Katsura,10,all,metres,200.0,K05,Shoiken,structure,1.0000000000000002,0.5952218306642516
+Katsura,10,all,metres,200.0,K06,Gepparo,structure,1.0000000000000002,0.7630844851714954
+Katsura,10,all,metres,200.0,KB01,Mapped bridge 552033322,bridge,1.0000000000000002,0.6289045049212261
+Katsura,10,all,metres,200.0,KB02,Mapped bridge 552033327,bridge,1.0000000000000002,0.677298341903005
+Katsura,10,all,metres,200.0,KB03,Mapped bridge 552033331,bridge,1.0000000000000002,0.6457335741823055
+Katsura,10,all,metres,200.0,KB04,Mapped bridge 552033335,bridge,1.0000000000000002,0.7151324775328702
+Katsura,10,all,metres,200.0,KB05,Mapped bridge 552033337,bridge,1.0000000000000002,0.7260075806385682
+Katsura,10,all,metres,200.0,KB06,Mapped bridge 552033339,bridge,1.0000000000000002,0.7019755097182491
+Katsura,10,all,metres,200.0,KB07,Mapped bridge 552033345,bridge,1.0000000000000002,0.7554735506232639
+Katsura,10,all,metres,200.0,KB08,Mapped bridge 552033346,bridge,1.0000000000000002,0.762282443697697
+Katsura,10,all,metres,200.0,KB09,Mapped bridge 552033350,bridge,1.0000000000000002,0.7380929784431893
+Katsura,10,all,metres,200.0,KB10,Mapped bridge 552033355,bridge,1.0000000000000002,0.6860282436596432
+Katsura,10,all,fraction,0.025,K01,Sotokoshikake,structure,0.06008863779447304,0.05579374421614064
+Katsura,10,all,fraction,0.025,K02,Shokintei,structure,0.04005909186298203,0.041676688985848774
+Katsura,10,all,fraction,0.025,K03,Shokatei,structure,0.04005909186298203,0.044370733759786986
+Katsura,10,all,fraction,0.025,K04,Onrindo,structure,0.06008863779447304,0.05042584528587559
+Katsura,10,all,fraction,0.025,K05,Shoiken,structure,0.0,0.00843551887116761
+Katsura,10,all,fraction,0.025,K06,Gepparo,structure,0.06008863779447304,0.06156727737190017
+Katsura,10,all,fraction,0.025,KB01,Mapped bridge 552033322,bridge,0.0,0.0073628802402914
+Katsura,10,all,fraction,0.025,KB02,Mapped bridge 552033327,bridge,0.04005909186298203,0.055935827976019765
+Katsura,10,all,fraction,0.025,KB03,Mapped bridge 552033331,bridge,0.04005909186298203,0.03606408470039235
+Katsura,10,all,fraction,0.025,KB04,Mapped bridge 552033335,bridge,0.08011818372596406,0.062320320731841995
+Katsura,10,all,fraction,0.025,KB05,Mapped bridge 552033337,bridge,0.0,0.03879340572497896
+Katsura,10,all,fraction,0.025,KB06,Mapped bridge 552033339,bridge,0.06008863779447304,0.05589308261594604
+Katsura,10,all,fraction,0.025,KB07,Mapped bridge 552033345,bridge,0.0,0.018955990139858755
+Katsura,10,all,fraction,0.025,KB08,Mapped bridge 552033346,bridge,0.04005909186298203,0.04612500409550176
+Katsura,10,all,fraction,0.025,KB09,Mapped bridge 552033350,bridge,0.0,0.038282521997092034
+Katsura,10,all,fraction,0.025,KB10,Mapped bridge 552033355,bridge,0.08011818372596406,0.06758109705293372
+Katsura,10,all,fraction,0.05,K01,Sotokoshikake,structure,0.14020682152043712,0.1386186806940669
+Katsura,10,all,fraction,0.05,K02,Shokintei,structure,0.08011818372596406,0.12669144530468635
+Katsura,10,all,fraction,0.05,K03,Shokatei,structure,0.12017727558894609,0.12331919816835178
+Katsura,10,all,fraction,0.05,K04,Onrindo,structure,0.12017727558894609,0.12422013509564464
+Katsura,10,all,fraction,0.05,K05,Shoiken,structure,0.0,0.04631935422942612
+Katsura,10,all,fraction,0.05,K06,Gepparo,structure,0.10014772965745508,0.17105881651415972
+Katsura,10,all,fraction,0.05,KB01,Mapped bridge 552033322,bridge,0.0,0.05169573979975693
+Katsura,10,all,fraction,0.05,KB02,Mapped bridge 552033327,bridge,0.12017727558894609,0.12194969219122917
+Katsura,10,all,fraction,0.05,KB03,Mapped bridge 552033331,bridge,0.08011818372596406,0.09306932337707671
+Katsura,10,all,fraction,0.05,KB04,Mapped bridge 552033335,bridge,0.12017727558894609,0.1396304916558449
+Katsura,10,all,fraction,0.05,KB05,Mapped bridge 552033337,bridge,0.14020682152043712,0.12797185348817605
+Katsura,10,all,fraction,0.05,KB06,Mapped bridge 552033339,bridge,0.10014772965745508,0.128499510132431
+Katsura,10,all,fraction,0.05,KB07,Mapped bridge 552033345,bridge,0.0,0.12025979334553927
+Katsura,10,all,fraction,0.05,KB08,Mapped bridge 552033346,bridge,0.10014772965745508,0.15063954545317987
+Katsura,10,all,fraction,0.05,KB09,Mapped bridge 552033350,bridge,0.12017727558894609,0.13806728047954864
+Katsura,10,all,fraction,0.05,KB10,Mapped bridge 552033355,bridge,0.14020682152043712,0.13645695093146326
+Katsura,10,all,fraction,0.1,K01,Sotokoshikake,structure,0.2403545511778922,0.3070599397606804
+Katsura,10,all,fraction,0.1,K02,Shokintei,structure,0.32047273490385625,0.30311547249220944
+Katsura,10,all,fraction,0.1,K03,Shokatei,structure,0.28041364304087424,0.28595298224977206
+Katsura,10,all,fraction,0.1,K04,Onrindo,structure,0.28041364304087424,0.27495358894805466
+Katsura,10,all,fraction,0.1,K05,Shoiken,structure,0.12017727558894609,0.16004972392376932
+Katsura,10,all,fraction,0.1,K06,Gepparo,structure,0.4198818162740359,0.369369617676121
+Katsura,10,all,fraction,0.1,KB01,Mapped bridge 552033322,bridge,0.14020682152043712,0.18584793472321737
+Katsura,10,all,fraction,0.1,KB02,Mapped bridge 552033327,bridge,0.2403545511778922,0.2651494851252646
+Katsura,10,all,fraction,0.1,KB03,Mapped bridge 552033331,bridge,0.20029545931491016,0.2249428072927042
+Katsura,10,all,fraction,0.1,KB04,Mapped bridge 552033335,bridge,0.2603840971093832,0.30492831125851777
+Katsura,10,all,fraction,0.1,KB05,Mapped bridge 552033337,bridge,0.2603840971093832,0.30975038453517934
+Katsura,10,all,fraction,0.1,KB06,Mapped bridge 552033339,bridge,0.2603840971093832,0.2876364372898218
+Katsura,10,all,fraction,0.1,KB07,Mapped bridge 552033345,bridge,0.2603840971093832,0.3344444744792165
+Katsura,10,all,fraction,0.1,KB08,Mapped bridge 552033346,bridge,0.28041364304087424,0.3564051350006392
+Katsura,10,all,fraction,0.1,KB09,Mapped bridge 552033350,bridge,0.3405022808353473,0.32778996617747164
+Katsura,10,all,fraction,0.1,KB10,Mapped bridge 552033355,bridge,0.2403545511778922,0.27920693546861775
+Katsura,10,structures,metres,25.0,K01,Sotokoshikake,structure,0.14020682152043712,0.13888010596764316
+Katsura,10,structures,metres,25.0,K02,Shokintei,structure,0.08011818372596406,0.12696667031369524
+Katsura,10,structures,metres,25.0,K03,Shokatei,structure,0.12017727558894609,0.123569326611289
+Katsura,10,structures,metres,25.0,K04,Onrindo,structure,0.12017727558894609,0.12444769770319912
+Katsura,10,structures,metres,25.0,K05,Shoiken,structure,0.0,0.04646078542772174
+Katsura,10,structures,metres,25.0,K06,Gepparo,structure,0.10014772965745508,0.17139564647973476
+Katsura,10,structures,metres,50.0,K01,Sotokoshikake,structure,0.2403545511778922,0.30750189423954355
+Katsura,10,structures,metres,50.0,K02,Shokintei,structure,0.32047273490385625,0.3035740591568419
+Katsura,10,structures,metres,50.0,K03,Shokatei,structure,0.28041364304087424,0.28638548732591806
+Katsura,10,structures,metres,50.0,K04,Onrindo,structure,0.28041364304087424,0.2753645486559967
+Katsura,10,structures,metres,50.0,K05,Shoiken,structure,0.12017727558894609,0.16040486846659402
+Katsura,10,structures,metres,50.0,K06,Gepparo,structure,0.4198818162740359,0.3698493080736126
+Katsura,10,structures,metres,100.0,K01,Sotokoshikake,structure,0.8597931784795632,0.5265171973257821
+Katsura,10,structures,metres,100.0,K02,Shokintei,structure,0.8412409291226228,0.5281265468466307
+Katsura,10,structures,metres,100.0,K03,Shokatei,structure,0.6810045616706946,0.5048504730079157
+Katsura,10,structures,metres,100.0,K04,Onrindo,structure,0.5808568320132395,0.48881519042870514
+Katsura,10,structures,metres,100.0,K05,Shoiken,structure,0.36053182676683826,0.3687002346698188
+Katsura,10,structures,metres,100.0,K06,Gepparo,structure,1.0000000000000002,0.5907482112713949
+Katsura,10,structures,metres,200.0,K01,Sotokoshikake,structure,1.0000000000000002,0.7163222957258311
+Katsura,10,structures,metres,200.0,K02,Shokintei,structure,1.0000000000000002,0.7191379018173407
+Katsura,10,structures,metres,200.0,K03,Shokatei,structure,1.0000000000000002,0.7001009279204673
+Katsura,10,structures,metres,200.0,K04,Onrindo,structure,1.0000000000000002,0.6869703530839726
+Katsura,10,structures,metres,200.0,K05,Shoiken,structure,1.0000000000000002,0.5952218306642516
+Katsura,10,structures,metres,200.0,K06,Gepparo,structure,1.0000000000000002,0.7630844851714954
+Katsura,10,structures,fraction,0.025,K01,Sotokoshikake,structure,0.06008863779447304,0.05579374421614064
+Katsura,10,structures,fraction,0.025,K02,Shokintei,structure,0.04005909186298203,0.041676688985848774
+Katsura,10,structures,fraction,0.025,K03,Shokatei,structure,0.04005909186298203,0.044370733759786986
+Katsura,10,structures,fraction,0.025,K04,Onrindo,structure,0.06008863779447304,0.05042584528587559
+Katsura,10,structures,fraction,0.025,K05,Shoiken,structure,0.0,0.00843551887116761
+Katsura,10,structures,fraction,0.025,K06,Gepparo,structure,0.06008863779447304,0.06156727737190017
+Katsura,10,structures,fraction,0.05,K01,Sotokoshikake,structure,0.14020682152043712,0.1386186806940669
+Katsura,10,structures,fraction,0.05,K02,Shokintei,structure,0.08011818372596406,0.12669144530468635
+Katsura,10,structures,fraction,0.05,K03,Shokatei,structure,0.12017727558894609,0.12331919816835178
+Katsura,10,structures,fraction,0.05,K04,Onrindo,structure,0.12017727558894609,0.12422013509564464
+Katsura,10,structures,fraction,0.05,K05,Shoiken,structure,0.0,0.04631935422942612
+Katsura,10,structures,fraction,0.05,K06,Gepparo,structure,0.10014772965745508,0.17105881651415972
+Katsura,10,structures,fraction,0.1,K01,Sotokoshikake,structure,0.2403545511778922,0.3070599397606804
+Katsura,10,structures,fraction,0.1,K02,Shokintei,structure,0.32047273490385625,0.30311547249220944
+Katsura,10,structures,fraction,0.1,K03,Shokatei,structure,0.28041364304087424,0.28595298224977206
+Katsura,10,structures,fraction,0.1,K04,Onrindo,structure,0.28041364304087424,0.27495358894805466
+Katsura,10,structures,fraction,0.1,K05,Shoiken,structure,0.12017727558894609,0.16004972392376932
+Katsura,10,structures,fraction,0.1,K06,Gepparo,structure,0.4198818162740359,0.369369617676121
+Katsura,20,all,metres,25.0,K01,Sotokoshikake,structure,0.12017727558894609,0.13855725847012587
+Katsura,20,all,metres,25.0,K02,Shokintei,structure,0.08011818372596406,0.12656804778015562
+Katsura,20,all,metres,25.0,K03,Shokatei,structure,0.12017727558894609,0.12296815073370485
+Katsura,20,all,metres,25.0,K04,Onrindo,structure,0.16023636745192812,0.1264948413434391
+Katsura,20,all,metres,25.0,K05,Shoiken,structure,0.0,0.04616335336662433
+Katsura,20,all,metres,25.0,K06,Gepparo,structure,0.08011818372596406,0.16854536051744123
+Katsura,20,all,metres,25.0,KB01,Mapped bridge 552033322,bridge,0.0,0.052326097449076944
+Katsura,20,all,metres,25.0,KB02,Mapped bridge 552033327,bridge,0.12017727558894609,0.12102589234687319
+Katsura,20,all,metres,25.0,KB03,Mapped bridge 552033331,bridge,0.08011818372596406,0.09357806088849915
+Katsura,20,all,metres,25.0,KB04,Mapped bridge 552033335,bridge,0.12017727558894609,0.14267638538856314
+Katsura,20,all,metres,25.0,KB05,Mapped bridge 552033337,bridge,0.12017727558894609,0.1271324937010977
+Katsura,20,all,metres,25.0,KB06,Mapped bridge 552033339,bridge,0.08011818372596406,0.12641110478603698
+Katsura,20,all,metres,25.0,KB07,Mapped bridge 552033345,bridge,0.0,0.11999081756917575
+Katsura,20,all,metres,25.0,KB08,Mapped bridge 552033346,bridge,0.08011818372596406,0.14932093424990572
+Katsura,20,all,metres,25.0,KB09,Mapped bridge 552033350,bridge,0.12017727558894609,0.13896669111411752
+Katsura,20,all,metres,25.0,KB10,Mapped bridge 552033355,bridge,0.12017727558894609,0.13681403767429556
+Katsura,20,all,metres,50.0,K01,Sotokoshikake,structure,0.24035455117789217,0.30700406211137343
+Katsura,20,all,metres,50.0,K02,Shokintei,structure,0.32047273490385625,0.302697874916385
+Katsura,20,all,metres,50.0,K03,Shokatei,structure,0.28041364304087424,0.28592630520452367
+Katsura,20,all,metres,50.0,K04,Onrindo,structure,0.28041364304087424,0.27641893737288303
+Katsura,20,all,metres,50.0,K05,Shoiken,structure,0.12017727558894609,0.16009236018156553
+Katsura,20,all,metres,50.0,K06,Gepparo,structure,0.39985227034254495,0.36746116244240673
+Katsura,20,all,metres,50.0,KB01,Mapped bridge 552033322,bridge,0.16023636745192812,0.18673868488171072
+Katsura,20,all,metres,50.0,KB02,Mapped bridge 552033327,bridge,0.24035455117789217,0.2647322270732156
+Katsura,20,all,metres,50.0,KB03,Mapped bridge 552033331,bridge,0.20029545931491016,0.22531568970965374
+Katsura,20,all,metres,50.0,KB04,Mapped bridge 552033335,bridge,0.24035455117789217,0.3063016439129993
+Katsura,20,all,metres,50.0,KB05,Mapped bridge 552033337,bridge,0.28041364304087424,0.3088480608520238
+Katsura,20,all,metres,50.0,KB06,Mapped bridge 552033339,bridge,0.24035455117789217,0.28631533276068344
+Katsura,20,all,metres,50.0,KB07,Mapped bridge 552033345,bridge,0.28041364304087424,0.33392672876291185
+Katsura,20,all,metres,50.0,KB08,Mapped bridge 552033346,bridge,0.28041364304087424,0.3553346229753369
+Katsura,20,all,metres,50.0,KB09,Mapped bridge 552033350,bridge,0.32047273490385625,0.3283627644756587
+Katsura,20,all,metres,50.0,KB10,Mapped bridge 552033355,bridge,0.24035455117789217,0.27972360302933197
+Katsura,20,all,metres,100.0,K01,Sotokoshikake,structure,0.8798227244110539,0.5260606430222996
+Katsura,20,all,metres,100.0,K02,Shokintei,structure,0.8813000209856046,0.5272725201365239
+Katsura,20,all,metres,100.0,K03,Shokatei,structure,0.6810045616706946,0.5043275747793788
+Katsura,20,all,metres,100.0,K04,Onrindo,structure,0.6008863779447304,0.4890900956344414
+Katsura,20,all,metres,100.0,K05,Shoiken,structure,0.36053182676683826,0.36829686479953677
+Katsura,20,all,metres,100.0,K06,Gepparo,structure,0.9999999999999998,0.5890784583268617
+Katsura,20,all,metres,100.0,KB01,Mapped bridge 552033322,bridge,0.5200295459314911,0.4076769340400951
+Katsura,20,all,metres,100.0,KB02,Mapped bridge 552033327,bridge,0.6409454698077125,0.4760710131779704
+Katsura,20,all,metres,100.0,KB03,Mapped bridge 552033331,bridge,0.4807091023557844,0.43497336998041686
+Katsura,20,all,metres,100.0,KB04,Mapped bridge 552033335,bridge,0.8798227244110539,0.5246760673973843
+Katsura,20,all,metres,100.0,KB05,Mapped bridge 552033337,bridge,0.9198818162740359,0.5356183098627358
+Katsura,20,all,metres,100.0,KB06,Mapped bridge 552033339,bridge,0.8011818372596405,0.5054353472442876
+Katsura,20,all,metres,100.0,KB07,Mapped bridge 552033345,bridge,0.9999999999999998,0.5724343247416632
+Katsura,20,all,metres,100.0,KB08,Mapped bridge 552033346,bridge,0.9999999999999998,0.5849590930756458
+Katsura,20,all,metres,100.0,KB09,Mapped bridge 552033350,bridge,0.9606795564242933,0.5536746836900879
+Katsura,20,all,metres,100.0,KB10,Mapped bridge 552033355,bridge,0.6008863779447304,0.48864361172462323
+Katsura,20,all,metres,200.0,K01,Sotokoshikake,structure,0.9999999999999998,0.7160166545847917
+Katsura,20,all,metres,200.0,K02,Shokintei,structure,0.9999999999999998,0.7185419189912836
+Katsura,20,all,metres,200.0,K03,Shokatei,structure,0.9999999999999998,0.6996516385676617
+Katsura,20,all,metres,200.0,K04,Onrindo,structure,0.9999999999999998,0.6869215446685126
+Katsura,20,all,metres,200.0,K05,Shoiken,structure,0.9999999999999998,0.5948329558113777
+Katsura,20,all,metres,200.0,K06,Gepparo,structure,0.9999999999999998,0.7620783917799938
+Katsura,20,all,metres,200.0,KB01,Mapped bridge 552033322,bridge,0.9999999999999998,0.6290650355984252
+Katsura,20,all,metres,200.0,KB02,Mapped bridge 552033327,bridge,0.9999999999999998,0.6767742434884509
+Katsura,20,all,metres,200.0,KB03,Mapped bridge 552033331,bridge,0.9999999999999998,0.6454427031433917
+Katsura,20,all,metres,200.0,KB04,Mapped bridge 552033335,bridge,0.9999999999999998,0.7151360786830714
+Katsura,20,all,metres,200.0,KB05,Mapped bridge 552033337,bridge,0.9999999999999998,0.725310438320506
+Katsura,20,all,metres,200.0,KB06,Mapped bridge 552033339,bridge,0.9999999999999998,0.7012010796861208
+Katsura,20,all,metres,200.0,KB07,Mapped bridge 552033345,bridge,0.9999999999999998,0.754786715625262
+Katsura,20,all,metres,200.0,KB08,Mapped bridge 552033346,bridge,0.9999999999999998,0.7614721080177247
+Katsura,20,all,metres,200.0,KB09,Mapped bridge 552033350,bridge,0.9999999999999998,0.737754429812383
+Katsura,20,all,metres,200.0,KB10,Mapped bridge 552033355,bridge,0.9999999999999998,0.685745539304158
+Katsura,20,all,fraction,0.025,K01,Sotokoshikake,structure,0.04005909186298203,0.05553693073693223
+Katsura,20,all,fraction,0.025,K02,Shokintei,structure,0.04005909186298203,0.04202693243370487
+Katsura,20,all,fraction,0.025,K03,Shokatei,structure,0.04005909186298203,0.04333758584086393
+Katsura,20,all,fraction,0.025,K04,Onrindo,structure,0.04005909186298203,0.05343125371543046
+Katsura,20,all,fraction,0.025,K05,Shoiken,structure,0.0,0.008219083272296455
+Katsura,20,all,fraction,0.025,K06,Gepparo,structure,0.08011818372596406,0.058258984576770284
+Katsura,20,all,fraction,0.025,KB01,Mapped bridge 552033322,bridge,0.0,0.007509707562028365
+Katsura,20,all,fraction,0.025,KB02,Mapped bridge 552033327,bridge,0.04005909186298203,0.05393648445272649
+Katsura,20,all,fraction,0.025,KB03,Mapped bridge 552033331,bridge,0.04005909186298203,0.036626046351158285
+Katsura,20,all,fraction,0.025,KB04,Mapped bridge 552033335,bridge,0.08011818372596406,0.06826195910772305
+Katsura,20,all,fraction,0.025,KB05,Mapped bridge 552033337,bridge,0.0,0.03829867065491102
+Katsura,20,all,fraction,0.025,KB06,Mapped bridge 552033339,bridge,0.08011818372596406,0.05221958149479289
+Katsura,20,all,fraction,0.025,KB07,Mapped bridge 552033345,bridge,0.0,0.01878600141806827
+Katsura,20,all,fraction,0.025,KB08,Mapped bridge 552033346,bridge,0.04005909186298203,0.04414953466503944
+Katsura,20,all,fraction,0.025,KB09,Mapped bridge 552033350,bridge,0.0,0.03875242875704716
+Katsura,20,all,fraction,0.025,KB10,Mapped bridge 552033355,bridge,0.12017727558894609,0.06657123854922614
+Katsura,20,all,fraction,0.05,K01,Sotokoshikake,structure,0.12017727558894609,0.13829627747406537
+Katsura,20,all,fraction,0.05,K02,Shokintei,structure,0.08011818372596406,0.1262943059994523
+Katsura,20,all,fraction,0.05,K03,Shokatei,structure,0.12017727558894609,0.12271720587500487
+Katsura,20,all,fraction,0.05,K04,Onrindo,structure,0.16023636745192812,0.12626931649631695
+Katsura,20,all,fraction,0.05,K05,Shoiken,structure,0.0,0.046021912065401106
+Katsura,20,all,fraction,0.05,K06,Gepparo,structure,0.08011818372596406,0.1682078303054486
+Katsura,20,all,fraction,0.05,KB01,Mapped bridge 552033322,bridge,0.0,0.05215286351110686
+Katsura,20,all,fraction,0.05,KB02,Mapped bridge 552033327,bridge,0.12017727558894609,0.12081616066319276
+Katsura,20,all,fraction,0.05,KB03,Mapped bridge 552033331,bridge,0.08011818372596406,0.09339449562189069
+Katsura,20,all,fraction,0.05,KB04,Mapped bridge 552033335,bridge,0.12017727558894609,0.14243117645037362
+Katsura,20,all,fraction,0.05,KB05,Mapped bridge 552033337,bridge,0.12017727558894609,0.12684710133807622
+Katsura,20,all,fraction,0.05,KB06,Mapped bridge 552033339,bridge,0.08011818372596406,0.12617243525409466
+Katsura,20,all,fraction,0.05,KB07,Mapped bridge 552033345,bridge,0.0,0.11964093804469875
+Katsura,20,all,fraction,0.05,KB08,Mapped bridge 552033346,bridge,0.08011818372596406,0.14897934133971458
+Katsura,20,all,fraction,0.05,KB09,Mapped bridge 552033350,bridge,0.12017727558894609,0.13865636001321913
+Katsura,20,all,fraction,0.05,KB10,Mapped bridge 552033355,bridge,0.12017727558894609,0.1366029275284141
+Katsura,20,all,fraction,0.1,K01,Sotokoshikake,structure,0.24035455117789217,0.3065622678380201
+Katsura,20,all,fraction,0.1,K02,Shokintei,structure,0.32047273490385625,0.3022397400536627
+Katsura,20,all,fraction,0.1,K03,Shokatei,structure,0.28041364304087424,0.2854939141535574
+Katsura,20,all,fraction,0.1,K04,Onrindo,structure,0.28041364304087424,0.27601004210583413
+Katsura,20,all,fraction,0.1,K05,Shoiken,structure,0.12017727558894609,0.15973737341264277
+Katsura,20,all,fraction,0.1,K06,Gepparo,structure,0.39985227034254495,0.36698013016812403
+Katsura,20,all,fraction,0.1,KB01,Mapped bridge 552033322,bridge,0.16023636745192812,0.18633868305911
+Katsura,20,all,fraction,0.1,KB02,Mapped bridge 552033327,bridge,0.24035455117789217,0.2643321737476778
+Katsura,20,all,fraction,0.1,KB03,Mapped bridge 552033331,bridge,0.20029545931491016,0.2249344167437283
+Katsura,20,all,fraction,0.1,KB04,Mapped bridge 552033335,bridge,0.24035455117789217,0.3058646558781821
+Katsura,20,all,fraction,0.1,KB05,Mapped bridge 552033337,bridge,0.28041364304087424,0.3083801565874592
+Katsura,20,all,fraction,0.1,KB06,Mapped bridge 552033339,bridge,0.24035455117789217,0.2858836624074072
+Katsura,20,all,fraction,0.1,KB07,Mapped bridge 552033345,bridge,0.28041364304087424,0.3334045438910846
+Katsura,20,all,fraction,0.1,KB08,Mapped bridge 552033346,bridge,0.28041364304087424,0.35483322086884395
+Katsura,20,all,fraction,0.1,KB09,Mapped bridge 552033350,bridge,0.32047273490385625,0.3278889396085831
+Katsura,20,all,fraction,0.1,KB10,Mapped bridge 552033355,bridge,0.24035455117789217,0.2793271934398599
+Katsura,20,structures,metres,25.0,K01,Sotokoshikake,structure,0.12017727558894609,0.13855725847012587
+Katsura,20,structures,metres,25.0,K02,Shokintei,structure,0.08011818372596406,0.12656804778015562
+Katsura,20,structures,metres,25.0,K03,Shokatei,structure,0.12017727558894609,0.12296815073370485
+Katsura,20,structures,metres,25.0,K04,Onrindo,structure,0.16023636745192812,0.1264948413434391
+Katsura,20,structures,metres,25.0,K05,Shoiken,structure,0.0,0.04616335336662433
+Katsura,20,structures,metres,25.0,K06,Gepparo,structure,0.08011818372596406,0.16854536051744123
+Katsura,20,structures,metres,50.0,K01,Sotokoshikake,structure,0.24035455117789217,0.30700406211137343
+Katsura,20,structures,metres,50.0,K02,Shokintei,structure,0.32047273490385625,0.302697874916385
+Katsura,20,structures,metres,50.0,K03,Shokatei,structure,0.28041364304087424,0.28592630520452367
+Katsura,20,structures,metres,50.0,K04,Onrindo,structure,0.28041364304087424,0.27641893737288303
+Katsura,20,structures,metres,50.0,K05,Shoiken,structure,0.12017727558894609,0.16009236018156553
+Katsura,20,structures,metres,50.0,K06,Gepparo,structure,0.39985227034254495,0.36746116244240673
+Katsura,20,structures,metres,100.0,K01,Sotokoshikake,structure,0.8798227244110539,0.5260606430222996
+Katsura,20,structures,metres,100.0,K02,Shokintei,structure,0.8813000209856046,0.5272725201365239
+Katsura,20,structures,metres,100.0,K03,Shokatei,structure,0.6810045616706946,0.5043275747793788
+Katsura,20,structures,metres,100.0,K04,Onrindo,structure,0.6008863779447304,0.4890900956344414
+Katsura,20,structures,metres,100.0,K05,Shoiken,structure,0.36053182676683826,0.36829686479953677
+Katsura,20,structures,metres,100.0,K06,Gepparo,structure,0.9999999999999998,0.5890784583268617
+Katsura,20,structures,metres,200.0,K01,Sotokoshikake,structure,0.9999999999999998,0.7160166545847917
+Katsura,20,structures,metres,200.0,K02,Shokintei,structure,0.9999999999999998,0.7185419189912836
+Katsura,20,structures,metres,200.0,K03,Shokatei,structure,0.9999999999999998,0.6996516385676617
+Katsura,20,structures,metres,200.0,K04,Onrindo,structure,0.9999999999999998,0.6869215446685126
+Katsura,20,structures,metres,200.0,K05,Shoiken,structure,0.9999999999999998,0.5948329558113777
+Katsura,20,structures,metres,200.0,K06,Gepparo,structure,0.9999999999999998,0.7620783917799938
+Katsura,20,structures,fraction,0.025,K01,Sotokoshikake,structure,0.04005909186298203,0.05553693073693223
+Katsura,20,structures,fraction,0.025,K02,Shokintei,structure,0.04005909186298203,0.04202693243370487
+Katsura,20,structures,fraction,0.025,K03,Shokatei,structure,0.04005909186298203,0.04333758584086393
+Katsura,20,structures,fraction,0.025,K04,Onrindo,structure,0.04005909186298203,0.05343125371543046
+Katsura,20,structures,fraction,0.025,K05,Shoiken,structure,0.0,0.008219083272296455
+Katsura,20,structures,fraction,0.025,K06,Gepparo,structure,0.08011818372596406,0.058258984576770284
+Katsura,20,structures,fraction,0.05,K01,Sotokoshikake,structure,0.12017727558894609,0.13829627747406537
+Katsura,20,structures,fraction,0.05,K02,Shokintei,structure,0.08011818372596406,0.1262943059994523
+Katsura,20,structures,fraction,0.05,K03,Shokatei,structure,0.12017727558894609,0.12271720587500487
+Katsura,20,structures,fraction,0.05,K04,Onrindo,structure,0.16023636745192812,0.12626931649631695
+Katsura,20,structures,fraction,0.05,K05,Shoiken,structure,0.0,0.046021912065401106
+Katsura,20,structures,fraction,0.05,K06,Gepparo,structure,0.08011818372596406,0.1682078303054486
+Katsura,20,structures,fraction,0.1,K01,Sotokoshikake,structure,0.24035455117789217,0.3065622678380201
+Katsura,20,structures,fraction,0.1,K02,Shokintei,structure,0.32047273490385625,0.3022397400536627
+Katsura,20,structures,fraction,0.1,K03,Shokatei,structure,0.28041364304087424,0.2854939141535574
+Katsura,20,structures,fraction,0.1,K04,Onrindo,structure,0.28041364304087424,0.27601004210583413
+Katsura,20,structures,fraction,0.1,K05,Shoiken,structure,0.12017727558894609,0.15973737341264277
+Katsura,20,structures,fraction,0.1,K06,Gepparo,structure,0.39985227034254495,0.36698013016812403
+Katsura,40,all,metres,25.0,K01,Sotokoshikake,structure,0.08011818372596406,0.1394322364480658
+Katsura,40,all,metres,25.0,K02,Shokintei,structure,0.08011818372596406,0.1353562382840227
+Katsura,40,all,metres,25.0,K03,Shokatei,structure,0.16023636745192812,0.12137736380115724
+Katsura,40,all,metres,25.0,K04,Onrindo,structure,0.16023636745192812,0.14016843941727325
+Katsura,40,all,metres,25.0,K05,Shoiken,structure,0.0,0.04619771764161847
+Katsura,40,all,metres,25.0,K06,Gepparo,structure,0.08011818372596406,0.16789773283723014
+Katsura,40,all,metres,25.0,KB01,Mapped bridge 552033322,bridge,0.0,0.050605930170859376
+Katsura,40,all,metres,25.0,KB02,Mapped bridge 552033327,bridge,0.08011818372596406,0.12596016132940796
+Katsura,40,all,metres,25.0,KB03,Mapped bridge 552033331,bridge,0.08011818372596406,0.10042062883656079
+Katsura,40,all,metres,25.0,KB04,Mapped bridge 552033335,bridge,0.16023636745192812,0.13401455269811471
+Katsura,40,all,metres,25.0,KB05,Mapped bridge 552033337,bridge,0.08011818372596406,0.13279985054454735
+Katsura,40,all,metres,25.0,KB06,Mapped bridge 552033339,bridge,0.08011818372596406,0.12535517330255802
+Katsura,40,all,metres,25.0,KB07,Mapped bridge 552033345,bridge,0.0,0.12120424057408369
+Katsura,40,all,metres,25.0,KB08,Mapped bridge 552033346,bridge,0.08011818372596406,0.14792494373722131
+Katsura,40,all,metres,25.0,KB09,Mapped bridge 552033350,bridge,0.08011818372596406,0.13746682144366595
+Katsura,40,all,metres,25.0,KB10,Mapped bridge 552033355,bridge,0.16023636745192812,0.14229893205573224
+Katsura,40,all,metres,50.0,K01,Sotokoshikake,structure,0.24035455117789217,0.3067166803177707
+Katsura,40,all,metres,50.0,K02,Shokintei,structure,0.32047273490385625,0.30872679467398584
+Katsura,40,all,metres,50.0,K03,Shokatei,structure,0.24035455117789217,0.2867296289503296
+Katsura,40,all,metres,50.0,K04,Onrindo,structure,0.32047273490385625,0.285491691075897
+Katsura,40,all,metres,50.0,K05,Shoiken,structure,0.16023636745192812,0.16072097572527153
+Katsura,40,all,metres,50.0,K06,Gepparo,structure,0.3798227244110539,0.3666577820837323
+Katsura,40,all,metres,50.0,KB01,Mapped bridge 552033322,bridge,0.16023636745192812,0.18496104139910075
+Katsura,40,all,metres,50.0,KB02,Mapped bridge 552033327,bridge,0.24035455117789217,0.26850142017344986
+Katsura,40,all,metres,50.0,KB03,Mapped bridge 552033331,bridge,0.24035455117789217,0.2299878597863343
+Katsura,40,all,metres,50.0,KB04,Mapped bridge 552033335,bridge,0.24035455117789217,0.3018070024682239
+Katsura,40,all,metres,50.0,KB05,Mapped bridge 552033337,bridge,0.24035455117789217,0.31295042820693264
+Katsura,40,all,metres,50.0,KB06,Mapped bridge 552033339,bridge,0.24035455117789217,0.28655291425855267
+Katsura,40,all,metres,50.0,KB07,Mapped bridge 552033345,bridge,0.32047273490385625,0.33556052138193804
+Katsura,40,all,metres,50.0,KB08,Mapped bridge 552033346,bridge,0.24035455117789217,0.3547811283229598
+Katsura,40,all,metres,50.0,KB09,Mapped bridge 552033350,bridge,0.32047273490385625,0.32834775844730407
+Katsura,40,all,metres,50.0,KB10,Mapped bridge 552033355,bridge,0.24035455117789217,0.2839033375338535
+Katsura,40,all,metres,100.0,K01,Sotokoshikake,structure,0.839763632548072,0.5255143193668991
+Katsura,40,all,metres,100.0,K02,Shokintei,structure,0.8813000209856048,0.5308699281889258
+Katsura,40,all,metres,100.0,K03,Shokatei,structure,0.7210636535336765,0.5057349443318494
+Katsura,40,all,metres,100.0,K04,Onrindo,structure,0.6409454698077125,0.4946281896807122
+Katsura,40,all,metres,100.0,K05,Shoiken,structure,0.32047273490385625,0.3691433925352483
+Katsura,40,all,metres,100.0,K06,Gepparo,structure,1.0000000000000002,0.5883704724614238
+Katsura,40,all,metres,100.0,KB01,Mapped bridge 552033322,bridge,0.5400590918629821,0.4062702219456621
+Katsura,40,all,metres,100.0,KB02,Mapped bridge 552033327,bridge,0.6409454698077125,0.4788468321417573
+Katsura,40,all,metres,100.0,KB03,Mapped bridge 552033331,bridge,0.5608272860817485,0.43814131656737443
+Katsura,40,all,metres,100.0,KB04,Mapped bridge 552033335,bridge,0.839763632548072,0.5222236274113103
+Katsura,40,all,metres,100.0,KB05,Mapped bridge 552033337,bridge,0.9198818162740361,0.5379480878532028
+Katsura,40,all,metres,100.0,KB06,Mapped bridge 552033339,bridge,0.8011818372596407,0.5058963177220379
+Katsura,40,all,metres,100.0,KB07,Mapped bridge 552033345,bridge,1.0000000000000002,0.5736897370593732
+Katsura,40,all,metres,100.0,KB08,Mapped bridge 552033346,bridge,1.0000000000000002,0.5847283262001204
+Katsura,40,all,metres,100.0,KB09,Mapped bridge 552033350,bridge,0.9406500104928024,0.5541794229867123
+Katsura,40,all,metres,100.0,KB10,Mapped bridge 552033355,bridge,0.6409454698077125,0.49144465003396476
+Katsura,40,all,metres,200.0,K01,Sotokoshikake,structure,1.0000000000000002,0.7155729467751176
+Katsura,40,all,metres,200.0,K02,Shokintei,structure,1.0000000000000002,0.7205168657938069
+Katsura,40,all,metres,200.0,K03,Shokatei,structure,1.0000000000000002,0.700733202947657
+Katsura,40,all,metres,200.0,K04,Onrindo,structure,1.0000000000000002,0.6900455070483745
+Katsura,40,all,metres,200.0,K05,Shoiken,structure,1.0000000000000002,0.5955186463671958
+Katsura,40,all,metres,200.0,K06,Gepparo,structure,1.0000000000000002,0.7616075683325192
+Katsura,40,all,metres,200.0,KB01,Mapped bridge 552033322,bridge,1.0000000000000002,0.6281333038187795
+Katsura,40,all,metres,200.0,KB02,Mapped bridge 552033327,bridge,1.0000000000000002,0.6785282699643425
+Katsura,40,all,metres,200.0,KB03,Mapped bridge 552033331,bridge,1.0000000000000002,0.6473917621596974
+Katsura,40,all,metres,200.0,KB04,Mapped bridge 552033335,bridge,1.0000000000000002,0.7138029101644664
+Katsura,40,all,metres,200.0,KB05,Mapped bridge 552033337,bridge,1.0000000000000002,0.7265214293634359
+Katsura,40,all,metres,200.0,KB06,Mapped bridge 552033339,bridge,1.0000000000000002,0.7015490085924034
+Katsura,40,all,metres,200.0,KB07,Mapped bridge 552033345,bridge,1.0000000000000002,0.7555429093356212
+Katsura,40,all,metres,200.0,KB08,Mapped bridge 552033346,bridge,1.0000000000000002,0.7613634177203025
+Katsura,40,all,metres,200.0,KB09,Mapped bridge 552033350,bridge,1.0000000000000002,0.7381962227455006
+Katsura,40,all,metres,200.0,KB10,Mapped bridge 552033355,bridge,1.0000000000000002,0.6874150435550725
+Katsura,40,all,fraction,0.025,K01,Sotokoshikake,structure,0.08011818372596406,0.0590224519541296
+Katsura,40,all,fraction,0.025,K02,Shokintei,structure,0.08011818372596406,0.052344210575829865
+Katsura,40,all,fraction,0.025,K03,Shokatei,structure,0.0,0.03892088432034153
+Katsura,40,all,fraction,0.025,K04,Onrindo,structure,0.08011818372596406,0.0711864201590169
+Katsura,40,all,fraction,0.025,K05,Shoiken,structure,0.0,0.007878453624363539
+Katsura,40,all,fraction,0.025,K06,Gepparo,structure,0.08011818372596406,0.057112156328242784
+Katsura,40,all,fraction,0.025,KB01,Mapped bridge 552033322,bridge,0.0,0.006625556784341839
+Katsura,40,all,fraction,0.025,KB02,Mapped bridge 552033327,bridge,0.08011818372596406,0.06142563593865138
+Katsura,40,all,fraction,0.025,KB03,Mapped bridge 552033331,bridge,0.08011818372596406,0.04602426262356251
+Katsura,40,all,fraction,0.025,KB04,Mapped bridge 552033335,bridge,0.08011818372596406,0.051699664581456285
+Katsura,40,all,fraction,0.025,KB05,Mapped bridge 552033337,bridge,0.0,0.043089677344385124
+Katsura,40,all,fraction,0.025,KB06,Mapped bridge 552033339,bridge,0.08011818372596406,0.048662806655725074
+Katsura,40,all,fraction,0.025,KB07,Mapped bridge 552033345,bridge,0.0,0.0190541710756283
+Katsura,40,all,fraction,0.025,KB08,Mapped bridge 552033346,bridge,0.0,0.0414070810939277
+Katsura,40,all,fraction,0.025,KB09,Mapped bridge 552033350,bridge,0.0,0.03641147895207086
+Katsura,40,all,fraction,0.025,KB10,Mapped bridge 552033355,bridge,0.16023636745192812,0.07192880739291438
+Katsura,40,all,fraction,0.05,K01,Sotokoshikake,structure,0.08011818372596406,0.13917520314468781
+Katsura,40,all,fraction,0.05,K02,Shokintei,structure,0.08011818372596406,0.135087831394197
+Katsura,40,all,fraction,0.05,K03,Shokatei,structure,0.16023636745192812,0.12111983681750413
+Katsura,40,all,fraction,0.05,K04,Onrindo,structure,0.16023636745192812,0.13995341977272435
+Katsura,40,all,fraction,0.05,K05,Shoiken,structure,0.0,0.04605497132804835
+Katsura,40,all,fraction,0.05,K06,Gepparo,structure,0.08011818372596406,0.1675603769426762
+Katsura,40,all,fraction,0.05,KB01,Mapped bridge 552033322,bridge,0.0,0.0504335973995254
+Katsura,40,all,fraction,0.05,KB02,Mapped bridge 552033327,bridge,0.08011818372596406,0.12575409090851497
+Katsura,40,all,fraction,0.05,KB03,Mapped bridge 552033331,bridge,0.08011818372596406,0.1002428610425242
+Katsura,40,all,fraction,0.05,KB04,Mapped bridge 552033335,bridge,0.16023636745192812,0.13375677469715633
+Katsura,40,all,fraction,0.05,KB05,Mapped bridge 552033337,bridge,0.08011818372596406,0.132515912831132
+Katsura,40,all,fraction,0.05,KB06,Mapped bridge 552033339,bridge,0.08011818372596406,0.12511210087296828
+Katsura,40,all,fraction,0.05,KB07,Mapped bridge 552033345,bridge,0.0,0.12085240067605119
+Katsura,40,all,fraction,0.05,KB08,Mapped bridge 552033346,bridge,0.08011818372596406,0.14758078304918226
+Katsura,40,all,fraction,0.05,KB09,Mapped bridge 552033350,bridge,0.08011818372596406,0.1371529815334545
+Katsura,40,all,fraction,0.05,KB10,Mapped bridge 552033355,bridge,0.16023636745192812,0.1420900315318696
+Katsura,40,all,fraction,0.1,K01,Sotokoshikake,structure,0.24035455117789217,0.3062761642330352
+Katsura,40,all,fraction,0.1,K02,Shokintei,structure,0.32047273490385625,0.3082745309622601
+Katsura,40,all,fraction,0.1,K03,Shokatei,structure,0.24035455117789217,0.2862941165349323
+Katsura,40,all,fraction,0.1,K04,Onrindo,structure,0.32047273490385625,0.2850915303754298
+Katsura,40,all,fraction,0.1,K05,Shoiken,structure,0.16023636745192812,0.16036500042765583
+Katsura,40,all,fraction,0.1,K06,Gepparo,structure,0.3798227244110539,0.3661768801555143
+Katsura,40,all,fraction,0.1,KB01,Mapped bridge 552033322,bridge,0.16023636745192812,0.18456056485285927
+Katsura,40,all,fraction,0.1,KB02,Mapped bridge 552033327,bridge,0.24035455117789217,0.2681033244356944
+Katsura,40,all,fraction,0.1,KB03,Mapped bridge 552033331,bridge,0.24035455117789217,0.2296102129155818
+Katsura,40,all,fraction,0.1,KB04,Mapped bridge 552033335,bridge,0.24035455117789217,0.3013640381766918
+Katsura,40,all,fraction,0.1,KB05,Mapped bridge 552033337,bridge,0.24035455117789217,0.31248672078180195
+Katsura,40,all,fraction,0.1,KB06,Mapped bridge 552033339,bridge,0.24035455117789217,0.2861199448504793
+Katsura,40,all,fraction,0.1,KB07,Mapped bridge 552033345,bridge,0.32047273490385625,0.3350385348076013
+Katsura,40,all,fraction,0.1,KB08,Mapped bridge 552033346,bridge,0.24035455117789217,0.35427862477191757
+Katsura,40,all,fraction,0.1,KB09,Mapped bridge 552033350,bridge,0.32047273490385625,0.32787172872281756
+Katsura,40,all,fraction,0.1,KB10,Mapped bridge 552033355,bridge,0.24035455117789217,0.28350992908936823
+Katsura,40,structures,metres,25.0,K01,Sotokoshikake,structure,0.08011818372596406,0.1394322364480658
+Katsura,40,structures,metres,25.0,K02,Shokintei,structure,0.08011818372596406,0.1353562382840227
+Katsura,40,structures,metres,25.0,K03,Shokatei,structure,0.16023636745192812,0.12137736380115724
+Katsura,40,structures,metres,25.0,K04,Onrindo,structure,0.16023636745192812,0.14016843941727325
+Katsura,40,structures,metres,25.0,K05,Shoiken,structure,0.0,0.04619771764161847
+Katsura,40,structures,metres,25.0,K06,Gepparo,structure,0.08011818372596406,0.16789773283723014
+Katsura,40,structures,metres,50.0,K01,Sotokoshikake,structure,0.24035455117789217,0.3067166803177707
+Katsura,40,structures,metres,50.0,K02,Shokintei,structure,0.32047273490385625,0.30872679467398584
+Katsura,40,structures,metres,50.0,K03,Shokatei,structure,0.24035455117789217,0.2867296289503296
+Katsura,40,structures,metres,50.0,K04,Onrindo,structure,0.32047273490385625,0.285491691075897
+Katsura,40,structures,metres,50.0,K05,Shoiken,structure,0.16023636745192812,0.16072097572527153
+Katsura,40,structures,metres,50.0,K06,Gepparo,structure,0.3798227244110539,0.3666577820837323
+Katsura,40,structures,metres,100.0,K01,Sotokoshikake,structure,0.839763632548072,0.5255143193668991
+Katsura,40,structures,metres,100.0,K02,Shokintei,structure,0.8813000209856048,0.5308699281889258
+Katsura,40,structures,metres,100.0,K03,Shokatei,structure,0.7210636535336765,0.5057349443318494
+Katsura,40,structures,metres,100.0,K04,Onrindo,structure,0.6409454698077125,0.4946281896807122
+Katsura,40,structures,metres,100.0,K05,Shoiken,structure,0.32047273490385625,0.3691433925352483
+Katsura,40,structures,metres,100.0,K06,Gepparo,structure,1.0000000000000002,0.5883704724614238
+Katsura,40,structures,metres,200.0,K01,Sotokoshikake,structure,1.0000000000000002,0.7155729467751176
+Katsura,40,structures,metres,200.0,K02,Shokintei,structure,1.0000000000000002,0.7205168657938069
+Katsura,40,structures,metres,200.0,K03,Shokatei,structure,1.0000000000000002,0.700733202947657
+Katsura,40,structures,metres,200.0,K04,Onrindo,structure,1.0000000000000002,0.6900455070483745
+Katsura,40,structures,metres,200.0,K05,Shoiken,structure,1.0000000000000002,0.5955186463671958
+Katsura,40,structures,metres,200.0,K06,Gepparo,structure,1.0000000000000002,0.7616075683325192
+Katsura,40,structures,fraction,0.025,K01,Sotokoshikake,structure,0.08011818372596406,0.0590224519541296
+Katsura,40,structures,fraction,0.025,K02,Shokintei,structure,0.08011818372596406,0.052344210575829865
+Katsura,40,structures,fraction,0.025,K03,Shokatei,structure,0.0,0.03892088432034153
+Katsura,40,structures,fraction,0.025,K04,Onrindo,structure,0.08011818372596406,0.0711864201590169
+Katsura,40,structures,fraction,0.025,K05,Shoiken,structure,0.0,0.007878453624363539
+Katsura,40,structures,fraction,0.025,K06,Gepparo,structure,0.08011818372596406,0.057112156328242784
+Katsura,40,structures,fraction,0.05,K01,Sotokoshikake,structure,0.08011818372596406,0.13917520314468781
+Katsura,40,structures,fraction,0.05,K02,Shokintei,structure,0.08011818372596406,0.135087831394197
+Katsura,40,structures,fraction,0.05,K03,Shokatei,structure,0.16023636745192812,0.12111983681750413
+Katsura,40,structures,fraction,0.05,K04,Onrindo,structure,0.16023636745192812,0.13995341977272435
+Katsura,40,structures,fraction,0.05,K05,Shoiken,structure,0.0,0.04605497132804835
+Katsura,40,structures,fraction,0.05,K06,Gepparo,structure,0.08011818372596406,0.1675603769426762
+Katsura,40,structures,fraction,0.1,K01,Sotokoshikake,structure,0.24035455117789217,0.3062761642330352
+Katsura,40,structures,fraction,0.1,K02,Shokintei,structure,0.32047273490385625,0.3082745309622601
+Katsura,40,structures,fraction,0.1,K03,Shokatei,structure,0.24035455117789217,0.2862941165349323
+Katsura,40,structures,fraction,0.1,K04,Onrindo,structure,0.32047273490385625,0.2850915303754298
+Katsura,40,structures,fraction,0.1,K05,Shoiken,structure,0.16023636745192812,0.16036500042765583
+Katsura,40,structures,fraction,0.1,K06,Gepparo,structure,0.3798227244110539,0.3661768801555143
+Stourhead,10,all,metres,25.0,F01,Temple of Flora,structure,0.03162033055557992,0.02556260560781668
+Stourhead,10,all,metres,25.0,F02,Boat House,structure,0.019367593388888403,0.02043093164218413
+Stourhead,10,all,metres,25.0,F03,The Grotto,structure,0.029051390083332605,0.02764147991476717
+Stourhead,10,all,metres,25.0,F04,Gothic Cottage,structure,0.024209491736110506,0.023928047598215856
+Stourhead,10,all,metres,25.0,F05,Pantheon,structure,0.024209491736110506,0.027384709508089126
+Stourhead,10,all,metres,25.0,F06,Iron Bridge,bridge,0.033893288430554704,0.03113123085860425
+Stourhead,10,all,metres,25.0,F07,Temple of Apollo,structure,0.024209491736110506,0.02354135031192748
+Stourhead,10,all,metres,25.0,F08,Palladian Bridge,bridge,0.0,0.016130827003994597
+Stourhead,10,all,metres,50.0,F01,Temple of Flora,structure,0.05582982229169042,0.06265987227719817
+Stourhead,10,all,metres,50.0,F02,Boat House,structure,0.04357708512499891,0.05212360086532174
+Stourhead,10,all,metres,50.0,F03,The Grotto,structure,0.058102780166665216,0.058258084639417784
+Stourhead,10,all,metres,50.0,F04,Gothic Cottage,structure,0.053260881819443114,0.05954564112233393
+Stourhead,10,all,metres,50.0,F05,Pantheon,structure,0.06294467851388733,0.06403472366085491
+Stourhead,10,all,metres,50.0,F06,Iron Bridge,bridge,0.06294467851388733,0.061123125237488245
+Stourhead,10,all,metres,50.0,F07,Temple of Apollo,structure,0.04841898347222101,0.06072651860993335
+Stourhead,10,all,metres,50.0,F08,Palladian Bridge,bridge,0.04357708512499891,0.060099507439146424
+Stourhead,10,all,metres,100.0,F01,Temple of Flora,structure,0.11393260245835565,0.15382073824445222
+Stourhead,10,all,metres,100.0,F02,Boat House,structure,0.09940690741668934,0.14838148596590017
+Stourhead,10,all,metres,100.0,F03,The Grotto,structure,0.10652176363888624,0.1472433874272792
+Stourhead,10,all,metres,100.0,F04,Gothic Cottage,structure,0.11136366198610834,0.14860107367912478
+Stourhead,10,all,metres,100.0,F05,Pantheon,structure,0.14525695041666303,0.1373590343003773
+Stourhead,10,all,metres,100.0,F06,Iron Bridge,bridge,0.11136366198610834,0.12758198842126758
+Stourhead,10,all,metres,100.0,F07,Temple of Apollo,structure,0.13073125537499675,0.1475415093149699
+Stourhead,10,all,metres,100.0,F08,Palladian Bridge,bridge,0.18171917931946502,0.15503359177966766
+Stourhead,10,all,metres,200.0,F01,Temple of Flora,structure,0.3027666380000174,0.3308466270021195
+Stourhead,10,all,metres,200.0,F02,Boat House,structure,0.2930828413055732,0.3421050908073152
+Stourhead,10,all,metres,200.0,F03,The Grotto,structure,0.2663044090972154,0.3339290896772424
+Stourhead,10,all,metres,200.0,F04,Gothic Cottage,structure,0.3050395958749922,0.32570538707986496
+Stourhead,10,all,metres,200.0,F05,Pantheon,structure,0.25177871405554914,0.28762189745929034
+Stourhead,10,all,metres,200.0,F06,Iron Bridge,bridge,0.23725301901388285,0.27104987513688084
+Stourhead,10,all,metres,200.0,F07,Temple of Apollo,structure,0.34150182477779417,0.30771901753738085
+Stourhead,10,all,metres,200.0,F08,Palladian Bridge,bridge,0.3027666380000174,0.3254694416018619
+Stourhead,10,all,fraction,0.025,F01,Temple of Flora,structure,0.05582982229169042,0.0653361641502618
+Stourhead,10,all,fraction,0.025,F02,Boat House,structure,0.04357708512499891,0.054654812815664686
+Stourhead,10,all,fraction,0.025,F03,The Grotto,structure,0.058102780166665216,0.060596225051315344
+Stourhead,10,all,fraction,0.025,F04,Gothic Cottage,structure,0.053260881819443114,0.06213691751488075
+Stourhead,10,all,fraction,0.025,F05,Pantheon,structure,0.06294467851388733,0.06636836633842928
+Stourhead,10,all,fraction,0.025,F06,Iron Bridge,bridge,0.06294467851388733,0.06312391609930178
+Stourhead,10,all,fraction,0.025,F07,Temple of Apollo,structure,0.04841898347222101,0.06341546120658306
+Stourhead,10,all,fraction,0.025,F08,Palladian Bridge,bridge,0.04357708512499891,0.0631479887505777
+Stourhead,10,all,fraction,0.05,F01,Temple of Flora,structure,0.13814209419446616,0.16010693022699415
+Stourhead,10,all,fraction,0.05,F02,Boat House,structure,0.10424880576391145,0.15534042787493663
+Stourhead,10,all,fraction,0.05,F03,The Grotto,structure,0.11136366198610834,0.15378101311735687
+Stourhead,10,all,fraction,0.05,F04,Gothic Cottage,structure,0.11136366198610834,0.1548115614870002
+Stourhead,10,all,fraction,0.05,F05,Pantheon,structure,0.14525695041666303,0.1423527131103854
+Stourhead,10,all,fraction,0.05,F06,Iron Bridge,bridge,0.12104745868055256,0.1322531237131817
+Stourhead,10,all,fraction,0.05,F07,Temple of Apollo,structure,0.15494074711110722,0.15327301401748772
+Stourhead,10,all,fraction,0.05,F08,Palladian Bridge,bridge,0.1914029760139092,0.16119984858454994
+Stourhead,10,all,fraction,0.1,F01,Temple of Flora,structure,0.3076085363472395,0.3407152324079903
+Stourhead,10,all,fraction,0.1,F02,Boat House,structure,0.3221342313889058,0.3526380036369918
+Stourhead,10,all,fraction,0.1,F03,The Grotto,structure,0.2808301041388817,0.3442934243896665
+Stourhead,10,all,fraction,0.1,F04,Gothic Cottage,structure,0.3098814942222143,0.3356601644968066
+Stourhead,10,all,fraction,0.1,F05,Pantheon,structure,0.2614625107499933,0.2966143391781366
+Stourhead,10,all,fraction,0.1,F06,Iron Bridge,bridge,0.24693681570832704,0.27979192932493946
+Stourhead,10,all,fraction,0.1,F07,Temple of Apollo,structure,0.36571131651390465,0.31677784677096643
+Stourhead,10,all,fraction,0.1,F08,Palladian Bridge,bridge,0.3269761297361279,0.33496295566287904
+Stourhead,10,structures,metres,25.0,F01,Temple of Flora,structure,0.03162033055557992,0.02556260560781668
+Stourhead,10,structures,metres,25.0,F02,Boat House,structure,0.019367593388888403,0.02043093164218413
+Stourhead,10,structures,metres,25.0,F03,The Grotto,structure,0.029051390083332605,0.02764147991476717
+Stourhead,10,structures,metres,25.0,F04,Gothic Cottage,structure,0.024209491736110506,0.023928047598215856
+Stourhead,10,structures,metres,25.0,F05,Pantheon,structure,0.024209491736110506,0.027384709508089126
+Stourhead,10,structures,metres,25.0,F07,Temple of Apollo,structure,0.024209491736110506,0.02354135031192748
+Stourhead,10,structures,metres,50.0,F01,Temple of Flora,structure,0.05582982229169042,0.06265987227719817
+Stourhead,10,structures,metres,50.0,F02,Boat House,structure,0.04357708512499891,0.05212360086532174
+Stourhead,10,structures,metres,50.0,F03,The Grotto,structure,0.058102780166665216,0.058258084639417784
+Stourhead,10,structures,metres,50.0,F04,Gothic Cottage,structure,0.053260881819443114,0.05954564112233393
+Stourhead,10,structures,metres,50.0,F05,Pantheon,structure,0.06294467851388733,0.06403472366085491
+Stourhead,10,structures,metres,50.0,F07,Temple of Apollo,structure,0.04841898347222101,0.06072651860993335
+Stourhead,10,structures,metres,100.0,F01,Temple of Flora,structure,0.11393260245835565,0.15382073824445222
+Stourhead,10,structures,metres,100.0,F02,Boat House,structure,0.09940690741668934,0.14838148596590017
+Stourhead,10,structures,metres,100.0,F03,The Grotto,structure,0.10652176363888624,0.1472433874272792
+Stourhead,10,structures,metres,100.0,F04,Gothic Cottage,structure,0.11136366198610834,0.14860107367912478
+Stourhead,10,structures,metres,100.0,F05,Pantheon,structure,0.14525695041666303,0.1373590343003773
+Stourhead,10,structures,metres,100.0,F07,Temple of Apollo,structure,0.13073125537499675,0.1475415093149699
+Stourhead,10,structures,metres,200.0,F01,Temple of Flora,structure,0.3027666380000174,0.3308466270021195
+Stourhead,10,structures,metres,200.0,F02,Boat House,structure,0.2930828413055732,0.3421050908073152
+Stourhead,10,structures,metres,200.0,F03,The Grotto,structure,0.2663044090972154,0.3339290896772424
+Stourhead,10,structures,metres,200.0,F04,Gothic Cottage,structure,0.3050395958749922,0.32570538707986496
+Stourhead,10,structures,metres,200.0,F05,Pantheon,structure,0.25177871405554914,0.28762189745929034
+Stourhead,10,structures,metres,200.0,F07,Temple of Apollo,structure,0.34150182477779417,0.30771901753738085
+Stourhead,10,structures,fraction,0.025,F01,Temple of Flora,structure,0.05582982229169042,0.0653361641502618
+Stourhead,10,structures,fraction,0.025,F02,Boat House,structure,0.04357708512499891,0.054654812815664686
+Stourhead,10,structures,fraction,0.025,F03,The Grotto,structure,0.058102780166665216,0.060596225051315344
+Stourhead,10,structures,fraction,0.025,F04,Gothic Cottage,structure,0.053260881819443114,0.06213691751488075
+Stourhead,10,structures,fraction,0.025,F05,Pantheon,structure,0.06294467851388733,0.06636836633842928
+Stourhead,10,structures,fraction,0.025,F07,Temple of Apollo,structure,0.04841898347222101,0.06341546120658306
+Stourhead,10,structures,fraction,0.05,F01,Temple of Flora,structure,0.13814209419446616,0.16010693022699415
+Stourhead,10,structures,fraction,0.05,F02,Boat House,structure,0.10424880576391145,0.15534042787493663
+Stourhead,10,structures,fraction,0.05,F03,The Grotto,structure,0.11136366198610834,0.15378101311735687
+Stourhead,10,structures,fraction,0.05,F04,Gothic Cottage,structure,0.11136366198610834,0.1548115614870002
+Stourhead,10,structures,fraction,0.05,F05,Pantheon,structure,0.14525695041666303,0.1423527131103854
+Stourhead,10,structures,fraction,0.05,F07,Temple of Apollo,structure,0.15494074711110722,0.15327301401748772
+Stourhead,10,structures,fraction,0.1,F01,Temple of Flora,structure,0.3076085363472395,0.3407152324079903
+Stourhead,10,structures,fraction,0.1,F02,Boat House,structure,0.3221342313889058,0.3526380036369918
+Stourhead,10,structures,fraction,0.1,F03,The Grotto,structure,0.2808301041388817,0.3442934243896665
+Stourhead,10,structures,fraction,0.1,F04,Gothic Cottage,structure,0.3098814942222143,0.3356601644968066
+Stourhead,10,structures,fraction,0.1,F05,Pantheon,structure,0.2614625107499933,0.2966143391781366
+Stourhead,10,structures,fraction,0.1,F07,Temple of Apollo,structure,0.36571131651390465,0.31677784677096643
+Stourhead,20,all,metres,25.0,F01,Temple of Flora,structure,0.03162033055557992,0.0256263779820926
+Stourhead,20,all,metres,25.0,F02,Boat House,structure,0.019367593388888403,0.020662578722187908
+Stourhead,20,all,metres,25.0,F03,The Grotto,structure,0.029051390083332605,0.026795433581692615
+Stourhead,20,all,metres,25.0,F04,Gothic Cottage,structure,0.019367593388888403,0.023993792840013916
+Stourhead,20,all,metres,25.0,F05,Pantheon,structure,0.029051390083332605,0.027321644154757428
+Stourhead,20,all,metres,25.0,F06,Iron Bridge,bridge,0.038735186777776806,0.03214400242960823
+Stourhead,20,all,metres,25.0,F07,Temple of Apollo,structure,0.029051390083332605,0.02363626589759706
+Stourhead,20,all,metres,25.0,F08,Palladian Bridge,bridge,0.0,0.01610014814148849
+Stourhead,20,all,metres,50.0,F01,Temple of Flora,structure,0.06067172063891252,0.0626801431173879
+Stourhead,20,all,metres,50.0,F02,Boat House,structure,0.04841898347222101,0.05224661271804723
+Stourhead,20,all,metres,50.0,F03,The Grotto,structure,0.05810278016666521,0.057813383598856925
+Stourhead,20,all,metres,50.0,F04,Gothic Cottage,structure,0.05810278016666521,0.059639718086041314
+Stourhead,20,all,metres,50.0,F05,Pantheon,structure,0.05810278016666521,0.06400505436385814
+Stourhead,20,all,metres,50.0,F06,Iron Bridge,bridge,0.05810278016666521,0.06164214054760864
+Stourhead,20,all,metres,50.0,F07,Temple of Apollo,structure,0.04841898347222101,0.06069433126035555
+Stourhead,20,all,metres,50.0,F08,Palladian Bridge,bridge,0.04841898347222101,0.0600754473905144
+Stourhead,20,all,metres,100.0,F01,Temple of Flora,structure,0.11877450080557773,0.15378558165217215
+Stourhead,20,all,metres,100.0,F02,Boat House,structure,0.09940690741668932,0.14840000294261085
+Stourhead,20,all,metres,100.0,F03,The Grotto,structure,0.10652176363888623,0.14700889502783146
+Stourhead,20,all,metres,100.0,F04,Gothic Cottage,structure,0.11620556033333043,0.14867909025731685
+Stourhead,20,all,metres,100.0,F05,Pantheon,structure,0.14525695041666303,0.13736347101305418
+Stourhead,20,all,metres,100.0,F06,Iron Bridge,bridge,0.11620556033333043,0.1278527095349652
+Stourhead,20,all,metres,100.0,F07,Temple of Apollo,structure,0.13557315372221884,0.14745298659757716
+Stourhead,20,all,metres,100.0,F08,Palladian Bridge,bridge,0.17687728097224298,0.15497945862242496
+Stourhead,20,all,metres,200.0,F01,Temple of Flora,structure,0.3027666380000176,0.33076542145782817
+Stourhead,20,all,metres,200.0,F02,Boat House,structure,0.2930828413055734,0.3420471814369761
+Stourhead,20,all,metres,200.0,F03,The Grotto,structure,0.2711463074444377,0.3337819988527567
+Stourhead,20,all,metres,200.0,F04,Gothic Cottage,structure,0.30019769752777026,0.3257384807252534
+Stourhead,20,all,metres,200.0,F05,Pantheon,structure,0.2517787140555493,0.28763537166368325
+Stourhead,20,all,metres,200.0,F06,Iron Bridge,bridge,0.2420949173611051,0.27119881593519835
+Stourhead,20,all,metres,200.0,F07,Temple of Apollo,structure,0.34150182477779434,0.3076404804997357
+Stourhead,20,all,metres,200.0,F08,Palladian Bridge,bridge,0.3027666380000176,0.32538705065868645
+Stourhead,20,all,fraction,0.025,F01,Temple of Flora,structure,0.06067172063891252,0.06535432668941733
+Stourhead,20,all,fraction,0.025,F02,Boat House,structure,0.04841898347222101,0.054773037409096184
+Stourhead,20,all,fraction,0.025,F03,The Grotto,structure,0.05810278016666521,0.0601651407071445
+Stourhead,20,all,fraction,0.025,F04,Gothic Cottage,structure,0.05810278016666521,0.062231428674619615
+Stourhead,20,all,fraction,0.025,F05,Pantheon,structure,0.05810278016666521,0.06634060443614992
+Stourhead,20,all,fraction,0.025,F06,Iron Bridge,bridge,0.05810278016666521,0.0636270004777088
+Stourhead,20,all,fraction,0.025,F07,Temple of Apollo,structure,0.04841898347222101,0.06337861294908143
+Stourhead,20,all,fraction,0.025,F08,Palladian Bridge,bridge,0.04841898347222101,0.06312345169569673
+Stourhead,20,all,fraction,0.05,F01,Temple of Flora,structure,0.13814209419446616,0.16006897049142393
+Stourhead,20,all,fraction,0.05,F02,Boat House,structure,0.10909070411113353,0.15535431680015063
+Stourhead,20,all,fraction,0.05,F03,The Grotto,structure,0.11620556033333043,0.15355255351624553
+Stourhead,20,all,fraction,0.05,F04,Gothic Cottage,structure,0.11620556033333043,0.1548877095640258
+Stourhead,20,all,fraction,0.05,F05,Pantheon,structure,0.14525695041666303,0.14235812343668394
+Stourhead,20,all,fraction,0.05,F06,Iron Bridge,bridge,0.11620556033333043,0.13251617637124607
+Stourhead,20,all,fraction,0.05,F07,Temple of Apollo,structure,0.15494074711110725,0.15318394514263306
+Stourhead,20,all,fraction,0.05,F08,Palladian Bridge,bridge,0.19624487436113136,0.16114384808535837
+Stourhead,20,all,fraction,0.1,F01,Temple of Flora,structure,0.3027666380000176,0.3406329626241803
+Stourhead,20,all,fraction,0.1,F02,Boat House,structure,0.32213423138890596,0.3525780650406119
+Stourhead,20,all,fraction,0.1,F03,The Grotto,structure,0.2808301041388819,0.3441489827815851
+Stourhead,20,all,fraction,0.1,F04,Gothic Cottage,structure,0.30988149422221445,0.33569138279366617
+Stourhead,20,all,fraction,0.1,F05,Pantheon,structure,0.2614625107499935,0.2966277863838638
+Stourhead,20,all,fraction,0.1,F06,Iron Bridge,bridge,0.2517787140555493,0.2799368989594302
+Stourhead,20,all,fraction,0.1,F07,Temple of Apollo,structure,0.3705532148611269,0.3167004155688261
+Stourhead,20,all,fraction,0.1,F08,Palladian Bridge,bridge,0.32213423138890596,0.33488012363482456
+Stourhead,20,structures,metres,25.0,F01,Temple of Flora,structure,0.03162033055557992,0.0256263779820926
+Stourhead,20,structures,metres,25.0,F02,Boat House,structure,0.019367593388888403,0.020662578722187908
+Stourhead,20,structures,metres,25.0,F03,The Grotto,structure,0.029051390083332605,0.026795433581692615
+Stourhead,20,structures,metres,25.0,F04,Gothic Cottage,structure,0.019367593388888403,0.023993792840013916
+Stourhead,20,structures,metres,25.0,F05,Pantheon,structure,0.029051390083332605,0.027321644154757428
+Stourhead,20,structures,metres,25.0,F07,Temple of Apollo,structure,0.029051390083332605,0.02363626589759706
+Stourhead,20,structures,metres,50.0,F01,Temple of Flora,structure,0.06067172063891252,0.0626801431173879
+Stourhead,20,structures,metres,50.0,F02,Boat House,structure,0.04841898347222101,0.05224661271804723
+Stourhead,20,structures,metres,50.0,F03,The Grotto,structure,0.05810278016666521,0.057813383598856925
+Stourhead,20,structures,metres,50.0,F04,Gothic Cottage,structure,0.05810278016666521,0.059639718086041314
+Stourhead,20,structures,metres,50.0,F05,Pantheon,structure,0.05810278016666521,0.06400505436385814
+Stourhead,20,structures,metres,50.0,F07,Temple of Apollo,structure,0.04841898347222101,0.06069433126035555
+Stourhead,20,structures,metres,100.0,F01,Temple of Flora,structure,0.11877450080557773,0.15378558165217215
+Stourhead,20,structures,metres,100.0,F02,Boat House,structure,0.09940690741668932,0.14840000294261085
+Stourhead,20,structures,metres,100.0,F03,The Grotto,structure,0.10652176363888623,0.14700889502783146
+Stourhead,20,structures,metres,100.0,F04,Gothic Cottage,structure,0.11620556033333043,0.14867909025731685
+Stourhead,20,structures,metres,100.0,F05,Pantheon,structure,0.14525695041666303,0.13736347101305418
+Stourhead,20,structures,metres,100.0,F07,Temple of Apollo,structure,0.13557315372221884,0.14745298659757716
+Stourhead,20,structures,metres,200.0,F01,Temple of Flora,structure,0.3027666380000176,0.33076542145782817
+Stourhead,20,structures,metres,200.0,F02,Boat House,structure,0.2930828413055734,0.3420471814369761
+Stourhead,20,structures,metres,200.0,F03,The Grotto,structure,0.2711463074444377,0.3337819988527567
+Stourhead,20,structures,metres,200.0,F04,Gothic Cottage,structure,0.30019769752777026,0.3257384807252534
+Stourhead,20,structures,metres,200.0,F05,Pantheon,structure,0.2517787140555493,0.28763537166368325
+Stourhead,20,structures,metres,200.0,F07,Temple of Apollo,structure,0.34150182477779434,0.3076404804997357
+Stourhead,20,structures,fraction,0.025,F01,Temple of Flora,structure,0.06067172063891252,0.06535432668941733
+Stourhead,20,structures,fraction,0.025,F02,Boat House,structure,0.04841898347222101,0.054773037409096184
+Stourhead,20,structures,fraction,0.025,F03,The Grotto,structure,0.05810278016666521,0.0601651407071445
+Stourhead,20,structures,fraction,0.025,F04,Gothic Cottage,structure,0.05810278016666521,0.062231428674619615
+Stourhead,20,structures,fraction,0.025,F05,Pantheon,structure,0.05810278016666521,0.06634060443614992
+Stourhead,20,structures,fraction,0.025,F07,Temple of Apollo,structure,0.04841898347222101,0.06337861294908143
+Stourhead,20,structures,fraction,0.05,F01,Temple of Flora,structure,0.13814209419446616,0.16006897049142393
+Stourhead,20,structures,fraction,0.05,F02,Boat House,structure,0.10909070411113353,0.15535431680015063
+Stourhead,20,structures,fraction,0.05,F03,The Grotto,structure,0.11620556033333043,0.15355255351624553
+Stourhead,20,structures,fraction,0.05,F04,Gothic Cottage,structure,0.11620556033333043,0.1548877095640258
+Stourhead,20,structures,fraction,0.05,F05,Pantheon,structure,0.14525695041666303,0.14235812343668394
+Stourhead,20,structures,fraction,0.05,F07,Temple of Apollo,structure,0.15494074711110725,0.15318394514263306
+Stourhead,20,structures,fraction,0.1,F01,Temple of Flora,structure,0.3027666380000176,0.3406329626241803
+Stourhead,20,structures,fraction,0.1,F02,Boat House,structure,0.32213423138890596,0.3525780650406119
+Stourhead,20,structures,fraction,0.1,F03,The Grotto,structure,0.2808301041388819,0.3441489827815851
+Stourhead,20,structures,fraction,0.1,F04,Gothic Cottage,structure,0.30988149422221445,0.33569138279366617
+Stourhead,20,structures,fraction,0.1,F05,Pantheon,structure,0.2614625107499935,0.2966277863838638
+Stourhead,20,structures,fraction,0.1,F07,Temple of Apollo,structure,0.3705532148611269,0.3167004155688261
+Stourhead,40,all,metres,25.0,F01,Temple of Flora,structure,0.03162033055557992,0.02617254880909369
+Stourhead,40,all,metres,25.0,F02,Boat House,structure,0.019367593388888403,0.019018757677881075
+Stourhead,40,all,metres,25.0,F03,The Grotto,structure,0.038735186777776806,0.02665488105131396
+Stourhead,40,all,metres,25.0,F04,Gothic Cottage,structure,0.019367593388888403,0.02312904998882779
+Stourhead,40,all,metres,25.0,F05,Pantheon,structure,0.038735186777776806,0.02664356797576854
+Stourhead,40,all,metres,25.0,F06,Iron Bridge,bridge,0.038735186777776806,0.027842935393449682
+Stourhead,40,all,metres,25.0,F07,Temple of Apollo,structure,0.019367593388888403,0.02497793559602885
+Stourhead,40,all,metres,25.0,F08,Palladian Bridge,bridge,0.0,0.01639446718421552
+Stourhead,40,all,metres,50.0,F01,Temple of Flora,structure,0.07035551733335672,0.06299900750708462
+Stourhead,40,all,metres,50.0,F02,Boat House,structure,0.038735186777776806,0.05129755579783907
+Stourhead,40,all,metres,50.0,F03,The Grotto,structure,0.05810278016666521,0.057763761753088075
+Stourhead,40,all,metres,50.0,F04,Gothic Cottage,structure,0.05810278016666521,0.05899106524048332
+Stourhead,40,all,metres,50.0,F05,Pantheon,structure,0.05810278016666521,0.06351931039559844
+Stourhead,40,all,metres,50.0,F06,Iron Bridge,bridge,0.05810278016666521,0.05913918819813084
+Stourhead,40,all,metres,50.0,F07,Temple of Apollo,structure,0.05810278016666521,0.061604783036764324
+Stourhead,40,all,metres,50.0,F08,Palladian Bridge,bridge,0.03517775866667836,0.06054670026313319
+Stourhead,40,all,metres,100.0,F01,Temple of Flora,structure,0.12845829750002194,0.15395606066076492
+Stourhead,40,all,metres,100.0,F02,Boat House,structure,0.08972311072224512,0.1478800790950266
+Stourhead,40,all,metres,100.0,F03,The Grotto,structure,0.11620556033333042,0.14696378755349165
+Stourhead,40,all,metres,100.0,F04,Gothic Cottage,structure,0.11620556033333042,0.14816982975589793
+Stourhead,40,all,metres,100.0,F05,Pantheon,structure,0.15494074711110722,0.13700228952084287
+Stourhead,40,all,metres,100.0,F06,Iron Bridge,bridge,0.11620556033333042,0.12644379722084148
+Stourhead,40,all,metres,100.0,F07,Temple of Apollo,structure,0.13557315372221881,0.14806351308705135
+Stourhead,40,all,metres,100.0,F08,Palladian Bridge,bridge,0.16719348427779876,0.15540946944883843
+Stourhead,40,all,metres,200.0,F01,Temple of Flora,structure,0.3027666380000176,0.3308054876392703
+Stourhead,40,all,metres,200.0,F02,Boat House,structure,0.2833990446111292,0.34173339483389087
+Stourhead,40,all,metres,200.0,F03,The Grotto,structure,0.2711463074444377,0.3337482868013071
+Stourhead,40,all,metres,200.0,F04,Gothic Cottage,structure,0.29051390083332607,0.3254052103308538
+Stourhead,40,all,metres,200.0,F05,Pantheon,structure,0.2517787140555493,0.2873953411012675
+Stourhead,40,all,metres,200.0,F06,Iron Bridge,bridge,0.23241112066666086,0.2704168114002396
+Stourhead,40,all,metres,200.0,F07,Temple of Apollo,structure,0.34150182477779445,0.30794369888806766
+Stourhead,40,all,metres,200.0,F08,Palladian Bridge,bridge,0.3027666380000176,0.3256094748530366
+Stourhead,40,all,fraction,0.025,F01,Temple of Flora,structure,0.07035551733335672,0.06566518078390711
+Stourhead,40,all,fraction,0.025,F02,Boat House,structure,0.038735186777776806,0.053850190135844175
+Stourhead,40,all,fraction,0.025,F03,The Grotto,structure,0.05810278016666521,0.060116539066408944
+Stourhead,40,all,fraction,0.025,F04,Gothic Cottage,structure,0.05810278016666521,0.06158928835276995
+Stourhead,40,all,fraction,0.025,F05,Pantheon,structure,0.05810278016666521,0.06586152393822023
+Stourhead,40,all,fraction,0.025,F06,Iron Bridge,bridge,0.05810278016666521,0.061189348568951786
+Stourhead,40,all,fraction,0.025,F07,Temple of Apollo,structure,0.05810278016666521,0.0642743780152026
+Stourhead,40,all,fraction,0.025,F08,Palladian Bridge,bridge,0.03517775866667836,0.06359852551647452
+Stourhead,40,all,fraction,0.05,F01,Temple of Flora,structure,0.12845829750002194,0.16023301072194296
+Stourhead,40,all,fraction,0.05,F02,Boat House,structure,0.10909070411113353,0.15484786314076382
+Stourhead,40,all,fraction,0.05,F03,The Grotto,structure,0.11620556033333042,0.1535075234684113
+Stourhead,40,all,fraction,0.05,F04,Gothic Cottage,structure,0.11620556033333042,0.15438591187158632
+Stourhead,40,all,fraction,0.05,F05,Pantheon,structure,0.15494074711110722,0.14200238592967912
+Stourhead,40,all,fraction,0.05,F06,Iron Bridge,bridge,0.11620556033333042,0.131144418213959
+Stourhead,40,all,fraction,0.05,F07,Temple of Apollo,structure,0.15494074711110722,0.15378003581309174
+Stourhead,40,all,fraction,0.05,F08,Palladian Bridge,bridge,0.20592867105557555,0.16156622653550512
+Stourhead,40,all,fraction,0.1,F01,Temple of Flora,structure,0.3027666380000176,0.34066801203017205
+Stourhead,40,all,fraction,0.1,F02,Boat House,structure,0.32213423138890607,0.35227077048311184
+Stourhead,40,all,fraction,0.1,F03,The Grotto,structure,0.29051390083332607,0.3441161856772265
+Stourhead,40,all,fraction,0.1,F04,Gothic Cottage,structure,0.3098814942222145,0.3353662469745086
+Stourhead,40,all,fraction,0.1,F05,Pantheon,structure,0.2711463074444377,0.2963933262762616
+Stourhead,40,all,fraction,0.1,F06,Iron Bridge,bridge,0.2517787140555493,0.2791766721780085
+Stourhead,40,all,fraction,0.1,F07,Temple of Apollo,structure,0.36086941816668283,0.3169909975269301
+Stourhead,40,all,fraction,0.1,F08,Palladian Bridge,bridge,0.32213423138890607,0.335092853977926
+Stourhead,40,structures,metres,25.0,F01,Temple of Flora,structure,0.03162033055557992,0.02617254880909369
+Stourhead,40,structures,metres,25.0,F02,Boat House,structure,0.019367593388888403,0.019018757677881075
+Stourhead,40,structures,metres,25.0,F03,The Grotto,structure,0.038735186777776806,0.02665488105131396
+Stourhead,40,structures,metres,25.0,F04,Gothic Cottage,structure,0.019367593388888403,0.02312904998882779
+Stourhead,40,structures,metres,25.0,F05,Pantheon,structure,0.038735186777776806,0.02664356797576854
+Stourhead,40,structures,metres,25.0,F07,Temple of Apollo,structure,0.019367593388888403,0.02497793559602885
+Stourhead,40,structures,metres,50.0,F01,Temple of Flora,structure,0.07035551733335672,0.06299900750708462
+Stourhead,40,structures,metres,50.0,F02,Boat House,structure,0.038735186777776806,0.05129755579783907
+Stourhead,40,structures,metres,50.0,F03,The Grotto,structure,0.05810278016666521,0.057763761753088075
+Stourhead,40,structures,metres,50.0,F04,Gothic Cottage,structure,0.05810278016666521,0.05899106524048332
+Stourhead,40,structures,metres,50.0,F05,Pantheon,structure,0.05810278016666521,0.06351931039559844
+Stourhead,40,structures,metres,50.0,F07,Temple of Apollo,structure,0.05810278016666521,0.061604783036764324
+Stourhead,40,structures,metres,100.0,F01,Temple of Flora,structure,0.12845829750002194,0.15395606066076492
+Stourhead,40,structures,metres,100.0,F02,Boat House,structure,0.08972311072224512,0.1478800790950266
+Stourhead,40,structures,metres,100.0,F03,The Grotto,structure,0.11620556033333042,0.14696378755349165
+Stourhead,40,structures,metres,100.0,F04,Gothic Cottage,structure,0.11620556033333042,0.14816982975589793
+Stourhead,40,structures,metres,100.0,F05,Pantheon,structure,0.15494074711110722,0.13700228952084287
+Stourhead,40,structures,metres,100.0,F07,Temple of Apollo,structure,0.13557315372221881,0.14806351308705135
+Stourhead,40,structures,metres,200.0,F01,Temple of Flora,structure,0.3027666380000176,0.3308054876392703
+Stourhead,40,structures,metres,200.0,F02,Boat House,structure,0.2833990446111292,0.34173339483389087
+Stourhead,40,structures,metres,200.0,F03,The Grotto,structure,0.2711463074444377,0.3337482868013071
+Stourhead,40,structures,metres,200.0,F04,Gothic Cottage,structure,0.29051390083332607,0.3254052103308538
+Stourhead,40,structures,metres,200.0,F05,Pantheon,structure,0.2517787140555493,0.2873953411012675
+Stourhead,40,structures,metres,200.0,F07,Temple of Apollo,structure,0.34150182477779445,0.30794369888806766
+Stourhead,40,structures,fraction,0.025,F01,Temple of Flora,structure,0.07035551733335672,0.06566518078390711
+Stourhead,40,structures,fraction,0.025,F02,Boat House,structure,0.038735186777776806,0.053850190135844175
+Stourhead,40,structures,fraction,0.025,F03,The Grotto,structure,0.05810278016666521,0.060116539066408944
+Stourhead,40,structures,fraction,0.025,F04,Gothic Cottage,structure,0.05810278016666521,0.06158928835276995
+Stourhead,40,structures,fraction,0.025,F05,Pantheon,structure,0.05810278016666521,0.06586152393822023
+Stourhead,40,structures,fraction,0.025,F07,Temple of Apollo,structure,0.05810278016666521,0.0642743780152026
+Stourhead,40,structures,fraction,0.05,F01,Temple of Flora,structure,0.12845829750002194,0.16023301072194296
+Stourhead,40,structures,fraction,0.05,F02,Boat House,structure,0.10909070411113353,0.15484786314076382
+Stourhead,40,structures,fraction,0.05,F03,The Grotto,structure,0.11620556033333042,0.1535075234684113
+Stourhead,40,structures,fraction,0.05,F04,Gothic Cottage,structure,0.11620556033333042,0.15438591187158632
+Stourhead,40,structures,fraction,0.05,F05,Pantheon,structure,0.15494074711110722,0.14200238592967912
+Stourhead,40,structures,fraction,0.05,F07,Temple of Apollo,structure,0.15494074711110722,0.15378003581309174
+Stourhead,40,structures,fraction,0.1,F01,Temple of Flora,structure,0.3027666380000176,0.34066801203017205
+Stourhead,40,structures,fraction,0.1,F02,Boat House,structure,0.32213423138890607,0.35227077048311184
+Stourhead,40,structures,fraction,0.1,F03,The Grotto,structure,0.29051390083332607,0.3441161856772265
+Stourhead,40,structures,fraction,0.1,F04,Gothic Cottage,structure,0.3098814942222145,0.3353662469745086
+Stourhead,40,structures,fraction,0.1,F05,Pantheon,structure,0.2711463074444377,0.2963933262762616
+Stourhead,40,structures,fraction,0.1,F07,Temple of Apollo,structure,0.36086941816668283,0.3169909975269301
+Stowe,10,all,metres,25.0,T01,Pebble Alcove,structure,0.024800277827652865,0.025996166960777695
+Stowe,10,all,metres,25.0,T02,Temple of Friendship,structure,0.01488016669659172,0.017619053637808746
+Stowe,10,all,metres,25.0,T03,Palladian Bridge,bridge,0.02976033339318344,0.027870565885536165
+Stowe,10,all,metres,25.0,T04,Wooden Bridge,bridge,0.024800277827652865,0.02706369729617969
+Stowe,10,all,metres,25.0,T05,Cascade and Artificial Ruins,structure,0.02976033339318344,0.03617230369896673
+Stowe,10,all,metres,25.0,T06,Rotunda,structure,0.0,2.3095539652606003e-06
+Stowe,10,all,metres,25.0,T07,Temple of Venus,structure,0.024800277827652865,0.021835522476078766
+Stowe,10,all,metres,25.0,T08,Hermitage,structure,0.04960055565530573,0.046597842759698804
+Stowe,10,all,metres,25.0,T09,Western Lake Pavilion,structure,0.024800277827652865,0.02472832898909279
+Stowe,10,all,metres,25.0,T10,Eastern Lake Pavilion,structure,0.017908998024946433,0.020501231934119478
+Stowe,10,all,metres,50.0,T01,Pebble Alcove,structure,0.0545606112208363,0.06547170841822186
+Stowe,10,all,metres,50.0,T02,Temple of Friendship,structure,0.04464050008977516,0.04477095409134772
+Stowe,10,all,metres,50.0,T03,Palladian Bridge,bridge,0.0545606112208363,0.0565941100970394
+Stowe,10,all,metres,50.0,T04,Wooden Bridge,bridge,0.0545606112208363,0.06109012824153212
+Stowe,10,all,metres,50.0,T05,Cascade and Artificial Ruins,structure,0.07936088904848916,0.09525302300436336
+Stowe,10,all,metres,50.0,T06,Rotunda,structure,0.0,0.001001223438990425
+Stowe,10,all,metres,50.0,T07,Temple of Venus,structure,0.04960055565530573,0.04857118049913228
+Stowe,10,all,metres,50.0,T08,Hermitage,structure,0.09920111131061145,0.10229671838375648
+Stowe,10,all,metres,50.0,T09,Western Lake Pavilion,structure,0.04464050008977516,0.0691875523964987
+Stowe,10,all,metres,50.0,T10,Eastern Lake Pavilion,structure,0.04766933141812987,0.055715772033330946
+Stowe,10,all,metres,100.0,T01,Pebble Alcove,structure,0.10912122244167259,0.1690295821813092
+Stowe,10,all,metres,100.0,T02,Temple of Friendship,structure,0.09424105574508088,0.11236578887707824
+Stowe,10,all,metres,100.0,T03,Palladian Bridge,bridge,0.10912122244167259,0.11935770727639952
+Stowe,10,all,metres,100.0,T04,Wooden Bridge,bridge,0.10912122244167259,0.15362348205864299
+Stowe,10,all,metres,100.0,T05,Cascade and Artificial Ruins,structure,0.22320250044887574,0.21461417458171478
+Stowe,10,all,metres,100.0,T06,Rotunda,structure,0.0,0.02523636560821524
+Stowe,10,all,metres,100.0,T07,Temple of Venus,structure,0.10416116687614202,0.10492879374072539
+Stowe,10,all,metres,100.0,T08,Hermitage,structure,0.20832233375228404,0.2091911339451531
+Stowe,10,all,metres,100.0,T09,Western Lake Pavilion,structure,0.1518304982942719,0.17907892220254482
+Stowe,10,all,metres,100.0,T10,Eastern Lake Pavilion,structure,0.09726988707343559,0.1594046436668331
+Stowe,10,all,metres,200.0,T01,Pebble Alcove,structure,0.4147134432673926,0.35107201039490216
+Stowe,10,all,metres,200.0,T02,Temple of Friendship,structure,0.21824244488334518,0.25596524214961874
+Stowe,10,all,metres,200.0,T03,Palladian Bridge,bridge,0.2579228894075898,0.2459228232436947
+Stowe,10,all,metres,200.0,T04,Wooden Bridge,bridge,0.34031260978443384,0.33242025365686845
+Stowe,10,all,metres,200.0,T05,Cascade and Artificial Ruins,structure,0.47423411005375965,0.40252303968603953
+Stowe,10,all,metres,200.0,T06,Rotunda,structure,0.0,0.14378403919594973
+Stowe,10,all,metres,200.0,T07,Temple of Venus,structure,0.22320250044887574,0.22092041943223337
+Stowe,10,all,metres,200.0,T08,Hermitage,structure,0.4860854454219967,0.3736568175349477
+Stowe,10,all,metres,200.0,T09,Western Lake Pavilion,structure,0.4196734988329232,0.37099791362934614
+Stowe,10,all,metres,200.0,T10,Eastern Lake Pavilion,structure,0.4147134432673926,0.35377540951628517
+Stowe,10,all,fraction,0.025,T01,Pebble Alcove,structure,0.0545606112208363,0.06622098827773851
+Stowe,10,all,fraction,0.025,T02,Temple of Friendship,structure,0.04464050008977516,0.04524990277853425
+Stowe,10,all,fraction,0.025,T03,Palladian Bridge,bridge,0.0545606112208363,0.05707243160282342
+Stowe,10,all,fraction,0.025,T04,Wooden Bridge,bridge,0.0545606112208363,0.06172643517352488
+Stowe,10,all,fraction,0.025,T05,Cascade and Artificial Ruins,structure,0.07936088904848916,0.09623749268705364
+Stowe,10,all,fraction,0.025,T06,Rotunda,structure,0.0,0.0010526586053144454
+Stowe,10,all,fraction,0.025,T07,Temple of Venus,structure,0.04960055565530573,0.04900950958774517
+Stowe,10,all,fraction,0.025,T08,Hermitage,structure,0.09920111131061145,0.1032071596191711
+Stowe,10,all,fraction,0.025,T09,Western Lake Pavilion,structure,0.04464050008977516,0.07000398962462481
+Stowe,10,all,fraction,0.025,T10,Eastern Lake Pavilion,structure,0.04766933141812987,0.05641706371286155
+Stowe,10,all,fraction,0.05,T01,Pebble Alcove,structure,0.10912122244167259,0.17072423007187723
+Stowe,10,all,fraction,0.05,T02,Temple of Friendship,structure,0.09424105574508088,0.11354228159060711
+Stowe,10,all,fraction,0.05,T03,Palladian Bridge,bridge,0.11408127800720316,0.12040205949409667
+Stowe,10,all,fraction,0.05,T04,Wooden Bridge,bridge,0.10912122244167259,0.15521313923551683
+Stowe,10,all,fraction,0.05,T05,Cascade and Artificial Ruins,structure,0.2331226115799369,0.21643293871843955
+Stowe,10,all,fraction,0.05,T06,Rotunda,structure,0.0,0.025922966100704978
+Stowe,10,all,fraction,0.05,T07,Temple of Venus,structure,0.10416116687614202,0.10586311556466212
+Stowe,10,all,fraction,0.05,T08,Hermitage,structure,0.20832233375228404,0.21077658725559129
+Stowe,10,all,fraction,0.05,T09,Western Lake Pavilion,structure,0.15679055385980245,0.18086818209140693
+Stowe,10,all,fraction,0.05,T10,Eastern Lake Pavilion,structure,0.09726988707343559,0.1611781716492959
+Stowe,10,all,fraction,0.1,T01,Pebble Alcove,structure,0.4196734988329232,0.353491891736438
+Stowe,10,all,fraction,0.1,T02,Temple of Friendship,structure,0.21824244488334518,0.2581046297877221
+Stowe,10,all,fraction,0.1,T03,Palladian Bridge,bridge,0.26784300053865095,0.2478353876084109
+Stowe,10,all,fraction,0.1,T04,Wooden Bridge,bridge,0.3452726653499644,0.3348686301462579
+Stowe,10,all,fraction,0.1,T05,Cascade and Artificial Ruins,structure,0.4841542211848208,0.40494642495757227
+Stowe,10,all,fraction,0.1,T06,Rotunda,structure,0.0,0.1458874272221876
+Stowe,10,all,fraction,0.1,T07,Temple of Venus,structure,0.22320250044887574,0.22272120035673873
+Stowe,10,all,fraction,0.1,T08,Hermitage,structure,0.4910455009875273,0.37583197383342504
+Stowe,10,all,fraction,0.1,T09,Western Lake Pavilion,structure,0.4246335543984538,0.3735264488236124
+Stowe,10,all,fraction,0.1,T10,Eastern Lake Pavilion,structure,0.4246335543984538,0.3563634791922398
+Stowe,10,structures,metres,25.0,T01,Pebble Alcove,structure,0.024800277827652865,0.025996166960777695
+Stowe,10,structures,metres,25.0,T02,Temple of Friendship,structure,0.01488016669659172,0.017619053637808746
+Stowe,10,structures,metres,25.0,T05,Cascade and Artificial Ruins,structure,0.02976033339318344,0.03617230369896673
+Stowe,10,structures,metres,25.0,T06,Rotunda,structure,0.0,2.3095539652606003e-06
+Stowe,10,structures,metres,25.0,T07,Temple of Venus,structure,0.024800277827652865,0.021835522476078766
+Stowe,10,structures,metres,25.0,T08,Hermitage,structure,0.04960055565530573,0.046597842759698804
+Stowe,10,structures,metres,25.0,T09,Western Lake Pavilion,structure,0.024800277827652865,0.02472832898909279
+Stowe,10,structures,metres,25.0,T10,Eastern Lake Pavilion,structure,0.017908998024946433,0.020501231934119478
+Stowe,10,structures,metres,50.0,T01,Pebble Alcove,structure,0.0545606112208363,0.06547170841822186
+Stowe,10,structures,metres,50.0,T02,Temple of Friendship,structure,0.04464050008977516,0.04477095409134772
+Stowe,10,structures,metres,50.0,T05,Cascade and Artificial Ruins,structure,0.07936088904848916,0.09525302300436336
+Stowe,10,structures,metres,50.0,T06,Rotunda,structure,0.0,0.001001223438990425
+Stowe,10,structures,metres,50.0,T07,Temple of Venus,structure,0.04960055565530573,0.04857118049913228
+Stowe,10,structures,metres,50.0,T08,Hermitage,structure,0.09920111131061145,0.10229671838375648
+Stowe,10,structures,metres,50.0,T09,Western Lake Pavilion,structure,0.04464050008977516,0.0691875523964987
+Stowe,10,structures,metres,50.0,T10,Eastern Lake Pavilion,structure,0.04766933141812987,0.055715772033330946
+Stowe,10,structures,metres,100.0,T01,Pebble Alcove,structure,0.10912122244167259,0.1690295821813092
+Stowe,10,structures,metres,100.0,T02,Temple of Friendship,structure,0.09424105574508088,0.11236578887707824
+Stowe,10,structures,metres,100.0,T05,Cascade and Artificial Ruins,structure,0.22320250044887574,0.21461417458171478
+Stowe,10,structures,metres,100.0,T06,Rotunda,structure,0.0,0.02523636560821524
+Stowe,10,structures,metres,100.0,T07,Temple of Venus,structure,0.10416116687614202,0.10492879374072539
+Stowe,10,structures,metres,100.0,T08,Hermitage,structure,0.20832233375228404,0.2091911339451531
+Stowe,10,structures,metres,100.0,T09,Western Lake Pavilion,structure,0.1518304982942719,0.17907892220254482
+Stowe,10,structures,metres,100.0,T10,Eastern Lake Pavilion,structure,0.09726988707343559,0.1594046436668331
+Stowe,10,structures,metres,200.0,T01,Pebble Alcove,structure,0.4147134432673926,0.35107201039490216
+Stowe,10,structures,metres,200.0,T02,Temple of Friendship,structure,0.21824244488334518,0.25596524214961874
+Stowe,10,structures,metres,200.0,T05,Cascade and Artificial Ruins,structure,0.47423411005375965,0.40252303968603953
+Stowe,10,structures,metres,200.0,T06,Rotunda,structure,0.0,0.14378403919594973
+Stowe,10,structures,metres,200.0,T07,Temple of Venus,structure,0.22320250044887574,0.22092041943223337
+Stowe,10,structures,metres,200.0,T08,Hermitage,structure,0.4860854454219967,0.3736568175349477
+Stowe,10,structures,metres,200.0,T09,Western Lake Pavilion,structure,0.4196734988329232,0.37099791362934614
+Stowe,10,structures,metres,200.0,T10,Eastern Lake Pavilion,structure,0.4147134432673926,0.35377540951628517
+Stowe,10,structures,fraction,0.025,T01,Pebble Alcove,structure,0.0545606112208363,0.06622098827773851
+Stowe,10,structures,fraction,0.025,T02,Temple of Friendship,structure,0.04464050008977516,0.04524990277853425
+Stowe,10,structures,fraction,0.025,T05,Cascade and Artificial Ruins,structure,0.07936088904848916,0.09623749268705364
+Stowe,10,structures,fraction,0.025,T06,Rotunda,structure,0.0,0.0010526586053144454
+Stowe,10,structures,fraction,0.025,T07,Temple of Venus,structure,0.04960055565530573,0.04900950958774517
+Stowe,10,structures,fraction,0.025,T08,Hermitage,structure,0.09920111131061145,0.1032071596191711
+Stowe,10,structures,fraction,0.025,T09,Western Lake Pavilion,structure,0.04464050008977516,0.07000398962462481
+Stowe,10,structures,fraction,0.025,T10,Eastern Lake Pavilion,structure,0.04766933141812987,0.05641706371286155
+Stowe,10,structures,fraction,0.05,T01,Pebble Alcove,structure,0.10912122244167259,0.17072423007187723
+Stowe,10,structures,fraction,0.05,T02,Temple of Friendship,structure,0.09424105574508088,0.11354228159060711
+Stowe,10,structures,fraction,0.05,T05,Cascade and Artificial Ruins,structure,0.2331226115799369,0.21643293871843955
+Stowe,10,structures,fraction,0.05,T06,Rotunda,structure,0.0,0.025922966100704978
+Stowe,10,structures,fraction,0.05,T07,Temple of Venus,structure,0.10416116687614202,0.10586311556466212
+Stowe,10,structures,fraction,0.05,T08,Hermitage,structure,0.20832233375228404,0.21077658725559129
+Stowe,10,structures,fraction,0.05,T09,Western Lake Pavilion,structure,0.15679055385980245,0.18086818209140693
+Stowe,10,structures,fraction,0.05,T10,Eastern Lake Pavilion,structure,0.09726988707343559,0.1611781716492959
+Stowe,10,structures,fraction,0.1,T01,Pebble Alcove,structure,0.4196734988329232,0.353491891736438
+Stowe,10,structures,fraction,0.1,T02,Temple of Friendship,structure,0.21824244488334518,0.2581046297877221
+Stowe,10,structures,fraction,0.1,T05,Cascade and Artificial Ruins,structure,0.4841542211848208,0.40494642495757227
+Stowe,10,structures,fraction,0.1,T06,Rotunda,structure,0.0,0.1458874272221876
+Stowe,10,structures,fraction,0.1,T07,Temple of Venus,structure,0.22320250044887574,0.22272120035673873
+Stowe,10,structures,fraction,0.1,T08,Hermitage,structure,0.4910455009875273,0.37583197383342504
+Stowe,10,structures,fraction,0.1,T09,Western Lake Pavilion,structure,0.4246335543984538,0.3735264488236124
+Stowe,10,structures,fraction,0.1,T10,Eastern Lake Pavilion,structure,0.4246335543984538,0.3563634791922398
+Stowe,20,all,metres,25.0,T01,Pebble Alcove,structure,0.02976033339318344,0.025948820315112725
+Stowe,20,all,metres,25.0,T02,Temple of Friendship,structure,0.009920111131061147,0.017704019096402134
+Stowe,20,all,metres,25.0,T03,Palladian Bridge,bridge,0.02976033339318344,0.027278458655359786
+Stowe,20,all,metres,25.0,T04,Wooden Bridge,bridge,0.019840222262122294,0.02667428980700863
+Stowe,20,all,metres,25.0,T05,Cascade and Artificial Ruins,structure,0.02976033339318344,0.03622213993228733
+Stowe,20,all,metres,25.0,T06,Rotunda,structure,0.0,2.3338566601223888e-06
+Stowe,20,all,metres,25.0,T07,Temple of Venus,structure,0.019840222262122294,0.021416093397099593
+Stowe,20,all,metres,25.0,T08,Hermitage,structure,0.03968044452424459,0.046300068470772976
+Stowe,20,all,metres,25.0,T09,Western Lake Pavilion,structure,0.019840222262122294,0.02461967458537994
+Stowe,20,all,metres,25.0,T10,Eastern Lake Pavilion,structure,0.017908998024946433,0.020640275515568553
+Stowe,20,all,metres,50.0,T01,Pebble Alcove,structure,0.04960055565530573,0.06542148093097575
+Stowe,20,all,metres,50.0,T02,Temple of Friendship,structure,0.04960055565530573,0.04482282506386549
+Stowe,20,all,metres,50.0,T03,Palladian Bridge,bridge,0.04960055565530573,0.0563078605588245
+Stowe,20,all,metres,50.0,T04,Wooden Bridge,bridge,0.05952066678636688,0.06084995084164033
+Stowe,20,all,metres,50.0,T05,Cascade and Artificial Ruins,structure,0.07936088904848917,0.0952077930997293
+Stowe,20,all,metres,50.0,T06,Rotunda,structure,0.0,0.0010037137078314454
+Stowe,20,all,metres,50.0,T07,Temple of Venus,structure,0.04960055565530573,0.04831085171675875
+Stowe,20,all,metres,50.0,T08,Hermitage,structure,0.09920111131061146,0.10217304005960745
+Stowe,20,all,metres,50.0,T09,Western Lake Pavilion,structure,0.03968044452424459,0.06909580783810404
+Stowe,20,all,metres,50.0,T10,Eastern Lake Pavilion,structure,0.04766933141812987,0.055809900083405965
+Stowe,20,all,metres,100.0,T01,Pebble Alcove,structure,0.1091212224416726,0.16896734839253674
+Stowe,20,all,metres,100.0,T02,Temple of Friendship,structure,0.08928100017955032,0.1123924761264464
+Stowe,20,all,metres,100.0,T03,Palladian Bridge,bridge,0.1091212224416726,0.11921615280740039
+Stowe,20,all,metres,100.0,T04,Wooden Bridge,bridge,0.1091212224416726,0.153469197243564
+Stowe,20,all,metres,100.0,T05,Cascade and Artificial Ruins,structure,0.22816255601440633,0.21455445486892327
+Stowe,20,all,metres,100.0,T06,Rotunda,structure,0.0,0.025257988475959833
+Stowe,20,all,metres,100.0,T07,Temple of Venus,structure,0.09920111131061146,0.10478382682167378
+Stowe,20,all,metres,100.0,T08,Hermitage,structure,0.1984022226212229,0.20917544415006084
+Stowe,20,all,metres,100.0,T09,Western Lake Pavilion,structure,0.15679055385980248,0.1789905842115211
+Stowe,20,all,metres,100.0,T10,Eastern Lake Pavilion,structure,0.0972698870734356,0.15941745824546466
+Stowe,20,all,metres,200.0,T01,Pebble Alcove,structure,0.41471344326739223,0.3510110154490819
+Stowe,20,all,metres,200.0,T02,Temple of Friendship,structure,0.21824244488334518,0.2559665758555316
+Stowe,20,all,metres,200.0,T03,Palladian Bridge,bridge,0.2579228894075898,0.24584277536415697
+Stowe,20,all,metres,200.0,T04,Wooden Bridge,bridge,0.3353525542189031,0.3323269174386816
+Stowe,20,all,metres,200.0,T05,Cascade and Artificial Ruins,structure,0.4643139989226979,0.4024899413489885
+Stowe,20,all,metres,200.0,T06,Rotunda,structure,0.0,0.14383463341344518
+Stowe,20,all,metres,200.0,T07,Temple of Venus,structure,0.21824244488334518,0.2208498960984784
+Stowe,20,all,metres,200.0,T08,Hermitage,structure,0.47616533429093494,0.3736851299310481
+Stowe,20,all,metres,200.0,T09,Western Lake Pavilion,structure,0.42463355439845335,0.37093317990652963
+Stowe,20,all,metres,200.0,T10,Eastern Lake Pavilion,structure,0.41471344326739223,0.3537520964968494
+Stowe,20,all,fraction,0.025,T01,Pebble Alcove,structure,0.04960055565530573,0.0661706720748976
+Stowe,20,all,fraction,0.025,T02,Temple of Friendship,structure,0.04960055565530573,0.045301463585612045
+Stowe,20,all,fraction,0.025,T03,Palladian Bridge,bridge,0.04960055565530573,0.05678858090286833
+Stowe,20,all,fraction,0.025,T04,Wooden Bridge,bridge,0.05952066678636688,0.06148754655485872
+Stowe,20,all,fraction,0.025,T05,Cascade and Artificial Ruins,structure,0.07936088904848917,0.09619168050263809
+Stowe,20,all,fraction,0.025,T06,Rotunda,structure,0.0,0.0010552399425590797
+Stowe,20,all,fraction,0.025,T07,Temple of Venus,structure,0.04960055565530573,0.04875076967836853
+Stowe,20,all,fraction,0.025,T08,Hermitage,structure,0.09920111131061146,0.10308509153900344
+Stowe,20,all,fraction,0.025,T09,Western Lake Pavilion,structure,0.03968044452424459,0.06991226883445037
+Stowe,20,all,fraction,0.025,T10,Eastern Lake Pavilion,structure,0.04766933141812987,0.056510269792063625
+Stowe,20,all,fraction,0.05,T01,Pebble Alcove,structure,0.1091212224416726,0.1706618738056872
+Stowe,20,all,fraction,0.05,T02,Temple of Friendship,structure,0.08928100017955032,0.11356866349392405
+Stowe,20,all,fraction,0.05,T03,Palladian Bridge,bridge,0.1091212224416726,0.12026157002605639
+Stowe,20,all,fraction,0.05,T04,Wooden Bridge,bridge,0.1091212224416726,0.1550596380277235
+Stowe,20,all,fraction,0.05,T05,Cascade and Artificial Ruins,structure,0.22816255601440633,0.2163733918525213
+Stowe,20,all,fraction,0.05,T06,Rotunda,structure,0.0,0.02594493543833392
+Stowe,20,all,fraction,0.05,T07,Temple of Venus,structure,0.09920111131061146,0.10571923381305473
+Stowe,20,all,fraction,0.05,T08,Hermitage,structure,0.1984022226212229,0.210761758848113
+Stowe,20,all,fraction,0.05,T09,Western Lake Pavilion,structure,0.16671066499086362,0.18077998537490458
+Stowe,20,all,fraction,0.05,T10,Eastern Lake Pavilion,structure,0.0972698870734356,0.16119022533827032
+Stowe,20,all,fraction,0.1,T01,Pebble Alcove,structure,0.41471344326739223,0.3534310600112357
+Stowe,20,all,fraction,0.1,T02,Temple of Friendship,structure,0.21824244488334518,0.2581057293928366
+Stowe,20,all,fraction,0.1,T03,Palladian Bridge,bridge,0.26784300053865095,0.2477558081999395
+Stowe,20,all,fraction,0.1,T04,Wooden Bridge,bridge,0.3452726653499642,0.33477593294027547
+Stowe,20,all,fraction,0.1,T05,Cascade and Artificial Ruins,structure,0.4841542211848202,0.40491367639283954
+Stowe,20,all,fraction,0.1,T06,Rotunda,structure,0.0,0.14593826058432158
+Stowe,20,all,fraction,0.1,T07,Temple of Venus,structure,0.21824244488334518,0.22265132090647413
+Stowe,20,all,fraction,0.1,T08,Hermitage,structure,0.48608544542199605,0.37586049048956344
+Stowe,20,all,fraction,0.1,T09,Western Lake Pavilion,structure,0.42463355439845335,0.37346207590682645
+Stowe,20,all,fraction,0.1,T10,Eastern Lake Pavilion,structure,0.42463355439845335,0.35634005985407335
+Stowe,20,structures,metres,25.0,T01,Pebble Alcove,structure,0.02976033339318344,0.025948820315112725
+Stowe,20,structures,metres,25.0,T02,Temple of Friendship,structure,0.009920111131061147,0.017704019096402134
+Stowe,20,structures,metres,25.0,T05,Cascade and Artificial Ruins,structure,0.02976033339318344,0.03622213993228733
+Stowe,20,structures,metres,25.0,T06,Rotunda,structure,0.0,2.3338566601223888e-06
+Stowe,20,structures,metres,25.0,T07,Temple of Venus,structure,0.019840222262122294,0.021416093397099593
+Stowe,20,structures,metres,25.0,T08,Hermitage,structure,0.03968044452424459,0.046300068470772976
+Stowe,20,structures,metres,25.0,T09,Western Lake Pavilion,structure,0.019840222262122294,0.02461967458537994
+Stowe,20,structures,metres,25.0,T10,Eastern Lake Pavilion,structure,0.017908998024946433,0.020640275515568553
+Stowe,20,structures,metres,50.0,T01,Pebble Alcove,structure,0.04960055565530573,0.06542148093097575
+Stowe,20,structures,metres,50.0,T02,Temple of Friendship,structure,0.04960055565530573,0.04482282506386549
+Stowe,20,structures,metres,50.0,T05,Cascade and Artificial Ruins,structure,0.07936088904848917,0.0952077930997293
+Stowe,20,structures,metres,50.0,T06,Rotunda,structure,0.0,0.0010037137078314454
+Stowe,20,structures,metres,50.0,T07,Temple of Venus,structure,0.04960055565530573,0.04831085171675875
+Stowe,20,structures,metres,50.0,T08,Hermitage,structure,0.09920111131061146,0.10217304005960745
+Stowe,20,structures,metres,50.0,T09,Western Lake Pavilion,structure,0.03968044452424459,0.06909580783810404
+Stowe,20,structures,metres,50.0,T10,Eastern Lake Pavilion,structure,0.04766933141812987,0.055809900083405965
+Stowe,20,structures,metres,100.0,T01,Pebble Alcove,structure,0.1091212224416726,0.16896734839253674
+Stowe,20,structures,metres,100.0,T02,Temple of Friendship,structure,0.08928100017955032,0.1123924761264464
+Stowe,20,structures,metres,100.0,T05,Cascade and Artificial Ruins,structure,0.22816255601440633,0.21455445486892327
+Stowe,20,structures,metres,100.0,T06,Rotunda,structure,0.0,0.025257988475959833
+Stowe,20,structures,metres,100.0,T07,Temple of Venus,structure,0.09920111131061146,0.10478382682167378
+Stowe,20,structures,metres,100.0,T08,Hermitage,structure,0.1984022226212229,0.20917544415006084
+Stowe,20,structures,metres,100.0,T09,Western Lake Pavilion,structure,0.15679055385980248,0.1789905842115211
+Stowe,20,structures,metres,100.0,T10,Eastern Lake Pavilion,structure,0.0972698870734356,0.15941745824546466
+Stowe,20,structures,metres,200.0,T01,Pebble Alcove,structure,0.41471344326739223,0.3510110154490819
+Stowe,20,structures,metres,200.0,T02,Temple of Friendship,structure,0.21824244488334518,0.2559665758555316
+Stowe,20,structures,metres,200.0,T05,Cascade and Artificial Ruins,structure,0.4643139989226979,0.4024899413489885
+Stowe,20,structures,metres,200.0,T06,Rotunda,structure,0.0,0.14383463341344518
+Stowe,20,structures,metres,200.0,T07,Temple of Venus,structure,0.21824244488334518,0.2208498960984784
+Stowe,20,structures,metres,200.0,T08,Hermitage,structure,0.47616533429093494,0.3736851299310481
+Stowe,20,structures,metres,200.0,T09,Western Lake Pavilion,structure,0.42463355439845335,0.37093317990652963
+Stowe,20,structures,metres,200.0,T10,Eastern Lake Pavilion,structure,0.41471344326739223,0.3537520964968494
+Stowe,20,structures,fraction,0.025,T01,Pebble Alcove,structure,0.04960055565530573,0.0661706720748976
+Stowe,20,structures,fraction,0.025,T02,Temple of Friendship,structure,0.04960055565530573,0.045301463585612045
+Stowe,20,structures,fraction,0.025,T05,Cascade and Artificial Ruins,structure,0.07936088904848917,0.09619168050263809
+Stowe,20,structures,fraction,0.025,T06,Rotunda,structure,0.0,0.0010552399425590797
+Stowe,20,structures,fraction,0.025,T07,Temple of Venus,structure,0.04960055565530573,0.04875076967836853
+Stowe,20,structures,fraction,0.025,T08,Hermitage,structure,0.09920111131061146,0.10308509153900344
+Stowe,20,structures,fraction,0.025,T09,Western Lake Pavilion,structure,0.03968044452424459,0.06991226883445037
+Stowe,20,structures,fraction,0.025,T10,Eastern Lake Pavilion,structure,0.04766933141812987,0.056510269792063625
+Stowe,20,structures,fraction,0.05,T01,Pebble Alcove,structure,0.1091212224416726,0.1706618738056872
+Stowe,20,structures,fraction,0.05,T02,Temple of Friendship,structure,0.08928100017955032,0.11356866349392405
+Stowe,20,structures,fraction,0.05,T05,Cascade and Artificial Ruins,structure,0.22816255601440633,0.2163733918525213
+Stowe,20,structures,fraction,0.05,T06,Rotunda,structure,0.0,0.02594493543833392
+Stowe,20,structures,fraction,0.05,T07,Temple of Venus,structure,0.09920111131061146,0.10571923381305473
+Stowe,20,structures,fraction,0.05,T08,Hermitage,structure,0.1984022226212229,0.210761758848113
+Stowe,20,structures,fraction,0.05,T09,Western Lake Pavilion,structure,0.16671066499086362,0.18077998537490458
+Stowe,20,structures,fraction,0.05,T10,Eastern Lake Pavilion,structure,0.0972698870734356,0.16119022533827032
+Stowe,20,structures,fraction,0.1,T01,Pebble Alcove,structure,0.41471344326739223,0.3534310600112357
+Stowe,20,structures,fraction,0.1,T02,Temple of Friendship,structure,0.21824244488334518,0.2581057293928366
+Stowe,20,structures,fraction,0.1,T05,Cascade and Artificial Ruins,structure,0.4841542211848202,0.40491367639283954
+Stowe,20,structures,fraction,0.1,T06,Rotunda,structure,0.0,0.14593826058432158
+Stowe,20,structures,fraction,0.1,T07,Temple of Venus,structure,0.21824244488334518,0.22265132090647413
+Stowe,20,structures,fraction,0.1,T08,Hermitage,structure,0.48608544542199605,0.37586049048956344
+Stowe,20,structures,fraction,0.1,T09,Western Lake Pavilion,structure,0.42463355439845335,0.37346207590682645
+Stowe,20,structures,fraction,0.1,T10,Eastern Lake Pavilion,structure,0.42463355439845335,0.35634005985407335
+Stowe,40,all,metres,25.0,T01,Pebble Alcove,structure,0.019840222262122294,0.02705010880866101
+Stowe,40,all,metres,25.0,T02,Temple of Friendship,structure,0.019840222262122294,0.018771163556250227
+Stowe,40,all,metres,25.0,T03,Palladian Bridge,bridge,0.03968044452424459,0.026724809491164472
+Stowe,40,all,metres,25.0,T04,Wooden Bridge,bridge,0.019840222262122294,0.02751048295296919
+Stowe,40,all,metres,25.0,T05,Cascade and Artificial Ruins,structure,0.03968044452424459,0.035431561921849646
+Stowe,40,all,metres,25.0,T06,Rotunda,structure,0.0,2.423290253599232e-06
+Stowe,40,all,metres,25.0,T07,Temple of Venus,structure,0.019840222262122294,0.02167318812920494
+Stowe,40,all,metres,25.0,T08,Hermitage,structure,0.03968044452424459,0.046699001345408706
+Stowe,40,all,metres,25.0,T09,Western Lake Pavilion,structure,0.019840222262122294,0.024734960717027153
+Stowe,40,all,metres,25.0,T10,Eastern Lake Pavilion,structure,0.02782910915600758,0.02253592594563311
+Stowe,40,all,metres,50.0,T01,Pebble Alcove,structure,0.05952066678636688,0.06596646212675952
+Stowe,40,all,metres,50.0,T02,Temple of Friendship,structure,0.05952066678636688,0.045424887494508195
+Stowe,40,all,metres,50.0,T03,Palladian Bridge,bridge,0.03968044452424459,0.05592773724877425
+Stowe,40,all,metres,50.0,T04,Wooden Bridge,bridge,0.05952066678636688,0.0610729091518719
+Stowe,40,all,metres,50.0,T05,Cascade and Artificial Ruins,structure,0.07936088904848917,0.0948140219608303
+Stowe,40,all,metres,50.0,T06,Rotunda,structure,0.0,0.001012851740431408
+Stowe,40,all,metres,50.0,T07,Temple of Venus,structure,0.05952066678636688,0.04845194310485201
+Stowe,40,all,metres,50.0,T08,Hermitage,structure,0.09920111131061146,0.1022608777933793
+Stowe,40,all,metres,50.0,T09,Western Lake Pavilion,structure,0.03968044452424459,0.06907111006224381
+Stowe,40,all,metres,50.0,T10,Eastern Lake Pavilion,structure,0.04766933141812987,0.05711583221356267
+Stowe,40,all,metres,100.0,T01,Pebble Alcove,structure,0.09920111131061146,0.16915754056715776
+Stowe,40,all,metres,100.0,T02,Temple of Friendship,structure,0.09920111131061146,0.1126675104290136
+Stowe,40,all,metres,100.0,T03,Palladian Bridge,bridge,0.11904133357273376,0.1189489249514385
+Stowe,40,all,metres,100.0,T04,Wooden Bridge,bridge,0.11904133357273376,0.15347221668911687
+Stowe,40,all,metres,100.0,T05,Cascade and Artificial Ruins,structure,0.2182424448833452,0.21428310478413395
+Stowe,40,all,metres,100.0,T06,Rotunda,structure,0.0,0.02532557629619829
+Stowe,40,all,metres,100.0,T07,Temple of Venus,structure,0.09920111131061146,0.10482677742472192
+Stowe,40,all,metres,100.0,T08,Hermitage,structure,0.19840222262122292,0.20903443483255724
+Stowe,40,all,metres,100.0,T09,Western Lake Pavilion,structure,0.16671066499086362,0.17885587323672492
+Stowe,40,all,metres,100.0,T10,Eastern Lake Pavilion,structure,0.10718999820449676,0.16012684972175945
+Stowe,40,all,metres,200.0,T01,Pebble Alcove,structure,0.42463355439845335,0.351024688822681
+Stowe,40,all,metres,200.0,T02,Temple of Friendship,structure,0.2182424448833452,0.2560508631276184
+Stowe,40,all,metres,200.0,T03,Palladian Bridge,bridge,0.2380826671454675,0.24565349417460486
+Stowe,40,all,metres,200.0,T04,Wooden Bridge,bridge,0.3254324430878419,0.332291586031487
+Stowe,40,all,metres,200.0,T05,Cascade and Artificial Ruins,structure,0.4643139989226979,0.4022919871203887
+Stowe,40,all,metres,200.0,T06,Rotunda,structure,0.0,0.14395982520815026
+Stowe,40,all,metres,200.0,T07,Temple of Venus,structure,0.2182424448833452,0.22081187232004557
+Stowe,40,all,metres,200.0,T08,Hermitage,structure,0.47616533429093494,0.37348784228933707
+Stowe,40,all,metres,200.0,T09,Western Lake Pavilion,structure,0.42463355439845335,0.3707574039742584
+Stowe,40,all,metres,200.0,T10,Eastern Lake Pavilion,structure,0.40479333213633106,0.3540504466406331
+Stowe,40,all,fraction,0.025,T01,Pebble Alcove,structure,0.05952066678636688,0.06671049304401341
+Stowe,40,all,fraction,0.025,T02,Temple of Friendship,structure,0.05952066678636688,0.04589883041514721
+Stowe,40,all,fraction,0.025,T03,Palladian Bridge,bridge,0.03968044452424459,0.056410142515771075
+Stowe,40,all,fraction,0.025,T04,Wooden Bridge,bridge,0.05952066678636688,0.06170612791721054
+Stowe,40,all,fraction,0.025,T05,Cascade and Artificial Ruins,structure,0.07936088904848917,0.09580020831679056
+Stowe,40,all,fraction,0.025,T06,Rotunda,structure,0.0,0.0010647033938102387
+Stowe,40,all,fraction,0.025,T07,Temple of Venus,structure,0.05952066678636688,0.048890669805207884
+Stowe,40,all,fraction,0.025,T08,Hermitage,structure,0.09920111131061146,0.10316948217495037
+Stowe,40,all,fraction,0.025,T09,Western Lake Pavilion,structure,0.03968044452424459,0.06988607871857838
+Stowe,40,all,fraction,0.025,T10,Eastern Lake Pavilion,structure,0.04766933141812987,0.057808781568018455
+Stowe,40,all,fraction,0.05,T01,Pebble Alcove,structure,0.09920111131061146,0.17084903934025505
+Stowe,40,all,fraction,0.05,T02,Temple of Friendship,structure,0.09920111131061146,0.11384077911643749
+Stowe,40,all,fraction,0.05,T03,Palladian Bridge,bridge,0.11904133357273376,0.11999533287374448
+Stowe,40,all,fraction,0.05,T04,Wooden Bridge,bridge,0.11904133357273376,0.15506154601974523
+Stowe,40,all,fraction,0.05,T05,Cascade and Artificial Ruins,structure,0.2182424448833452,0.21610299078667006
+Stowe,40,all,fraction,0.05,T06,Rotunda,structure,0.0,0.026013430610343516
+Stowe,40,all,fraction,0.05,T07,Temple of Venus,structure,0.09920111131061146,0.10576107795389139
+Stowe,40,all,fraction,0.05,T08,Hermitage,structure,0.19840222262122292,0.2106191385668436
+Stowe,40,all,fraction,0.05,T09,Western Lake Pavilion,structure,0.16671066499086362,0.18064433492237814
+Stowe,40,all,fraction,0.05,T10,Eastern Lake Pavilion,structure,0.10718999820449676,0.16189358824023042
+Stowe,40,all,fraction,0.1,T01,Pebble Alcove,structure,0.42463355439845335,0.353443579351
+Stowe,40,all,fraction,0.1,T02,Temple of Friendship,structure,0.2182424448833452,0.2581884876981384
+Stowe,40,all,fraction,0.1,T03,Palladian Bridge,bridge,0.2579228894075898,0.24756739584655998
+Stowe,40,all,fraction,0.1,T04,Wooden Bridge,bridge,0.3452726653499642,0.33474057390846224
+Stowe,40,all,fraction,0.1,T05,Cascade and Artificial Ruins,structure,0.5039944434469426,0.4047165159298866
+Stowe,40,all,fraction,0.1,T06,Rotunda,structure,0.0,0.1460637123754599
+Stowe,40,all,fraction,0.1,T07,Temple of Venus,structure,0.2182424448833452,0.22261263523252411
+Stowe,40,all,fraction,0.1,T08,Hermitage,structure,0.47616533429093494,0.3756633313051573
+Stowe,40,all,fraction,0.1,T09,Western Lake Pavilion,structure,0.42463355439845335,0.3732862933037516
+Stowe,40,all,fraction,0.1,T10,Eastern Lake Pavilion,structure,0.42463355439845335,0.3566349978237505
+Stowe,40,structures,metres,25.0,T01,Pebble Alcove,structure,0.019840222262122294,0.02705010880866101
+Stowe,40,structures,metres,25.0,T02,Temple of Friendship,structure,0.019840222262122294,0.018771163556250227
+Stowe,40,structures,metres,25.0,T05,Cascade and Artificial Ruins,structure,0.03968044452424459,0.035431561921849646
+Stowe,40,structures,metres,25.0,T06,Rotunda,structure,0.0,2.423290253599232e-06
+Stowe,40,structures,metres,25.0,T07,Temple of Venus,structure,0.019840222262122294,0.02167318812920494
+Stowe,40,structures,metres,25.0,T08,Hermitage,structure,0.03968044452424459,0.046699001345408706
+Stowe,40,structures,metres,25.0,T09,Western Lake Pavilion,structure,0.019840222262122294,0.024734960717027153
+Stowe,40,structures,metres,25.0,T10,Eastern Lake Pavilion,structure,0.02782910915600758,0.02253592594563311
+Stowe,40,structures,metres,50.0,T01,Pebble Alcove,structure,0.05952066678636688,0.06596646212675952
+Stowe,40,structures,metres,50.0,T02,Temple of Friendship,structure,0.05952066678636688,0.045424887494508195
+Stowe,40,structures,metres,50.0,T05,Cascade and Artificial Ruins,structure,0.07936088904848917,0.0948140219608303
+Stowe,40,structures,metres,50.0,T06,Rotunda,structure,0.0,0.001012851740431408
+Stowe,40,structures,metres,50.0,T07,Temple of Venus,structure,0.05952066678636688,0.04845194310485201
+Stowe,40,structures,metres,50.0,T08,Hermitage,structure,0.09920111131061146,0.1022608777933793
+Stowe,40,structures,metres,50.0,T09,Western Lake Pavilion,structure,0.03968044452424459,0.06907111006224381
+Stowe,40,structures,metres,50.0,T10,Eastern Lake Pavilion,structure,0.04766933141812987,0.05711583221356267
+Stowe,40,structures,metres,100.0,T01,Pebble Alcove,structure,0.09920111131061146,0.16915754056715776
+Stowe,40,structures,metres,100.0,T02,Temple of Friendship,structure,0.09920111131061146,0.1126675104290136
+Stowe,40,structures,metres,100.0,T05,Cascade and Artificial Ruins,structure,0.2182424448833452,0.21428310478413395
+Stowe,40,structures,metres,100.0,T06,Rotunda,structure,0.0,0.02532557629619829
+Stowe,40,structures,metres,100.0,T07,Temple of Venus,structure,0.09920111131061146,0.10482677742472192
+Stowe,40,structures,metres,100.0,T08,Hermitage,structure,0.19840222262122292,0.20903443483255724
+Stowe,40,structures,metres,100.0,T09,Western Lake Pavilion,structure,0.16671066499086362,0.17885587323672492
+Stowe,40,structures,metres,100.0,T10,Eastern Lake Pavilion,structure,0.10718999820449676,0.16012684972175945
+Stowe,40,structures,metres,200.0,T01,Pebble Alcove,structure,0.42463355439845335,0.351024688822681
+Stowe,40,structures,metres,200.0,T02,Temple of Friendship,structure,0.2182424448833452,0.2560508631276184
+Stowe,40,structures,metres,200.0,T05,Cascade and Artificial Ruins,structure,0.4643139989226979,0.4022919871203887
+Stowe,40,structures,metres,200.0,T06,Rotunda,structure,0.0,0.14395982520815026
+Stowe,40,structures,metres,200.0,T07,Temple of Venus,structure,0.2182424448833452,0.22081187232004557
+Stowe,40,structures,metres,200.0,T08,Hermitage,structure,0.47616533429093494,0.37348784228933707
+Stowe,40,structures,metres,200.0,T09,Western Lake Pavilion,structure,0.42463355439845335,0.3707574039742584
+Stowe,40,structures,metres,200.0,T10,Eastern Lake Pavilion,structure,0.40479333213633106,0.3540504466406331
+Stowe,40,structures,fraction,0.025,T01,Pebble Alcove,structure,0.05952066678636688,0.06671049304401341
+Stowe,40,structures,fraction,0.025,T02,Temple of Friendship,structure,0.05952066678636688,0.04589883041514721
+Stowe,40,structures,fraction,0.025,T05,Cascade and Artificial Ruins,structure,0.07936088904848917,0.09580020831679056
+Stowe,40,structures,fraction,0.025,T06,Rotunda,structure,0.0,0.0010647033938102387
+Stowe,40,structures,fraction,0.025,T07,Temple of Venus,structure,0.05952066678636688,0.048890669805207884
+Stowe,40,structures,fraction,0.025,T08,Hermitage,structure,0.09920111131061146,0.10316948217495037
+Stowe,40,structures,fraction,0.025,T09,Western Lake Pavilion,structure,0.03968044452424459,0.06988607871857838
+Stowe,40,structures,fraction,0.025,T10,Eastern Lake Pavilion,structure,0.04766933141812987,0.057808781568018455
+Stowe,40,structures,fraction,0.05,T01,Pebble Alcove,structure,0.09920111131061146,0.17084903934025505
+Stowe,40,structures,fraction,0.05,T02,Temple of Friendship,structure,0.09920111131061146,0.11384077911643749
+Stowe,40,structures,fraction,0.05,T05,Cascade and Artificial Ruins,structure,0.2182424448833452,0.21610299078667006
+Stowe,40,structures,fraction,0.05,T06,Rotunda,structure,0.0,0.026013430610343516
+Stowe,40,structures,fraction,0.05,T07,Temple of Venus,structure,0.09920111131061146,0.10576107795389139
+Stowe,40,structures,fraction,0.05,T08,Hermitage,structure,0.19840222262122292,0.2106191385668436
+Stowe,40,structures,fraction,0.05,T09,Western Lake Pavilion,structure,0.16671066499086362,0.18064433492237814
+Stowe,40,structures,fraction,0.05,T10,Eastern Lake Pavilion,structure,0.10718999820449676,0.16189358824023042
+Stowe,40,structures,fraction,0.1,T01,Pebble Alcove,structure,0.42463355439845335,0.353443579351
+Stowe,40,structures,fraction,0.1,T02,Temple of Friendship,structure,0.2182424448833452,0.2581884876981384
+Stowe,40,structures,fraction,0.1,T05,Cascade and Artificial Ruins,structure,0.5039944434469426,0.4047165159298866
+Stowe,40,structures,fraction,0.1,T06,Rotunda,structure,0.0,0.1460637123754599
+Stowe,40,structures,fraction,0.1,T07,Temple of Venus,structure,0.2182424448833452,0.22261263523252411
+Stowe,40,structures,fraction,0.1,T08,Hermitage,structure,0.47616533429093494,0.3756633313051573
+Stowe,40,structures,fraction,0.1,T09,Western Lake Pavilion,structure,0.42463355439845335,0.3732862933037516
+Stowe,40,structures,fraction,0.1,T10,Eastern Lake Pavilion,structure,0.42463355439845335,0.3566349978237505

@@ -1,0 +1,80 @@
+garden,source,target,source_name,target_name,anchor_distance_m,overlap,shared_route_m,union_route_m,both_never_proximate,spatial_edge,same_community
+Saiho-ji,H1,H2,Kanno-do,Shoan-do (tea house),29.35809869837748,0.2705007664259949,29.466412829954862,108.93282565990972,False,True,False
+Saiho-ji,H1,H3,Kanno-do,Shonan-tei (tea house),76.98727697695594,0.0,0.0,138.93282565990972,False,False,False
+Saiho-ji,H1,H4,Kanno-do,Chinjyu-do,52.83358548406535,0.20215737159627642,20.0,98.93282565990972,False,True,False
+Saiho-ji,H1,H5,Kanno-do,Tanhoku-tei (tea house),83.93607869159987,0.0,0.0,128.93282565990972,False,False,False
+Saiho-ji,H1,H6,Kanno-do,Kojyo-kan (side door),31.75447903486231,0.4437777900016286,39.46641282995486,88.93282565990972,False,True,True
+Saiho-ji,H1,H7,Kanno-do,Side door,47.32022909531031,0.07755976764503186,10.0,128.93282565990972,False,False,False
+Saiho-ji,H2,H3,Shoan-do (tea house),Shonan-tei (tea house),50.093789586155694,0.0772401102449197,10.0,129.46641282995486,False,False,True
+Saiho-ji,H2,H4,Shoan-do (tea house),Chinjyu-do,49.29316713836322,0.20107289919252913,20.0,99.46641282995486,False,True,False
+Saiho-ji,H2,H5,Shoan-do (tea house),Tanhoku-tei (tea house),84.17389677304469,0.0,0.0,129.46641282995486,False,False,False
+Saiho-ji,H2,H6,Shoan-do (tea house),Kojyo-kan (side door),60.449000261816245,0.0,0.0,128.93282565990972,False,False,False
+Saiho-ji,H2,H7,Shoan-do (tea house),Side door,18.018131457631494,0.5588689477808052,50.0,89.46641282995486,False,True,True
+Saiho-ji,H3,H4,Shonan-tei (tea house),Chinjyu-do,57.21370607874747,0.0,0.0,120.0,False,False,False
+Saiho-ji,H3,H5,Shonan-tei (tea house),Tanhoku-tei (tea house),82.63035465374743,0.0,0.0,130.0,False,False,False
+Saiho-ji,H3,H6,Shonan-tei (tea house),Kojyo-kan (side door),104.4310142376003,0.0,0.0,129.46641282995486,False,False,False
+Saiho-ji,H3,H7,Shonan-tei (tea house),Side door,36.91468376609802,0.2727272727272727,30.0,110.0,False,True,True
+Saiho-ji,H4,H5,Chinjyu-do,Tanhoku-tei (tea house),34.88640457957505,0.375,30.0,80.0,False,True,True
+Saiho-ji,H4,H6,Chinjyu-do,Kojyo-kan (side door),64.56526519257669,0.0,0.0,109.46641282995486,False,False,False
+Saiho-ji,H4,H7,Chinjyu-do,Side door,56.876701589257706,0.09090909090909091,10.0,110.0,False,False,False
+Saiho-ji,H5,H6,Tanhoku-tei (tea house),Kojyo-kan (side door),85.87710725810696,0.0,0.0,119.46641282995486,False,False,False
+Saiho-ji,H5,H7,Tanhoku-tei (tea house),Side door,90.87836679331559,0.0,0.0,130.0,False,False,False
+Saiho-ji,H6,H7,Kojyo-kan (side door),Side door,78.44743462982073,0.0,0.0,129.46641282995486,False,False,False
+Katsura,K01,K02,Sotokoshikake,Shokintei,57.83126252439234,0.21739130434782608,50.0,230.0,False,True,True
+Katsura,K01,K03,Sotokoshikake,Shokatei,104.68042336782214,0.0,0.0,260.0,False,False,False
+Katsura,K01,K04,Sotokoshikake,Onrindo,115.88520597572406,0.0,0.0,260.0,False,False,False
+Katsura,K01,K05,Sotokoshikake,Shoiken,150.92077236798562,0.0,0.0,180.0,False,False,False
+Katsura,K01,K06,Sotokoshikake,Gepparo,58.35568389422512,0.13810665821812998,40.0,289.6312206528287,False,True,True
+Katsura,K02,K03,Shokintei,Shokatei,62.401761048702475,0.15384615384615385,40.0,260.0,False,True,False
+Katsura,K02,K04,Shokintei,Onrindo,81.55947830748894,0.07142857142857142,20.0,280.0,False,False,False
+Katsura,K02,K05,Shokintei,Shoiken,123.95779622803072,0.0,0.0,220.0,False,False,False
+Katsura,K02,K06,Shokintei,Gepparo,70.2433093746918,0.0,0.0,369.6312206528287,False,False,True
+Katsura,K03,K04,Shokatei,Onrindo,22.626012500766706,0.75,120.0,160.0,False,True,True
+Katsura,K03,K05,Shokatei,Shoiken,65.45768398441852,0.42857142857142855,60.0,140.0,False,True,True
+Katsura,K03,K06,Shokatei,Gepparo,74.34159527230997,0.02944370067268347,10.0,339.6312206528287,False,False,False
+Katsura,K04,K05,Onrindo,Shoiken,43.247651966716965,0.42857142857142855,60.0,140.0,False,True,True
+Katsura,K04,K06,Onrindo,Gepparo,74.48344518355995,0.0938581654780991,30.0,319.6312206528287,False,False,False
+Katsura,K05,K06,Shoiken,Gepparo,99.50450396302483,0.0,0.0,269.6312206528287,False,False,False
+Stourhead,F01,F02,Temple of Flora,Boat House,69.08026914165607,0.7688036252239272,565.3056472648195,735.3056472648195,False,True,True
+Stourhead,F01,F03,Temple of Flora,The Grotto,283.74048980964466,0.0,0.0,1215.3056472648195,False,False,False
+Stourhead,F01,F04,Temple of Flora,Gothic Cottage,311.7869595687799,0.0,0.0,1275.3056472648195,False,False,False
+Stourhead,F01,F05,Temple of Flora,Pantheon,377.119069953381,0.0,0.0,1175.3056472648195,False,False,False
+Stourhead,F01,F07,Temple of Flora,Temple of Apollo,188.44855194117233,0.4556715942286781,435.3056472648195,955.3056472648195,False,True,True
+Stourhead,F02,F03,Boat House,The Grotto,220.08152415289305,0.03318660299217161,40.0,1205.3056472648195,False,False,False
+Stourhead,F02,F04,Boat House,Gothic Cottage,258.98347764500363,0.031612915097997886,40.0,1265.3056472648195,False,False,False
+Stourhead,F02,F05,Boat House,Pantheon,336.05747172940477,0.0,0.0,1205.3056472648195,False,False,False
+Stourhead,F02,F07,Boat House,Temple of Apollo,224.1165933752284,0.34616098967311726,365.3056472648195,1055.3056472648195,False,True,True
+Stourhead,F03,F04,The Grotto,Gothic Cottage,86.88969923626772,0.6486486486486487,480.0,740.0,False,True,True
+Stourhead,F03,F05,The Grotto,Pantheon,189.5854889667592,0.49333333333333335,370.0,750.0,False,True,True
+Stourhead,F03,F07,The Grotto,Temple of Apollo,347.35312800620636,0.02298312281331425,30.0,1305.3056472648195,False,False,False
+Stourhead,F04,F05,Gothic Cottage,Pantheon,102.93940584437186,0.8153846153846154,530.0,650.0,False,True,True
+Stourhead,F04,F07,Gothic Cottage,Temple of Apollo,324.7627167351157,0.060822364874932415,80.0,1315.3056472648195,False,False,False
+Stourhead,F05,F07,Pantheon,Temple of Apollo,337.3370164585155,0.07466985673238613,90.0,1205.3056472648195,False,False,False
+Stowe,T01,T02,Pebble Alcove,Temple of Friendship,155.08492232773344,0.4038831966172608,370.0,916.1064463660514,False,True,True
+Stowe,T01,T05,Pebble Alcove,Cascade and Artificial Ruins,225.50069097085282,0.2098832038922323,316.1064463660514,1506.1064463660514,False,True,False
+Stowe,T01,T06,Pebble Alcove,Rotunda,489.7224093778202,0.0,0.0,846.1064463660514,False,False,False
+Stowe,T01,T07,Pebble Alcove,Temple of Venus,577.7778111851026,0.0,0.0,1296.1064463660514,False,False,False
+Stowe,T01,T08,Pebble Alcove,Hermitage,371.37813782566167,0.011012570347965624,20.0,1816.1064463660514,False,False,False
+Stowe,T01,T09,Pebble Alcove,Western Lake Pavilion,204.80372089447079,0.1771006878571257,256.1064463660514,1446.1064463660514,False,True,False
+Stowe,T01,T10,Pebble Alcove,Eastern Lake Pavilion,132.29848088756972,0.33391136576377944,426.1064463660514,1276.1064463660514,False,True,False
+Stowe,T02,T05,Temple of Friendship,Cascade and Artificial Ruins,368.82632364299275,0.036600368977837604,50.0,1366.1064463660514,False,False,False
+Stowe,T02,T06,Temple of Friendship,Rotunda,644.7887872949707,0.0,0.0,440.0,False,False,False
+Stowe,T02,T07,Temple of Friendship,Temple of Venus,689.3804951125907,0.0,0.0,890.0,False,False,False
+Stowe,T02,T08,Temple of Friendship,Hermitage,498.07215727068683,0.0,0.0,1430.0,False,False,False
+Stowe,T02,T09,Temple of Friendship,Western Lake Pavilion,319.8283551182966,0.05709129105997837,70.0,1226.1064463660514,False,False,False
+Stowe,T02,T10,Temple of Friendship,Eastern Lake Pavilion,242.87436889996698,0.18246403044436507,200.0,1096.1064463660514,False,True,False
+Stowe,T05,T06,Cascade and Artificial Ruins,Rotunda,309.4627032036338,0.0,0.0,976.1064463660514,False,False,False
+Stowe,T05,T07,Cascade and Artificial Ruins,Temple of Venus,373.9465262552204,0.051618366823326066,70.0,1356.1064463660514,False,False,False
+Stowe,T05,T08,Cascade and Artificial Ruins,Hermitage,159.0127640363039,0.47151931772612654,630.0,1336.1064463660514,False,True,False
+Stowe,T05,T09,Cascade and Artificial Ruins,Western Lake Pavilion,99.17287145788382,0.8393745963760154,836.1064463660514,996.1064463660514,False,True,True
+Stowe,T05,T10,Cascade and Artificial Ruins,Eastern Lake Pavilion,141.24966322023656,0.6127123462705599,696.1064463660514,1136.1064463660514,False,True,True
+Stowe,T06,T07,Rotunda,Temple of Venus,442.1623253669148,0.0,0.0,450.0,False,False,False
+Stowe,T06,T08,Rotunda,Hermitage,318.7667207410543,0.0,0.0,990.0,False,False,False
+Stowe,T06,T09,Rotunda,Western Lake Pavilion,405.2906035475572,0.0,0.0,856.1064463660514,False,False,False
+Stowe,T06,T10,Rotunda,Eastern Lake Pavilion,447.4443196913126,0.0,0.0,856.1064463660514,False,False,False
+Stowe,T07,T08,Temple of Venus,Hermitage,215.0182383943752,0.42574257425742573,430.0,1010.0,False,True,True
+Stowe,T07,T09,Temple of Venus,Western Lake Pavilion,374.74802034114566,0.007715415680585051,10.0,1296.1064463660514,False,False,False
+Stowe,T07,T10,Temple of Venus,Eastern Lake Pavilion,451.8933438799794,0.0,0.0,1306.1064463660514,False,False,False
+Stowe,T08,T09,Hermitage,Western Lake Pavilion,178.79546562920214,0.44667120178193614,570.0,1276.1064463660514,False,True,False
+Stowe,T08,T10,Hermitage,Eastern Lake Pavilion,255.19929711443575,0.2766048108043275,400.0,1446.1064463660514,False,True,False
+Stowe,T09,T10,Western Lake Pavilion,Eastern Lake Pavilion,77.66747783301396,0.6686503615642339,686.1064463660514,1026.1064463660514,False,True,True

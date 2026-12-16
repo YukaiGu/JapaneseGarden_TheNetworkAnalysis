@@ -1,0 +1,84 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd"><key id="d6" for="edge" attr.name="cost" attr.type="double"/>
+<key id="d5" for="edge" attr.name="weight" attr.type="double"/>
+<key id="d4" for="node" attr.name="area_m2" attr.type="double"/>
+<key id="d3" for="node" attr.name="y" attr.type="double"/>
+<key id="d2" for="node" attr.name="x" attr.type="double"/>
+<key id="d1" for="node" attr.name="category" attr.type="string"/>
+<key id="d0" for="node" attr.name="name" attr.type="string"/>
+<graph edgedefault="undirected"><node id="H1">
+  <data key="d0">Kanno-do</data>
+  <data key="d1">structure</data>
+  <data key="d2">32.857142857142854</data>
+  <data key="d3">-32.857142857142854</data>
+  <data key="d4">331.7902262205196</data>
+</node>
+<node id="H2">
+  <data key="d0">Shoan-do (tea house)</data>
+  <data key="d1">structure</data>
+  <data key="d2">28.285714285714285</data>
+  <data key="d3">-61.857142857142854</data>
+  <data key="d4">14.796193857812918</data>
+</node>
+<node id="H3">
+  <data key="d0">Shonan-tei (tea house)</data>
+  <data key="d1">structure</data>
+  <data key="d2">46.0</data>
+  <data key="d3">-108.71428571428571</data>
+  <data key="d4">62.19901795160473</data>
+</node>
+<node id="H4">
+  <data key="d0">Chinjyu-do</data>
+  <data key="d1">structure</data>
+  <data key="d2">77.57142857142857</data>
+  <data key="d3">-61.0</data>
+  <data key="d4">6.044626805642198</data>
+</node>
+<node id="H5">
+  <data key="d0">Tanhoku-tei (tea house)</data>
+  <data key="d1">structure</data>
+  <data key="d2">112.42857142857142</data>
+  <data key="d3">-59.57142857142857</data>
+</node>
+<node id="H6">
+  <data key="d0">Kojyo-kan (side door)</data>
+  <data key="d1">structure</data>
+  <data key="d2">46.71428571428571</data>
+  <data key="d3">-4.285714285714286</data>
+  <data key="d4">4.62252888536352</data>
+</node>
+<node id="H7">
+  <data key="d0">Side door</data>
+  <data key="d1">structure</data>
+  <data key="d2">23.71428571428571</data>
+  <data key="d3">-79.28571428571428</data>
+</node>
+<edge source="H1" target="H2">
+  <data key="d5">0.2705007664259949</data>
+  <data key="d6">3.696847196451791</data>
+</edge>
+<edge source="H1" target="H4">
+  <data key="d5">0.20215737159627642</data>
+  <data key="d6">4.946641282995486</data>
+</edge>
+<edge source="H1" target="H6">
+  <data key="d5">0.4437777900016286</data>
+  <data key="d6">2.2533800080358466</data>
+</edge>
+<edge source="H2" target="H4">
+  <data key="d5">0.20107289919252913</data>
+  <data key="d6">4.973320641497743</data>
+</edge>
+<edge source="H2" target="H7">
+  <data key="d5">0.5588689477808052</data>
+  <data key="d6">1.7893282565990971</data>
+</edge>
+<edge source="H3" target="H7">
+  <data key="d5">0.2727272727272727</data>
+  <data key="d6">3.666666666666667</data>
+</edge>
+<edge source="H4" target="H5">
+  <data key="d5">0.375</data>
+  <data key="d6">2.6666666666666665</data>
+</edge>
+</graph></graphml>

@@ -1,0 +1,347 @@
+<?xml version='1.0' encoding='utf-8'?>
+<qgis version="3.40.0" projectname="Four gardens - actual_size">
+  <title>Four gardens - actual_size (artificial comparison coordinates)</title>
+  <projectCrs>
+    <spatialrefsys>
+      <wkt>LOCAL_CS["Garden comparison - translated metres, not geographic",LOCAL_DATUM["Water centroid origin",32767],UNIT["metre",1],AXIS["East",EAST],AXIS["North",NORTH]]</wkt>
+      <proj4 />
+      <srsid>0</srsid>
+      <srid>0</srid>
+      <authid />
+      <description>Garden comparison actual_size</description>
+      <projectionacronym />
+      <ellipsoidacronym />
+      <geographicflag>false</geographicflag>
+    </spatialrefsys>
+  </projectCrs>
+  <layer-tree-group name="" checked="Qt::Checked" expanded="1">
+    <layer-tree-group name="Stourhead" checked="Qt::Checked" expanded="1">
+      <layer-tree-layer id="stourhead_water_actual_size" name="stourhead_water" source="./actual_size.gpkg|layername=stourhead_water" providerKey="ogr" checked="Qt::Checked" expanded="1" />
+      <layer-tree-layer id="stourhead_path_actual_size" name="stourhead_path" source="./actual_size.gpkg|layername=stourhead_path" providerKey="ogr" checked="Qt::Checked" expanded="1" />
+    </layer-tree-group>
+    <layer-tree-group name="Stowe" checked="Qt::Checked" expanded="1">
+      <layer-tree-layer id="stowe_water_actual_size" name="stowe_water" source="./actual_size.gpkg|layername=stowe_water" providerKey="ogr" checked="Qt::Checked" expanded="1" />
+      <layer-tree-layer id="stowe_path_actual_size" name="stowe_path" source="./actual_size.gpkg|layername=stowe_path" providerKey="ogr" checked="Qt::Checked" expanded="1" />
+    </layer-tree-group>
+    <layer-tree-group name="Saihoji" checked="Qt::Checked" expanded="1">
+      <layer-tree-layer id="saihoji_water_actual_size" name="saihoji_water" source="./actual_size.gpkg|layername=saihoji_water" providerKey="ogr" checked="Qt::Checked" expanded="1" />
+      <layer-tree-layer id="saihoji_path_actual_size" name="saihoji_path" source="./actual_size.gpkg|layername=saihoji_path" providerKey="ogr" checked="Qt::Checked" expanded="1" />
+    </layer-tree-group>
+    <layer-tree-group name="Katsura" checked="Qt::Checked" expanded="1">
+      <layer-tree-layer id="katsura_water_actual_size" name="katsura_water" source="./actual_size.gpkg|layername=katsura_water" providerKey="ogr" checked="Qt::Checked" expanded="1" />
+      <layer-tree-layer id="katsura_path_actual_size" name="katsura_path" source="./actual_size.gpkg|layername=katsura_path" providerKey="ogr" checked="Qt::Checked" expanded="1" />
+    </layer-tree-group>
+  </layer-tree-group>
+  <projectlayers>
+    <maplayer type="vector" geometry="Polygon" hasScaleBasedVisibilityFlag="0">
+      <id>stourhead_water_actual_size</id>
+      <datasource>./actual_size.gpkg|layername=stourhead_water</datasource>
+      <layername>stourhead_water</layername>
+      <provider encoding="UTF-8">ogr</provider>
+      <srs>
+        <spatialrefsys>
+          <wkt>LOCAL_CS["Garden comparison - translated metres, not geographic",LOCAL_DATUM["Water centroid origin",32767],UNIT["metre",1],AXIS["East",EAST],AXIS["North",NORTH]]</wkt>
+          <proj4 />
+          <srsid>0</srsid>
+          <srid>0</srid>
+          <authid />
+          <description>Garden comparison actual_size</description>
+          <projectionacronym />
+          <ellipsoidacronym />
+          <geographicflag>false</geographicflag>
+        </spatialrefsys>
+      </srs>
+      <renderer-v2 type="singleSymbol" symbollevels="0">
+        <symbols>
+          <symbol name="0" type="fill" alpha="0.45">
+            <layer class="SimpleFill" enabled="1" locked="0">
+              <Option type="Map">
+                <Option name="color" value="34,116,165,90" type="QString" />
+                <Option name="outline_color" value="34,116,165,255" type="QString" />
+                <Option name="outline_width" value="0.35" type="QString" />
+                <Option name="outline_width_unit" value="MM" type="QString" />
+                <Option name="style" value="solid" type="QString" />
+                <Option name="outline_style" value="solid" type="QString" />
+              </Option>
+            </layer>
+          </symbol>
+        </symbols>
+      </renderer-v2>
+    </maplayer>
+    <maplayer type="vector" geometry="Line" hasScaleBasedVisibilityFlag="0">
+      <id>stourhead_path_actual_size</id>
+      <datasource>./actual_size.gpkg|layername=stourhead_path</datasource>
+      <layername>stourhead_path</layername>
+      <provider encoding="UTF-8">ogr</provider>
+      <srs>
+        <spatialrefsys>
+          <wkt>LOCAL_CS["Garden comparison - translated metres, not geographic",LOCAL_DATUM["Water centroid origin",32767],UNIT["metre",1],AXIS["East",EAST],AXIS["North",NORTH]]</wkt>
+          <proj4 />
+          <srsid>0</srsid>
+          <srid>0</srid>
+          <authid />
+          <description>Garden comparison actual_size</description>
+          <projectionacronym />
+          <ellipsoidacronym />
+          <geographicflag>false</geographicflag>
+        </spatialrefsys>
+      </srs>
+      <renderer-v2 type="singleSymbol" symbollevels="0">
+        <symbols>
+          <symbol name="0" type="line" alpha="0.5">
+            <layer class="SimpleLine" enabled="1" locked="0">
+              <Option type="Map">
+                <Option name="line_color" value="34,116,165,180" type="QString" />
+                <Option name="line_width" value="0.2" type="QString" />
+                <Option name="line_width_unit" value="MM" type="QString" />
+                <Option name="line_style" value="solid" type="QString" />
+              </Option>
+            </layer>
+          </symbol>
+        </symbols>
+      </renderer-v2>
+    </maplayer>
+    <maplayer type="vector" geometry="Polygon" hasScaleBasedVisibilityFlag="0">
+      <id>stowe_water_actual_size</id>
+      <datasource>./actual_size.gpkg|layername=stowe_water</datasource>
+      <layername>stowe_water</layername>
+      <provider encoding="UTF-8">ogr</provider>
+      <srs>
+        <spatialrefsys>
+          <wkt>LOCAL_CS["Garden comparison - translated metres, not geographic",LOCAL_DATUM["Water centroid origin",32767],UNIT["metre",1],AXIS["East",EAST],AXIS["North",NORTH]]</wkt>
+          <proj4 />
+          <srsid>0</srsid>
+          <srid>0</srid>
+          <authid />
+          <description>Garden comparison actual_size</description>
+          <projectionacronym />
+          <ellipsoidacronym />
+          <geographicflag>false</geographicflag>
+        </spatialrefsys>
+      </srs>
+      <renderer-v2 type="singleSymbol" symbollevels="0">
+        <symbols>
+          <symbol name="0" type="fill" alpha="0.45">
+            <layer class="SimpleFill" enabled="1" locked="0">
+              <Option type="Map">
+                <Option name="color" value="197,102,38,90" type="QString" />
+                <Option name="outline_color" value="197,102,38,255" type="QString" />
+                <Option name="outline_width" value="0.35" type="QString" />
+                <Option name="outline_width_unit" value="MM" type="QString" />
+                <Option name="style" value="solid" type="QString" />
+                <Option name="outline_style" value="solid" type="QString" />
+              </Option>
+            </layer>
+          </symbol>
+        </symbols>
+      </renderer-v2>
+    </maplayer>
+    <maplayer type="vector" geometry="Line" hasScaleBasedVisibilityFlag="0">
+      <id>stowe_path_actual_size</id>
+      <datasource>./actual_size.gpkg|layername=stowe_path</datasource>
+      <layername>stowe_path</layername>
+      <provider encoding="UTF-8">ogr</provider>
+      <srs>
+        <spatialrefsys>
+          <wkt>LOCAL_CS["Garden comparison - translated metres, not geographic",LOCAL_DATUM["Water centroid origin",32767],UNIT["metre",1],AXIS["East",EAST],AXIS["North",NORTH]]</wkt>
+          <proj4 />
+          <srsid>0</srsid>
+          <srid>0</srid>
+          <authid />
+          <description>Garden comparison actual_size</description>
+          <projectionacronym />
+          <ellipsoidacronym />
+          <geographicflag>false</geographicflag>
+        </spatialrefsys>
+      </srs>
+      <renderer-v2 type="singleSymbol" symbollevels="0">
+        <symbols>
+          <symbol name="0" type="line" alpha="0.5">
+            <layer class="SimpleLine" enabled="1" locked="0">
+              <Option type="Map">
+                <Option name="line_color" value="197,102,38,180" type="QString" />
+                <Option name="line_width" value="0.2" type="QString" />
+                <Option name="line_width_unit" value="MM" type="QString" />
+                <Option name="line_style" value="solid" type="QString" />
+              </Option>
+            </layer>
+          </symbol>
+        </symbols>
+      </renderer-v2>
+    </maplayer>
+    <maplayer type="vector" geometry="Polygon" hasScaleBasedVisibilityFlag="0">
+      <id>saihoji_water_actual_size</id>
+      <datasource>./actual_size.gpkg|layername=saihoji_water</datasource>
+      <layername>saihoji_water</layername>
+      <provider encoding="UTF-8">ogr</provider>
+      <srs>
+        <spatialrefsys>
+          <wkt>LOCAL_CS["Garden comparison - translated metres, not geographic",LOCAL_DATUM["Water centroid origin",32767],UNIT["metre",1],AXIS["East",EAST],AXIS["North",NORTH]]</wkt>
+          <proj4 />
+          <srsid>0</srsid>
+          <srid>0</srid>
+          <authid />
+          <description>Garden comparison actual_size</description>
+          <projectionacronym />
+          <ellipsoidacronym />
+          <geographicflag>false</geographicflag>
+        </spatialrefsys>
+      </srs>
+      <renderer-v2 type="singleSymbol" symbollevels="0">
+        <symbols>
+          <symbol name="0" type="fill" alpha="0.45">
+            <layer class="SimpleFill" enabled="1" locked="0">
+              <Option type="Map">
+                <Option name="color" value="40,131,101,90" type="QString" />
+                <Option name="outline_color" value="40,131,101,255" type="QString" />
+                <Option name="outline_width" value="0.35" type="QString" />
+                <Option name="outline_width_unit" value="MM" type="QString" />
+                <Option name="style" value="solid" type="QString" />
+                <Option name="outline_style" value="solid" type="QString" />
+              </Option>
+            </layer>
+          </symbol>
+        </symbols>
+      </renderer-v2>
+    </maplayer>
+    <maplayer type="vector" geometry="Line" hasScaleBasedVisibilityFlag="0">
+      <id>saihoji_path_actual_size</id>
+      <datasource>./actual_size.gpkg|layername=saihoji_path</datasource>
+      <layername>saihoji_path</layername>
+      <provider encoding="UTF-8">ogr</provider>
+      <srs>
+        <spatialrefsys>
+          <wkt>LOCAL_CS["Garden comparison - translated metres, not geographic",LOCAL_DATUM["Water centroid origin",32767],UNIT["metre",1],AXIS["East",EAST],AXIS["North",NORTH]]</wkt>
+          <proj4 />
+          <srsid>0</srsid>
+          <srid>0</srid>
+          <authid />
+          <description>Garden comparison actual_size</description>
+          <projectionacronym />
+          <ellipsoidacronym />
+          <geographicflag>false</geographicflag>
+        </spatialrefsys>
+      </srs>
+      <renderer-v2 type="singleSymbol" symbollevels="0">
+        <symbols>
+          <symbol name="0" type="line" alpha="0.5">
+            <layer class="SimpleLine" enabled="1" locked="0">
+              <Option type="Map">
+                <Option name="line_color" value="40,131,101,180" type="QString" />
+                <Option name="line_width" value="0.2" type="QString" />
+                <Option name="line_width_unit" value="MM" type="QString" />
+                <Option name="line_style" value="solid" type="QString" />
+              </Option>
+            </layer>
+          </symbol>
+        </symbols>
+      </renderer-v2>
+    </maplayer>
+    <maplayer type="vector" geometry="Polygon" hasScaleBasedVisibilityFlag="0">
+      <id>katsura_water_actual_size</id>
+      <datasource>./actual_size.gpkg|layername=katsura_water</datasource>
+      <layername>katsura_water</layername>
+      <provider encoding="UTF-8">ogr</provider>
+      <srs>
+        <spatialrefsys>
+          <wkt>LOCAL_CS["Garden comparison - translated metres, not geographic",LOCAL_DATUM["Water centroid origin",32767],UNIT["metre",1],AXIS["East",EAST],AXIS["North",NORTH]]</wkt>
+          <proj4 />
+          <srsid>0</srsid>
+          <srid>0</srid>
+          <authid />
+          <description>Garden comparison actual_size</description>
+          <projectionacronym />
+          <ellipsoidacronym />
+          <geographicflag>false</geographicflag>
+        </spatialrefsys>
+      </srs>
+      <renderer-v2 type="singleSymbol" symbollevels="0">
+        <symbols>
+          <symbol name="0" type="fill" alpha="0.45">
+            <layer class="SimpleFill" enabled="1" locked="0">
+              <Option type="Map">
+                <Option name="color" value="135,86,172,90" type="QString" />
+                <Option name="outline_color" value="135,86,172,255" type="QString" />
+                <Option name="outline_width" value="0.35" type="QString" />
+                <Option name="outline_width_unit" value="MM" type="QString" />
+                <Option name="style" value="solid" type="QString" />
+                <Option name="outline_style" value="solid" type="QString" />
+              </Option>
+            </layer>
+          </symbol>
+        </symbols>
+      </renderer-v2>
+    </maplayer>
+    <maplayer type="vector" geometry="Line" hasScaleBasedVisibilityFlag="0">
+      <id>katsura_path_actual_size</id>
+      <datasource>./actual_size.gpkg|layername=katsura_path</datasource>
+      <layername>katsura_path</layername>
+      <provider encoding="UTF-8">ogr</provider>
+      <srs>
+        <spatialrefsys>
+          <wkt>LOCAL_CS["Garden comparison - translated metres, not geographic",LOCAL_DATUM["Water centroid origin",32767],UNIT["metre",1],AXIS["East",EAST],AXIS["North",NORTH]]</wkt>
+          <proj4 />
+          <srsid>0</srsid>
+          <srid>0</srid>
+          <authid />
+          <description>Garden comparison actual_size</description>
+          <projectionacronym />
+          <ellipsoidacronym />
+          <geographicflag>false</geographicflag>
+        </spatialrefsys>
+      </srs>
+      <renderer-v2 type="singleSymbol" symbollevels="0">
+        <symbols>
+          <symbol name="0" type="line" alpha="0.5">
+            <layer class="SimpleLine" enabled="1" locked="0">
+              <Option type="Map">
+                <Option name="line_color" value="135,86,172,180" type="QString" />
+                <Option name="line_width" value="0.2" type="QString" />
+                <Option name="line_width_unit" value="MM" type="QString" />
+                <Option name="line_style" value="solid" type="QString" />
+              </Option>
+            </layer>
+          </symbol>
+        </symbols>
+      </renderer-v2>
+    </maplayer>
+  </projectlayers>
+  <layerorder>
+    <layer id="stourhead_water_actual_size" />
+    <layer id="stourhead_path_actual_size" />
+    <layer id="stowe_water_actual_size" />
+    <layer id="stowe_path_actual_size" />
+    <layer id="saihoji_water_actual_size" />
+    <layer id="saihoji_path_actual_size" />
+    <layer id="katsura_water_actual_size" />
+    <layer id="katsura_path_actual_size" />
+  </layerorder>
+  <mapcanvas>
+    <units>meters</units>
+    <extent>
+      <xmin>-743.1465</xmin>
+      <ymin>-743.1465</ymin>
+      <xmax>743.1465</xmax>
+      <ymax>743.1465</ymax>
+    </extent>
+    <rotation>0</rotation>
+    <destinationsrs>
+      <spatialrefsys>
+        <wkt>LOCAL_CS["Garden comparison - translated metres, not geographic",LOCAL_DATUM["Water centroid origin",32767],UNIT["metre",1],AXIS["East",EAST],AXIS["North",NORTH]]</wkt>
+        <proj4 />
+        <srsid>0</srsid>
+        <srid>0</srid>
+        <authid />
+        <description>Garden comparison actual_size</description>
+        <projectionacronym />
+        <ellipsoidacronym />
+        <geographicflag>false</geographicflag>
+      </spatialrefsys>
+    </destinationsrs>
+  </mapcanvas>
+  <properties>
+    <Paths>
+      <Absolute type="bool">false</Absolute>
+    </Paths>
+  </properties>
+</qgis>

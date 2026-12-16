@@ -1,0 +1,386 @@
+{
+  "name": "Saiho-ji",
+  "route_polyline": [
+    [
+      44.14285714285714,
+      -33.714285714285715
+    ],
+    [
+      44.42857142857142,
+      -27.142857142857142
+    ],
+    [
+      44.57142857142857,
+      -20.57142857142857
+    ],
+    [
+      45.14285714285714,
+      -14.142857142857142
+    ],
+    [
+      46.42857142857142,
+      -7.7142857142857135
+    ],
+    [
+      52.285714285714285,
+      -9.142857142857142
+    ],
+    [
+      58.42857142857142,
+      -11.142857142857142
+    ],
+    [
+      65.0,
+      -10.714285714285714
+    ],
+    [
+      71.28571428571428,
+      -9.285714285714285
+    ],
+    [
+      77.42857142857143,
+      -7.0
+    ],
+    [
+      81.28571428571428,
+      -11.428571428571427
+    ],
+    [
+      85.71428571428571,
+      -14.857142857142856
+    ],
+    [
+      88.42857142857143,
+      -20.857142857142858
+    ],
+    [
+      91.0,
+      -27.0
+    ],
+    [
+      93.57142857142857,
+      -32.857142857142854
+    ],
+    [
+      97.85714285714285,
+      -38.0
+    ],
+    [
+      102.28571428571428,
+      -42.714285714285715
+    ],
+    [
+      106.85714285714285,
+      -47.285714285714285
+    ],
+    [
+      108.14285714285714,
+      -53.14285714285714
+    ],
+    [
+      108.42857142857142,
+      -59.57142857142857
+    ],
+    [
+      108.71428571428571,
+      -66.14285714285714
+    ],
+    [
+      108.14285714285714,
+      -72.71428571428571
+    ],
+    [
+      109.28571428571428,
+      -79.0
+    ],
+    [
+      106.42857142857142,
+      -84.57142857142857
+    ],
+    [
+      102.14285714285714,
+      -89.42857142857143
+    ],
+    [
+      100.14285714285714,
+      -95.57142857142857
+    ],
+    [
+      95.42857142857142,
+      -99.42857142857142
+    ],
+    [
+      89.28571428571428,
+      -102.0
+    ],
+    [
+      84.42857142857143,
+      -105.42857142857142
+    ],
+    [
+      81.28571428571428,
+      -108.57142857142857
+    ],
+    [
+      75.14285714285714,
+      -106.42857142857142
+    ],
+    [
+      68.85714285714285,
+      -104.28571428571428
+    ],
+    [
+      62.42857142857142,
+      -104.42857142857142
+    ],
+    [
+      56.0,
+      -105.57142857142857
+    ],
+    [
+      49.42857142857142,
+      -105.57142857142857
+    ],
+    [
+      44.14285714285714,
+      -105.85714285714285
+    ],
+    [
+      38.57142857142857,
+      -106.14285714285714
+    ],
+    [
+      34.42857142857142,
+      -101.42857142857142
+    ],
+    [
+      28.857142857142854,
+      -98.28571428571428
+    ],
+    [
+      25.428571428571427,
+      -93.14285714285714
+    ],
+    [
+      25.285714285714285,
+      -86.71428571428571
+    ],
+    [
+      27.57142857142857,
+      -80.57142857142857
+    ],
+    [
+      32.857142857142854,
+      -76.85714285714285
+    ],
+    [
+      38.857142857142854,
+      -74.57142857142857
+    ],
+    [
+      42.285714285714285,
+      -69.0
+    ],
+    [
+      45.14285714285714,
+      -63.57142857142857
+    ],
+    [
+      48.285714285714285,
+      -57.285714285714285
+    ],
+    [
+      50.71428571428571,
+      -52.0
+    ],
+    [
+      46.42857142857142,
+      -46.71428571428571
+    ],
+    [
+      42.0,
+      -42.0
+    ],
+    [
+      44.14285714285714,
+      -33.714285714285715
+    ]
+  ],
+  "closed": true,
+  "route_length_m": 318.9328256599097,
+  "features": [
+    {
+      "id": "H1",
+      "name": "Kanno-do",
+      "type": "structure",
+      "x": 32.857142857142854,
+      "y": -32.857142857142854,
+      "area_m2": 331.7902262205196,
+      "size_status": "Approximate named OSM outline; matched by name and relative location; not survey-validated",
+      "source_url": "https://www.openstreetmap.org/way/384169867",
+      "geometry": null,
+      "geometry_type": "unknown"
+    },
+    {
+      "id": "H2",
+      "name": "Shoan-do (tea house)",
+      "type": "structure",
+      "x": 28.285714285714285,
+      "y": -61.857142857142854,
+      "area_m2": 14.796193857812918,
+      "size_status": "Approximate named OSM outline; matched by name and relative location; not survey-validated",
+      "source_url": "https://www.openstreetmap.org/way/384167657",
+      "geometry": null,
+      "geometry_type": "unknown"
+    },
+    {
+      "id": "H3",
+      "name": "Shonan-tei (tea house)",
+      "type": "structure",
+      "x": 46.0,
+      "y": -108.71428571428571,
+      "area_m2": 62.19901795160473,
+      "size_status": "Approximate named OSM outline; matched by name and relative location; not survey-validated",
+      "source_url": "https://www.openstreetmap.org/way/384167662",
+      "geometry": null,
+      "geometry_type": "unknown"
+    },
+    {
+      "id": "H4",
+      "name": "Chinjyu-do",
+      "type": "structure",
+      "x": 77.57142857142857,
+      "y": -61.0,
+      "area_m2": 6.044626805642198,
+      "size_status": "Approximate named OSM outline; matched by name and relative location; not survey-validated",
+      "source_url": "https://www.openstreetmap.org/way/387167111",
+      "geometry": null,
+      "geometry_type": "unknown"
+    },
+    {
+      "id": "H5",
+      "name": "Tanhoku-tei (tea house)",
+      "type": "structure",
+      "x": 112.42857142857142,
+      "y": -59.57142857142857,
+      "area_m2": null,
+      "size_status": "Metric size not established in sources checked",
+      "source_url": "",
+      "geometry": null,
+      "geometry_type": "unknown"
+    },
+    {
+      "id": "H6",
+      "name": "Kojyo-kan (side door)",
+      "type": "structure",
+      "x": 46.71428571428571,
+      "y": -4.285714285714286,
+      "area_m2": 4.62252888536352,
+      "size_status": "Approximate named OSM outline; matched by name and relative location; not survey-validated",
+      "source_url": "https://www.openstreetmap.org/way/384169868",
+      "geometry": null,
+      "geometry_type": "unknown"
+    },
+    {
+      "id": "H7",
+      "name": "Side door",
+      "type": "structure",
+      "x": 23.71428571428571,
+      "y": -79.28571428571428,
+      "area_m2": null,
+      "size_status": "Metric size not established in sources checked",
+      "source_url": "",
+      "geometry": null,
+      "geometry_type": "unknown"
+    },
+    {
+      "id": "B1",
+      "name": "Bridge 1",
+      "type": "bridge",
+      "x": 69.42857142857143,
+      "y": -56.0,
+      "area_m2": null,
+      "size_status": "Metric size not established in sources checked",
+      "source_url": "",
+      "geometry": null,
+      "geometry_type": "unknown"
+    },
+    {
+      "id": "B2",
+      "name": "Bridge 2",
+      "type": "bridge",
+      "x": 68.14285714285714,
+      "y": -64.71428571428571,
+      "area_m2": null,
+      "size_status": "Metric size not established in sources checked",
+      "source_url": "",
+      "geometry": null,
+      "geometry_type": "unknown"
+    },
+    {
+      "id": "B3",
+      "name": "Bridge 3",
+      "type": "bridge",
+      "x": 82.85714285714285,
+      "y": -82.71428571428571,
+      "area_m2": null,
+      "size_status": "Metric size not established in sources checked",
+      "source_url": "",
+      "geometry": null,
+      "geometry_type": "unknown"
+    },
+    {
+      "id": "B4",
+      "name": "Bridge 4",
+      "type": "bridge",
+      "x": 98.85714285714285,
+      "y": -92.71428571428571,
+      "area_m2": null,
+      "size_status": "Metric size not established in sources checked",
+      "source_url": "",
+      "geometry": null,
+      "geometry_type": "unknown"
+    },
+    {
+      "id": "B5",
+      "name": "Bridge 5",
+      "type": "bridge",
+      "x": 97.28571428571428,
+      "y": -63.857142857142854,
+      "area_m2": null,
+      "size_status": "Metric size not established in sources checked",
+      "source_url": "",
+      "geometry": null,
+      "geometry_type": "unknown"
+    },
+    {
+      "id": "B6",
+      "name": "Bridge 6",
+      "type": "bridge",
+      "x": 84.14285714285714,
+      "y": -70.42857142857143,
+      "area_m2": null,
+      "size_status": "Metric size not established in sources checked",
+      "source_url": "",
+      "geometry": null,
+      "geometry_type": "unknown"
+    }
+  ],
+  "inferred_connectors": [],
+  "background": [],
+  "caveats": [
+    "Original 50 source positions preserved; V50\u2013V01 chord added at user request.",
+    "Closed-route interpolation creates new viewpoint positions; relative50 labels are not the original paper-diagram point IDs.",
+    "Original unmodified source snapshot retained separately."
+  ],
+  "provenance": {
+    "file": "saihoji_original.json",
+    "sha256": "4f3b3283d600a5fa05410af2fb478077baf90bc315445787d2341c9b565df95a"
+  },
+  "closure_note": {
+    "from_original_viewpoint": "V50",
+    "to_original_viewpoint": "V01",
+    "length_m": 8.558323314714375,
+    "status": "User-requested cyclic topology; connecting geometry approximated by a straight chord"
+  }
+}

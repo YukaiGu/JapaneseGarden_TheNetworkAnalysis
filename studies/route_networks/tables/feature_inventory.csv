@@ -1,0 +1,48 @@
+garden,id,name,type,area_m2,size_status,source_url
+Saiho-ji,H1,Kanno-do,structure,331.7902262205196,Approximate named OSM outline; matched by name and relative location; not survey-validated,https://www.openstreetmap.org/way/384169867
+Saiho-ji,H2,Shoan-do (tea house),structure,14.796193857812918,Approximate named OSM outline; matched by name and relative location; not survey-validated,https://www.openstreetmap.org/way/384167657
+Saiho-ji,H3,Shonan-tei (tea house),structure,62.19901795160473,Approximate named OSM outline; matched by name and relative location; not survey-validated,https://www.openstreetmap.org/way/384167662
+Saiho-ji,H4,Chinjyu-do,structure,6.044626805642198,Approximate named OSM outline; matched by name and relative location; not survey-validated,https://www.openstreetmap.org/way/387167111
+Saiho-ji,H5,Tanhoku-tei (tea house),structure,,Metric size not established in sources checked,
+Saiho-ji,H6,Kojyo-kan (side door),structure,4.62252888536352,Approximate named OSM outline; matched by name and relative location; not survey-validated,https://www.openstreetmap.org/way/384169868
+Saiho-ji,H7,Side door,structure,,Metric size not established in sources checked,
+Saiho-ji,B1,Bridge 1,bridge,,Metric size not established in sources checked,
+Saiho-ji,B2,Bridge 2,bridge,,Metric size not established in sources checked,
+Saiho-ji,B3,Bridge 3,bridge,,Metric size not established in sources checked,
+Saiho-ji,B4,Bridge 4,bridge,,Metric size not established in sources checked,
+Saiho-ji,B5,Bridge 5,bridge,,Metric size not established in sources checked,
+Saiho-ji,B6,Bridge 6,bridge,,Metric size not established in sources checked,
+Katsura,K01,Sotokoshikake,structure,34.03819631952307,approximate OSM polygon,https://www.openstreetmap.org/way/552033373
+Katsura,K02,Shokintei,structure,165.5525683811479,approximate OSM polygon,https://www.openstreetmap.org/way/552033379
+Katsura,K03,Shokatei,structure,27.379024867928464,approximate OSM polygon,https://www.openstreetmap.org/way/552033376
+Katsura,K04,Onrindo,structure,88.67486654331725,approximate OSM polygon,https://www.openstreetmap.org/way/552033377
+Katsura,K05,Shoiken,structure,189.20065809796606,approximate OSM polygon,https://www.openstreetmap.org/way/552033375
+Katsura,K06,Gepparo,structure,64.81021262747896,approximate OSM polygon,https://www.openstreetmap.org/way/552033386
+Katsura,KB01,Mapped bridge 552033322,bridge,,unknown width,https://www.openstreetmap.org/way/552033322
+Katsura,KB02,Mapped bridge 552033327,bridge,,unknown width,https://www.openstreetmap.org/way/552033327
+Katsura,KB03,Mapped bridge 552033331,bridge,,unknown width,https://www.openstreetmap.org/way/552033331
+Katsura,KB04,Mapped bridge 552033335,bridge,,unknown width,https://www.openstreetmap.org/way/552033335
+Katsura,KB05,Mapped bridge 552033337,bridge,,unknown width,https://www.openstreetmap.org/way/552033337
+Katsura,KB06,Mapped bridge 552033339,bridge,,unknown width,https://www.openstreetmap.org/way/552033339
+Katsura,KB07,Mapped bridge 552033345,bridge,,unknown width,https://www.openstreetmap.org/way/552033345
+Katsura,KB08,Mapped bridge 552033346,bridge,,unknown width,https://www.openstreetmap.org/way/552033346
+Katsura,KB09,Mapped bridge 552033350,bridge,,unknown width,https://www.openstreetmap.org/way/552033350
+Katsura,KB10,Mapped bridge 552033355,bridge,,unknown width,https://www.openstreetmap.org/way/552033355
+Stourhead,F01,Temple of Flora,structure,51.93243287923966,Approximate area derived from OSM closed outline; not survey-validated,https://www.openstreetmap.org/way/128357616
+Stourhead,F02,Boat House,structure,42.781634733176126,Approximate area derived from OSM closed outline; not survey-validated,https://www.openstreetmap.org/way/128357602
+Stourhead,F03,The Grotto,structure,132.68641755022557,Approximate area derived from OSM closed outline; not survey-validated,https://www.openstreetmap.org/way/128357615
+Stourhead,F04,Gothic Cottage,structure,35.837889896958714,Approximate area derived from OSM closed outline; not survey-validated,https://www.openstreetmap.org/way/128357608
+Stourhead,F05,Pantheon,structure,223.58365854550232,Approximate area derived from OSM closed outline; not survey-validated,https://www.openstreetmap.org/way/100077877
+Stourhead,F06,Iron Bridge,bridge,,OSM centerline length only; no width; area unknown,https://www.openstreetmap.org/way/75146131
+Stourhead,F07,Temple of Apollo,structure,95.2693711271763,Approximate area derived from OSM closed outline; not survey-validated,https://www.openstreetmap.org/way/83563290
+Stourhead,F08,Palladian Bridge,bridge,107.17661282851664,Approximate area derived from OSM closed outline; not survey-validated,https://www.openstreetmap.org/way/100072730
+Stowe,T01,Pebble Alcove,structure,23.376398887123077,approximate OSM polygon,https://www.openstreetmap.org/way/140754695
+Stowe,T02,Temple of Friendship,structure,182.33642979143573,approximate OSM polygon,https://www.openstreetmap.org/way/137464811
+Stowe,T03,Palladian Bridge,bridge,88.15843654240663,approximate OSM polygon,https://www.openstreetmap.org/way/667667669
+Stowe,T04,Wooden Bridge,bridge,,area unknown: line only,https://www.openstreetmap.org/way/305074765
+Stowe,T05,Cascade and Artificial Ruins,structure,25.655376479801017,approximate OSM polygon,https://www.openstreetmap.org/way/1493539750
+Stowe,T06,Rotunda,structure,52.623640155307044,approximate OSM polygon,https://www.openstreetmap.org/way/137276464
+Stowe,T07,Temple of Venus,structure,182.39750140668627,approximate OSM polygon,https://www.openstreetmap.org/relation/9345513
+Stowe,T08,Hermitage,structure,65.78838499064489,approximate OSM polygon,https://www.openstreetmap.org/way/140755618
+Stowe,T09,Western Lake Pavilion,structure,49.57112692121411,approximate OSM polygon,https://www.openstreetmap.org/way/137464821
+Stowe,T10,Eastern Lake Pavilion,structure,49.26374837912306,approximate OSM polygon,https://www.openstreetmap.org/way/137464824

@@ -1,0 +1,30 @@
+[
+  {
+    "file": "sources/stourhead_osm.json",
+    "sha256": "6e1c169a94191f48495a0905c436f9fc16106210614e0bf52744c693931986e2",
+    "elements": 253,
+    "invalid_water": false,
+    "query_file": "sources/stourhead_query.txt"
+  },
+  {
+    "file": "sources/stowe_osm.json",
+    "sha256": "aa08cadeb92df2d36bd70d6282d511a092255514ce78055590787e9ab2353b44",
+    "elements": 465,
+    "invalid_water": false,
+    "query_file": "sources/stowe_query.txt"
+  },
+  {
+    "file": "sources/saihoji_osm.json",
+    "sha256": "c13251d004ffde6ea56d3e6a33a1dc93eb6726457222e4e8d136ab9eabd9c5e1",
+    "elements": 557,
+    "invalid_water": false,
+    "query_file": "sources/saihoji_query.txt"
+  },
+  {
+    "file": "sources/katsura_osm.json",
+    "sha256": "f72b4ad125642d367bf381a7a35cd691ecd7ea1fe0858c05d37f1212b8a37c76",
+    "elements": 1541,
+    "invalid_water": false,
+    "query_file": "sources/katsura_query.txt"
+  }
+]

@@ -1,0 +1,14 @@
+garden,id,name,category,coverage,strength
+Saiho-ji,H1,Kanno-do,structure,0.09071761616272733,0.08521742453879266
+Saiho-ji,H2,Shoan-do (tea house),structure,0.031354564959905955,0.0843879823658931
+Saiho-ji,H3,Shonan-tei (tea house),structure,0.09406369487971786,0.10742280557069742
+Saiho-ji,H4,Chinjyu-do,structure,0.0,0.07420904094499299
+Saiho-ji,H5,Tanhoku-tei (tea house),structure,0.09406369487971786,0.0986177067435447
+Saiho-ji,H6,Kojyo-kan (side door),structure,0.09406369487971786,0.09059536595207865
+Saiho-ji,H7,Side door,structure,0.09406369487971786,0.09851491992052132
+Saiho-ji,B1,Bridge 1,bridge,0.0,0.07943952881787524
+Saiho-ji,B2,Bridge 2,bridge,0.0,0.07788063980291318
+Saiho-ji,B3,Bridge 3,bridge,0.0,0.08493922366773016
+Saiho-ji,B4,Bridge 4,bridge,0.09406369487971786,0.11021556609558056
+Saiho-ji,B5,Bridge 5,bridge,0.06270912991981191,0.09505041266046935
+Saiho-ji,B6,Bridge 6,bridge,0.0,0.07736656173354726

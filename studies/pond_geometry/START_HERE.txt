@@ -1,0 +1,4 @@
+Open output/PROCESS.html for results and the full method.
+Open output/gis/actual_size.qgs or normalised.qgs in QGIS.
+All sources and reproducible scripts are included.
+This is a contemporary pond-centred pilot, not a historical influence test.

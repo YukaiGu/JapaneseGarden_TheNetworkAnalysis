@@ -1,0 +1,290 @@
+[
+  {
+    "file": "actual_size.gpkg",
+    "layer": "stourhead_water",
+    "features": 1,
+    "crs": "LOCAL_CS[\"Garden comparison - translated metres, not geographic\",LOCAL_DATUM[\"Water centroid origin\",32767],UNIT[\"metre\",1],AXIS[\"East\",EAST],AXIS[\"North\",NORTH]]"
+  },
+  {
+    "file": "actual_size.gpkg",
+    "layer": "stourhead_path",
+    "features": 66,
+    "crs": "LOCAL_CS[\"Garden comparison - translated metres, not geographic\",LOCAL_DATUM[\"Water centroid origin\",32767],UNIT[\"metre\",1],AXIS[\"East\",EAST],AXIS[\"North\",NORTH]]"
+  },
+  {
+    "file": "actual_size.gpkg",
+    "layer": "stourhead_building",
+    "features": 16,
+    "crs": "LOCAL_CS[\"Garden comparison - translated metres, not geographic\",LOCAL_DATUM[\"Water centroid origin\",32767],UNIT[\"metre\",1],AXIS[\"East\",EAST],AXIS[\"North\",NORTH]]"
+  },
+  {
+    "file": "actual_size.gpkg",
+    "layer": "stourhead_road",
+    "features": 23,
+    "crs": "LOCAL_CS[\"Garden comparison - translated metres, not geographic\",LOCAL_DATUM[\"Water centroid origin\",32767],UNIT[\"metre\",1],AXIS[\"East\",EAST],AXIS[\"North\",NORTH]]"
+  },
+  {
+    "file": "actual_size.gpkg",
+    "layer": "stowe_water",
+    "features": 1,
+    "crs": "LOCAL_CS[\"Garden comparison - translated metres, not geographic\",LOCAL_DATUM[\"Water centroid origin\",32767],UNIT[\"metre\",1],AXIS[\"East\",EAST],AXIS[\"North\",NORTH]]"
+  },
+  {
+    "file": "actual_size.gpkg",
+    "layer": "stowe_path",
+    "features": 180,
+    "crs": "LOCAL_CS[\"Garden comparison - translated metres, not geographic\",LOCAL_DATUM[\"Water centroid origin\",32767],UNIT[\"metre\",1],AXIS[\"East\",EAST],AXIS[\"North\",NORTH]]"
+  },
+  {
+    "file": "actual_size.gpkg",
+    "layer": "stowe_building",
+    "features": 57,
+    "crs": "LOCAL_CS[\"Garden comparison - translated metres, not geographic\",LOCAL_DATUM[\"Water centroid origin\",32767],UNIT[\"metre\",1],AXIS[\"East\",EAST],AXIS[\"North\",NORTH]]"
+  },
+  {
+    "file": "actual_size.gpkg",
+    "layer": "stowe_road",
+    "features": 107,
+    "crs": "LOCAL_CS[\"Garden comparison - translated metres, not geographic\",LOCAL_DATUM[\"Water centroid origin\",32767],UNIT[\"metre\",1],AXIS[\"East\",EAST],AXIS[\"North\",NORTH]]"
+  },
+  {
+    "file": "actual_size.gpkg",
+    "layer": "saihoji_water",
+    "features": 1,
+    "crs": "LOCAL_CS[\"Garden comparison - translated metres, not geographic\",LOCAL_DATUM[\"Water centroid origin\",32767],UNIT[\"metre\",1],AXIS[\"East\",EAST],AXIS[\"North\",NORTH]]"
+  },
+  {
+    "file": "actual_size.gpkg",
+    "layer": "saihoji_path",
+    "features": 64,
+    "crs": "LOCAL_CS[\"Garden comparison - translated metres, not geographic\",LOCAL_DATUM[\"Water centroid origin\",32767],UNIT[\"metre\",1],AXIS[\"East\",EAST],AXIS[\"North\",NORTH]]"
+  },
+  {
+    "file": "actual_size.gpkg",
+    "layer": "saihoji_building",
+    "features": 28,
+    "crs": "LOCAL_CS[\"Garden comparison - translated metres, not geographic\",LOCAL_DATUM[\"Water centroid origin\",32767],UNIT[\"metre\",1],AXIS[\"East\",EAST],AXIS[\"North\",NORTH]]"
+  },
+  {
+    "file": "actual_size.gpkg",
+    "layer": "saihoji_road",
+    "features": 4,
+    "crs": "LOCAL_CS[\"Garden comparison - translated metres, not geographic\",LOCAL_DATUM[\"Water centroid origin\",32767],UNIT[\"metre\",1],AXIS[\"East\",EAST],AXIS[\"North\",NORTH]]"
+  },
+  {
+    "file": "actual_size.gpkg",
+    "layer": "katsura_water",
+    "features": 1,
+    "crs": "LOCAL_CS[\"Garden comparison - translated metres, not geographic\",LOCAL_DATUM[\"Water centroid origin\",32767],UNIT[\"metre\",1],AXIS[\"East\",EAST],AXIS[\"North\",NORTH]]"
+  },
+  {
+    "file": "actual_size.gpkg",
+    "layer": "katsura_path",
+    "features": 70,
+    "crs": "LOCAL_CS[\"Garden comparison - translated metres, not geographic\",LOCAL_DATUM[\"Water centroid origin\",32767],UNIT[\"metre\",1],AXIS[\"East\",EAST],AXIS[\"North\",NORTH]]"
+  },
+  {
+    "file": "actual_size.gpkg",
+    "layer": "katsura_building",
+    "features": 154,
+    "crs": "LOCAL_CS[\"Garden comparison - translated metres, not geographic\",LOCAL_DATUM[\"Water centroid origin\",32767],UNIT[\"metre\",1],AXIS[\"East\",EAST],AXIS[\"North\",NORTH]]"
+  },
+  {
+    "file": "actual_size.gpkg",
+    "layer": "katsura_road",
+    "features": 26,
+    "crs": "LOCAL_CS[\"Garden comparison - translated metres, not geographic\",LOCAL_DATUM[\"Water centroid origin\",32767],UNIT[\"metre\",1],AXIS[\"East\",EAST],AXIS[\"North\",NORTH]]"
+  },
+  {
+    "file": "geographic.gpkg",
+    "layer": "stourhead_water",
+    "features": 1,
+    "crs": "EPSG:4326"
+  },
+  {
+    "file": "geographic.gpkg",
+    "layer": "stourhead_path",
+    "features": 66,
+    "crs": "EPSG:4326"
+  },
+  {
+    "file": "geographic.gpkg",
+    "layer": "stourhead_building",
+    "features": 16,
+    "crs": "EPSG:4326"
+  },
+  {
+    "file": "geographic.gpkg",
+    "layer": "stourhead_road",
+    "features": 23,
+    "crs": "EPSG:4326"
+  },
+  {
+    "file": "geographic.gpkg",
+    "layer": "stowe_water",
+    "features": 1,
+    "crs": "EPSG:4326"
+  },
+  {
+    "file": "geographic.gpkg",
+    "layer": "stowe_path",
+    "features": 180,
+    "crs": "EPSG:4326"
+  },
+  {
+    "file": "geographic.gpkg",
+    "layer": "stowe_building",
+    "features": 57,
+    "crs": "EPSG:4326"
+  },
+  {
+    "file": "geographic.gpkg",
+    "layer": "stowe_road",
+    "features": 107,
+    "crs": "EPSG:4326"
+  },
+  {
+    "file": "geographic.gpkg",
+    "layer": "saihoji_water",
+    "features": 1,
+    "crs": "EPSG:4326"
+  },
+  {
+    "file": "geographic.gpkg",
+    "layer": "saihoji_path",
+    "features": 64,
+    "crs": "EPSG:4326"
+  },
+  {
+    "file": "geographic.gpkg",
+    "layer": "saihoji_building",
+    "features": 28,
+    "crs": "EPSG:4326"
+  },
+  {
+    "file": "geographic.gpkg",
+    "layer": "saihoji_road",
+    "features": 4,
+    "crs": "EPSG:4326"
+  },
+  {
+    "file": "geographic.gpkg",
+    "layer": "katsura_water",
+    "features": 1,
+    "crs": "EPSG:4326"
+  },
+  {
+    "file": "geographic.gpkg",
+    "layer": "katsura_path",
+    "features": 70,
+    "crs": "EPSG:4326"
+  },
+  {
+    "file": "geographic.gpkg",
+    "layer": "katsura_building",
+    "features": 154,
+    "crs": "EPSG:4326"
+  },
+  {
+    "file": "geographic.gpkg",
+    "layer": "katsura_road",
+    "features": 26,
+    "crs": "EPSG:4326"
+  },
+  {
+    "file": "normalised.gpkg",
+    "layer": "stourhead_water",
+    "features": 1,
+    "crs": "LOCAL_CS[\"Garden comparison - dimensionless water span\",LOCAL_DATUM[\"Water centroid origin\",32767],UNIT[\"normalised unit\",1],AXIS[\"East\",EAST],AXIS[\"North\",NORTH]]"
+  },
+  {
+    "file": "normalised.gpkg",
+    "layer": "stourhead_path",
+    "features": 66,
+    "crs": "LOCAL_CS[\"Garden comparison - dimensionless water span\",LOCAL_DATUM[\"Water centroid origin\",32767],UNIT[\"normalised unit\",1],AXIS[\"East\",EAST],AXIS[\"North\",NORTH]]"
+  },
+  {
+    "file": "normalised.gpkg",
+    "layer": "stourhead_building",
+    "features": 16,
+    "crs": "LOCAL_CS[\"Garden comparison - dimensionless water span\",LOCAL_DATUM[\"Water centroid origin\",32767],UNIT[\"normalised unit\",1],AXIS[\"East\",EAST],AXIS[\"North\",NORTH]]"
+  },
+  {
+    "file": "normalised.gpkg",
+    "layer": "stourhead_road",
+    "features": 23,
+    "crs": "LOCAL_CS[\"Garden comparison - dimensionless water span\",LOCAL_DATUM[\"Water centroid origin\",32767],UNIT[\"normalised unit\",1],AXIS[\"East\",EAST],AXIS[\"North\",NORTH]]"
+  },
+  {
+    "file": "normalised.gpkg",
+    "layer": "stowe_water",
+    "features": 1,
+    "crs": "LOCAL_CS[\"Garden comparison - dimensionless water span\",LOCAL_DATUM[\"Water centroid origin\",32767],UNIT[\"normalised unit\",1],AXIS[\"East\",EAST],AXIS[\"North\",NORTH]]"
+  },
+  {
+    "file": "normalised.gpkg",
+    "layer": "stowe_path",
+    "features": 180,
+    "crs": "LOCAL_CS[\"Garden comparison - dimensionless water span\",LOCAL_DATUM[\"Water centroid origin\",32767],UNIT[\"normalised unit\",1],AXIS[\"East\",EAST],AXIS[\"North\",NORTH]]"
+  },
+  {
+    "file": "normalised.gpkg",
+    "layer": "stowe_building",
+    "features": 57,
+    "crs": "LOCAL_CS[\"Garden comparison - dimensionless water span\",LOCAL_DATUM[\"Water centroid origin\",32767],UNIT[\"normalised unit\",1],AXIS[\"East\",EAST],AXIS[\"North\",NORTH]]"
+  },
+  {
+    "file": "normalised.gpkg",
+    "layer": "stowe_road",
+    "features": 107,
+    "crs": "LOCAL_CS[\"Garden comparison - dimensionless water span\",LOCAL_DATUM[\"Water centroid origin\",32767],UNIT[\"normalised unit\",1],AXIS[\"East\",EAST],AXIS[\"North\",NORTH]]"
+  },
+  {
+    "file": "normalised.gpkg",
+    "layer": "saihoji_water",
+    "features": 1,
+    "crs": "LOCAL_CS[\"Garden comparison - dimensionless water span\",LOCAL_DATUM[\"Water centroid origin\",32767],UNIT[\"normalised unit\",1],AXIS[\"East\",EAST],AXIS[\"North\",NORTH]]"
+  },
+  {
+    "file": "normalised.gpkg",
+    "layer": "saihoji_path",
+    "features": 64,
+    "crs": "LOCAL_CS[\"Garden comparison - dimensionless water span\",LOCAL_DATUM[\"Water centroid origin\",32767],UNIT[\"normalised unit\",1],AXIS[\"East\",EAST],AXIS[\"North\",NORTH]]"
+  },
+  {
+    "file": "normalised.gpkg",
+    "layer": "saihoji_building",
+    "features": 28,
+    "crs": "LOCAL_CS[\"Garden comparison - dimensionless water span\",LOCAL_DATUM[\"Water centroid origin\",32767],UNIT[\"normalised unit\",1],AXIS[\"East\",EAST],AXIS[\"North\",NORTH]]"
+  },
+  {
+    "file": "normalised.gpkg",
+    "layer": "saihoji_road",
+    "features": 4,
+    "crs": "LOCAL_CS[\"Garden comparison - dimensionless water span\",LOCAL_DATUM[\"Water centroid origin\",32767],UNIT[\"normalised unit\",1],AXIS[\"East\",EAST],AXIS[\"North\",NORTH]]"
+  },
+  {
+    "file": "normalised.gpkg",
+    "layer": "katsura_water",
+    "features": 1,
+    "crs": "LOCAL_CS[\"Garden comparison - dimensionless water span\",LOCAL_DATUM[\"Water centroid origin\",32767],UNIT[\"normalised unit\",1],AXIS[\"East\",EAST],AXIS[\"North\",NORTH]]"
+  },
+  {
+    "file": "normalised.gpkg",
+    "layer": "katsura_path",
+    "features": 70,
+    "crs": "LOCAL_CS[\"Garden comparison - dimensionless water span\",LOCAL_DATUM[\"Water centroid origin\",32767],UNIT[\"normalised unit\",1],AXIS[\"East\",EAST],AXIS[\"North\",NORTH]]"
+  },
+  {
+    "file": "normalised.gpkg",
+    "layer": "katsura_building",
+    "features": 154,
+    "crs": "LOCAL_CS[\"Garden comparison - dimensionless water span\",LOCAL_DATUM[\"Water centroid origin\",32767],UNIT[\"normalised unit\",1],AXIS[\"East\",EAST],AXIS[\"North\",NORTH]]"
+  },
+  {
+    "file": "normalised.gpkg",
+    "layer": "katsura_road",
+    "features": 26,
+    "crs": "LOCAL_CS[\"Garden comparison - dimensionless water span\",LOCAL_DATUM[\"Water centroid origin\",32767],UNIT[\"normalised unit\",1],AXIS[\"East\",EAST],AXIS[\"North\",NORTH]]"
+  }
+]

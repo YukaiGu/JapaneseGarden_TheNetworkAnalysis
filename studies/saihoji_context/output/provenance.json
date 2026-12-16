@@ -1,0 +1,114 @@
+{
+  "original_notebook": "/Users/guyuanoo/Desktop/garden/garden_distance_analysis.ipynb",
+  "original_data": "/Users/guyuanoo/Desktop/garden/garden_network.json",
+  "source_plan": "/Users/guyuanoo/Desktop/garden/DataArchive/tabe_a_2229413_f0006_b.jpg",
+  "source_doi": "https://doi.org/10.1080/13467581.2023.2229413",
+  "crs": "EPSG:6674 JGD2011 / Japan Plane Rectangular CS VI",
+  "affine_pixel_to_projected": [
+    [
+      0.13328797568948833,
+      0.03366319435204624
+    ],
+    [
+      0.041034506703069615,
+      -0.14340771099397787
+    ],
+    [
+      -28888.375117114483,
+      -111691.98939485582
+    ]
+  ],
+  "fit_RMS_m": 2.160754023006377,
+  "max_leave_one_out_m": 10.209852057522324,
+  "H5_withheld_position_error_m": 2.558637507259364,
+  "control_points": [
+    {
+      "feature": "H1",
+      "osm_way": 384169867,
+      "source_x_px": 230.0,
+      "source_y_px": 230.0,
+      "target_easting": -28848.564980006777,
+      "target_northing": -111714.20762824816,
+      "fit_residual_m": 3.0363196612994536,
+      "leave_one_out_error_m": 4.863459367197832
+    },
+    {
+      "feature": "H2",
+      "osm_way": 384167657,
+      "source_x_px": 198.0,
+      "source_y_px": 433.0,
+      "target_easting": -28843.419409456426,
+      "target_northing": -111747.30006276371,
+      "fit_residual_m": 0.8056674996974051,
+      "leave_one_out_error_m": 1.4459901783638345
+    },
+    {
+      "feature": "H3",
+      "osm_way": 384167662,
+      "source_x_px": 322.0,
+      "source_y_px": 761.0,
+      "target_easting": -28814.772977111144,
+      "target_northing": -111791.93144669305,
+      "fit_residual_m": 1.7357332571203832,
+      "leave_one_out_error_m": 5.963714730875744
+    },
+    {
+      "feature": "H4",
+      "osm_way": 387167111,
+      "source_x_px": 543.0,
+      "source_y_px": 427.0,
+      "target_easting": -28798.142318201335,
+      "target_northing": -111733.55457241618,
+      "fit_residual_m": 1.4307397835140299,
+      "leave_one_out_error_m": 10.209852057522324
+    },
+    {
+      "feature": "H6",
+      "osm_way": 384169868,
+      "source_x_px": 327.0,
+      "source_y_px": 30.0,
+      "target_easting": -28843.863473071222,
+      "target_northing": -111688.16879368687,
+      "fit_residual_m": 2.901062954509159,
+      "leave_one_out_error_m": 7.489872276002271
+    }
+  ],
+  "layer_counts": {
+    "site_boundary": 1,
+    "water": 4,
+    "land_in_water": 5,
+    "roads": 14,
+    "mapped_bridges": 21,
+    "mapped_paths": 87,
+    "architecture": 83,
+    "river": 1,
+    "streams": 9,
+    "route_nodes": 50,
+    "study_route": 49,
+    "inferred_closure": 1,
+    "architecture_markers": 11,
+    "bridge_markers": 6,
+    "water_labels": 4,
+    "focal_objects": 3,
+    "visual_change_markers": 5,
+    "plant_examples": 4,
+    "path_annotations": 4,
+    "proximity_similarity": 87
+  },
+  "prior_similarity_edges": 87,
+  "prior_route_nodes": 50,
+  "original_route_edges": 49,
+  "inferred_closure_edges": 1,
+  "context_snapshot_UTC": "2026-11-30T02:42:37Z",
+  "older_river_source": "Saved OSM XML; acquisition time not recorded; element timestamps retained",
+  "scope": "Modern map context + registered schematic annotations; not a historical reconstruction or visibility analysis",
+  "source_checksums": {
+    "original_garden_distance_analysis.ipynb": "1ee4678ddb893cdf3bec3cf89e42d5e9583fff2c6c3095301e2d51faca0dd00a",
+    "base_osm.json": "c13251d004ffde6ea56d3e6a33a1dc93eb6726457222e4e8d136ab9eabd9c5e1",
+    "original_network.json": "4f3b3283d600a5fa05410af2fb478077baf90bc315445787d2341c9b565df95a",
+    "source_plan.jpg": "6fbd21bab6bd6bd83da1e9c96920dc077028b61a867b35bf35cb47660fd496b2",
+    "prior_osm_extract.osm": "98be2960850f07d08943fe5820efeb330e0e2939a72c678445fab7b0ced2a9c8",
+    "prior_closed_route.json": "ad33cad2b8f56321abab40e3440e73a38b5c088e0c318c9869fd08bbca5ede55"
+  },
+  "validation": "All GeoPackage layers reopened, feature counts and geometries checked; original 50 route nodes and all 37 annotations preserved."
+}

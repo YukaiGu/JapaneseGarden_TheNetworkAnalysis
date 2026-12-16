@@ -1,0 +1,49 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd"><key id="d4" for="node" attr.name="area_m2" attr.type="double"/>
+<key id="d3" for="node" attr.name="y" attr.type="double"/>
+<key id="d2" for="node" attr.name="x" attr.type="double"/>
+<key id="d1" for="node" attr.name="category" attr.type="string"/>
+<key id="d0" for="node" attr.name="name" attr.type="string"/>
+<graph edgedefault="undirected"><node id="F01">
+  <data key="d0">Temple of Flora</data>
+  <data key="d1">structure</data>
+  <data key="d2">82.51716655861748</data>
+  <data key="d3">-225.72912999998707</data>
+  <data key="d4">51.93243287923966</data>
+</node>
+<node id="F02">
+  <data key="d0">Boat House</data>
+  <data key="d1">structure</data>
+  <data key="d2">25.26502861408418</data>
+  <data key="d3">-187.0732599998982</data>
+  <data key="d4">42.781634733176126</data>
+</node>
+<node id="F03">
+  <data key="d0">The Grotto</data>
+  <data key="d1">structure</data>
+  <data key="d2">-192.7255663256972</data>
+  <data key="d3">-156.8081349999811</data>
+  <data key="d4">132.68641755022557</data>
+</node>
+<node id="F04">
+  <data key="d0">Gothic Cottage</data>
+  <data key="d1">structure</data>
+  <data key="d2">-229.10989845907915</data>
+  <data key="d3">-235.71314249999222</data>
+  <data key="d4">35.837889896958714</data>
+</node>
+<node id="F05">
+  <data key="d0">Pantheon</data>
+  <data key="d1">structure</data>
+  <data key="d2">-281.48273311804576</data>
+  <data key="d3">-324.33372399987206</data>
+  <data key="d4">223.58365854550232</data>
+</node>
+<node id="F07">
+  <data key="d0">Temple of Apollo</data>
+  <data key="d1">structure</data>
+  <data key="d2">44.70478157378032</data>
+  <data key="d3">-410.34516470576006</data>
+  <data key="d4">95.2693711271763</data>
+</node>
+</graph></graphml>

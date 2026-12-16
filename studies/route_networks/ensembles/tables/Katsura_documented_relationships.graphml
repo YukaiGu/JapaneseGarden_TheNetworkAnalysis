@@ -1,0 +1,83 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd"><key id="d14" for="edge" attr.name="reviewed" attr.type="string"/>
+<key id="d13" for="edge" attr.name="direction" attr.type="string"/>
+<key id="d12" for="edge" attr.name="source_locator" attr.type="string"/>
+<key id="d11" for="edge" attr.name="source_url" attr.type="string"/>
+<key id="d10" for="edge" attr.name="claim" attr.type="string"/>
+<key id="d9" for="edge" attr.name="evidence_level" attr.type="string"/>
+<key id="d8" for="edge" attr.name="relation" attr.type="string"/>
+<key id="d7" for="edge" attr.name="target" attr.type="string"/>
+<key id="d6" for="edge" attr.name="source" attr.type="string"/>
+<key id="d5" for="edge" attr.name="garden" attr.type="string"/>
+<key id="d4" for="node" attr.name="area_m2" attr.type="double"/>
+<key id="d3" for="node" attr.name="y" attr.type="double"/>
+<key id="d2" for="node" attr.name="x" attr.type="double"/>
+<key id="d1" for="node" attr.name="category" attr.type="string"/>
+<key id="d0" for="node" attr.name="name" attr.type="string"/>
+<graph edgedefault="undirected"><node id="K01">
+  <data key="d0">Sotokoshikake</data>
+  <data key="d1">structure</data>
+  <data key="d2">126.02365898270156</data>
+  <data key="d3">52.24247599987706</data>
+  <data key="d4">34.03819631952307</data>
+</node>
+<node id="K02">
+  <data key="d0">Shokintei</data>
+  <data key="d1">structure</data>
+  <data key="d2">148.2778820990324</data>
+  <data key="d3">-1.135464000218036</data>
+  <data key="d4">165.5525683811479</data>
+</node>
+<node id="K03">
+  <data key="d0">Shokatei</data>
+  <data key="d1">structure</data>
+  <data key="d2">111.29391704100432</data>
+  <data key="d3">-51.396444000272936</data>
+  <data key="d4">27.379024867928464</data>
+</node>
+<node id="K04">
+  <data key="d0">Onrindo</data>
+  <data key="d1">structure</data>
+  <data key="d2">89.5823686279114</data>
+  <data key="d3">-57.76394800033245</data>
+  <data key="d4">88.67486654331725</data>
+</node>
+<node id="K05">
+  <data key="d0">Shoiken</data>
+  <data key="d1">structure</data>
+  <data key="d2">52.0967714926977</data>
+  <data key="d3">-79.33219800005972</data>
+  <data key="d4">189.20065809796606</data>
+</node>
+<node id="K06">
+  <data key="d0">Gepparo</data>
+  <data key="d1">structure</data>
+  <data key="d2">80.18816788637812</data>
+  <data key="d3">16.12470199978702</data>
+  <data key="d4">64.81021262747896</data>
+</node>
+<edge source="K01" target="K02" id="0">
+  <data key="d5">Katsura</data>
+  <data key="d6">K01</data>
+  <data key="d7">K02</data>
+  <data key="d8">functional</data>
+  <data key="d9">explicit_relationship</data>
+  <data key="d10">Sotokoshikake served as the waiting place for gatherings at Shokintei.</data>
+  <data key="d11">https://www.kunaicho.go.jp/en/learn/institution/shisetsu/kyoto/katsura-ph.html</data>
+  <data key="d12">Sotokoshikake Outdoor Bench</data>
+  <data key="d13">undirected</data>
+  <data key="d14">2026-11-08</data>
+</edge>
+<edge source="K02" target="K06" id="0">
+  <data key="d5">Katsura</data>
+  <data key="d6">K02</data>
+  <data key="d7">K06</data>
+  <data key="d8">documented_view</data>
+  <data key="d9">explicit_relationship</data>
+  <data key="d10">The official Shokintei account identifies Gepparo within its appreciated composition.</data>
+  <data key="d11">https://kyoto-gosho.kunaicho.go.jp/en/building/2A30</data>
+  <data key="d12">Explanation</data>
+  <data key="d13">source_to_target</data>
+  <data key="d14">2026-11-08</data>
+</edge>
+</graph></graphml>

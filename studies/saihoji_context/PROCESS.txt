@@ -1,0 +1,23 @@
+SAIHO-JI MULTILAYER MAP — PROCESS AND LIMITS
+
+1. Recovery. Found the original single-garden notebook at /Users/guyuanoo/Desktop/garden/garden_distance_analysis.ipynb. Copied it and its original garden_network.json into sources; no originals were edited. The source diagram is Figure 6 from Shen et al. (2024), DOI 10.1080/13467581.2023.2229413. It is a schematic, not survey geometry.
+
+2. Context. Read the saved contemporary OSM JSON for pond polygons, paths, building footprints, bridges and boundary. Read the separately saved OSM XML for Saiho-ji River and streams/ditches. Preserve element identifiers and available timestamps. The river is drawn as a centerline, not a measured water polygon; the separate older XML has no recorded acquisition date.
+
+3. Registration. Match H1, H2, H3, H4 and H6 to the centroids of corresponding mapped buildings. Fit an affine transformation from diagram pixels to EPSG:6674. H5 was withheld because source and OSM names disagree. These approximate matches require expert review. RMS fit 2.16 m; maximum leave-one-out discrepancy 10.21 m. Neither is a survey accuracy claim.
+
+4. Preservation. Transform all 50 original route points and all 37 feature annotations without moving them individually. Keep the 49 original route segments and the inferred V50-V01 closure in separate layers. Diagram route segments may diverge from mapped paths; no snapping was applied. Source feature names are retained, including uncertain H5. Focal objects are source annotations, not verified gaze targets.
+
+5. Network. Recreate the original equal-category weighted RMS distance-profile network using 3 nearest neighbours and a 15 m threshold. Nonlocal links use the original open-route cumulative separation of at least 50 m. Keep original distance values for this calculation; do not silently recompute them from the geographic fit. Network links are similarities, not movement or sightlines.
+
+6. Outputs. output/saihoji_multilayer_map.png and .svg are the annotated context map. saihoji_network_context.png and .svg put the previous network in that context. saihoji_multilayer.gpkg contains separately selectable projected GIS layers. saihoji_layers.geojson is WGS84 with a layer attribute. feature_register.csv lists original markers and transformed coordinates. provenance.json includes counts, control residuals and source checksums. prior_similarity.graphml contains the analytical network.
+
+7. Validation. The build reopens every GeoPackage layer and checks feature counts and geometry validity. Printed maps are visually inspected. The supplied notebook rebuilds outputs from saved inputs. To reproduce: install requirements.txt and run python build_map.py, or open output/jupyter-notebook/saihoji_multilayer.ipynb.
+
+QGIS: add the GeoPackage as a vector source, select its layers, and place water and boundary below paths and markers. Hide proximity_similarity for the clean landscape map. Enable it for the analytical network. The PNG supplies the intended styling; GeoPackage geometries do not carry the printed styling.
+
+Research limit. This combines modern mapped context and registered diagram annotations, not one historically consistent surveyed inventory. It cannot prove visibility, the presence of a perceived event, historical influence or how long a scene was experienced. Trees, screening and contours remain incomplete. Use source visual-change annotations as evidence to investigate, not validated event boundaries.
+
+Attribution: Shen et al. (2024), https://doi.org/10.1080/13467581.2023.2229413 (source article CC BY-NC; retain article attribution and restrictions for its figure). Geographic data © OpenStreetMap contributors, ODbL, https://www.openstreetmap.org/copyright. Original source files and their attribution are retained.
+
+Notebook validation detail: all five code cells ran sequentially in a shared Python namespace. A full Jupyter kernel could not launch because sandbox socket binding is restricted. The notebook records this limitation.
